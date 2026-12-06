@@ -45,7 +45,7 @@ def to_json_text(works):
 
 def to_csv_bytes(works):
     buf = io.StringIO(newline="")
-    wr = csv.writer(buf, lineterminator="\r\n", quoting=csv.QUOTE_MINIMAL)
+    wr = csv.writer(buf, lineterminator="\n", quoting=csv.QUOTE_MINIMAL)
     wr.writerow(CSV_COLUMNS)
     for w in works:
         row = []
