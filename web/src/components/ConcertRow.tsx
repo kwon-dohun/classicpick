@@ -9,7 +9,7 @@ import { kstParts, venueShort } from "@/lib/format";
 import type { Concert } from "@/types/domain";
 
 /** 공연 한 줄: 큰 날짜(Serif) · 공연명 · 공연장 · 우측 ▶ 30초 듣기. big=가장 가까운 첫 공연 */
-export function ConcertRow({ concert, big = false, sub, badge, trailing }: { concert: Concert; big?: boolean; sub?: string; badge?: string; trailing?: ReactNode }) {
+export function ConcertRow({ concert, big = false, sub, badge, trailing, titleNode }: { concert: Concert; big?: boolean; sub?: string; titleNode?: ReactNode; badge?: string; trailing?: ReactNode }) {
   const { current, playing, playQueue, togglePlayPause } = usePlayer();
   const tracks = tracksOfConcert(concert);
   const active = tracks.some((t) => t.key === current?.key);
@@ -23,7 +23,7 @@ export function ConcertRow({ concert, big = false, sub, badge, trailing }: { con
         <span className={`shrink-0 font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
         <span className="min-w-0">
           {badge && <span className="mb-0.5 block font-mono text-[11px] font-medium text-velvet">{badge}</span>}
-          <span className="block truncate text-[15px] font-bold text-ink">{concert.title}</span>
+          <span className="block truncate text-[15px] font-bold text-ink">{titleNode ?? concert.title}</span>
           <span className="mt-0.5 block truncate text-[12px] text-mute">{sub ?? `${venueShort(concert.venue)}${concert.region ? ` · ${concert.region}` : ""}`}</span>
         </span>
       </Link>

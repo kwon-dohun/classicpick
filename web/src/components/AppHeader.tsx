@@ -1,5 +1,6 @@
 "use client";
 
+import { Search } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Wordmark } from "@/components/Logo";
@@ -22,6 +23,7 @@ export function AppHeader() {
         <Link href="/" className="press flex items-center gap-2" aria-label="classicpick 홈">
           <Wordmark className="h-[52px] w-auto" />
         </Link>
+        <div className="flex items-center gap-1">
         <nav className="hidden items-center gap-1 md:flex" aria-label="주요 메뉴">
           {NAV.map(({ href, label }) => (
             <Link
@@ -37,6 +39,8 @@ export function AppHeader() {
             </Link>
           ))}
         </nav>
+        <Link href="/search" aria-label="검색" className="press flex h-11 w-11 items-center justify-center rounded-full"><Search className="h-5 w-5" strokeWidth={1.8} aria-hidden /></Link>
+        </div>
       </div>
     </header>
   );
