@@ -301,7 +301,12 @@ class CsvTests(unittest.TestCase):
                                                               ROOT / "data" / "master_works_150.json")
         self.assertEqual((n, len(records), errors), (150, 150, []))
         self.assertEqual(warnings, [])
-        self.assertTrue(all(r["youtube_video_id"] is None and r["highlight_start_sec"] is None for r in records))
+        # 하이라이트는 곡마다 채워지는 중: 영상이 없으면 구간도 없고, 있으면 구간이 올바른지만 본다
+        for r in records:
+            if r["youtube_video_id"] is None:
+                self.assertIsNone(r["highlight_start_sec"], r["slug"])
+            elif r["highlight_start_sec"] is not None and r["highlight_end_sec"] is not None:
+                self.assertLess(r["highlight_start_sec"], r["highlight_end_sec"], r["slug"])
         by = {r["slug"]: r for r in records}
         self.assertIsNone(by["brahms-symphony-4"]["instrument"])
         self.assertEqual(by["brahms-double-concerto"]["instrument"], "VIOLIN_CELLO")
@@ -361,7 +366,9 @@ class CsvTests(unittest.TestCase):
         with EnvPatch(SUPABASE_URL="http://x", SUPABASE_SERVICE_ROLE_KEY="k"), self.assertRaises(SystemExit):
             imp.main(["--csv", str(bad)])
         good = self._write_csv({"brahms-symphony-4": {"youtube_video_id": "dQw4w9WgXcQ",
-                                                      "highlight_start_sec": "10", "highlight_end_sec": "40"}})
+                                                      "highlight_start_sec": "10", "highlight_end_sec": "40"},
+                                "mozart-symphony-40": {"youtube_video_id": "", "highlight_start_sec": "",
+                                                       "highlight_end_sec": ""}})
         srv = FakeServer(lambda *a: (201, "", "application/json"))
         self.addCleanup(srv.close)
         with EnvPatch(SUPABASE_URL=srv.url, SUPABASE_SERVICE_ROLE_KEY="svc"):
