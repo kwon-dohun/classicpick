@@ -9,6 +9,7 @@ import type {
   RawSupabaseConcert,
   RawSupabaseProgram,
 } from "@/types/domain";
+import { autoWorkFor } from "@/lib/autoWorks";
 import { composerSlugs } from "@/lib/composers";
 import { safeUrl, secureUrl } from "@/lib/format";
 
@@ -109,7 +110,7 @@ export function normalizeMock(masters: MasterWork[], mock: RawMockFile): Concert
         .map<Program>((p) => ({
           order_index: p.order_index,
           raw_title: p.raw_title,
-          work: p.work_slug ? (bySlug.get(p.work_slug) ?? null) : null,
+          work: p.work_slug ? (bySlug.get(p.work_slug) ?? null) : autoWorkFor(p.raw_title),
           match_confidence: p.match_confidence ?? null,
           match_method: p.match_method ?? null,
         })),

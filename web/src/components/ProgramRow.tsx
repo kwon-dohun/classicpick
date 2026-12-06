@@ -35,7 +35,7 @@ export function ProgramRow({ concert, program, queue, variant }: Props) {
         <div className="min-w-0 flex-1">
           {work ? (
             <>
-              <p className="truncate text-[11px] text-mute">{shortComposer(work.composer_ko)}</p>
+              {work.composer_ko && <p className="truncate text-[11px] text-mute">{shortComposer(work.composer_ko)}</p>}
               <p className="line-clamp-2 text-[14px] font-semibold leading-snug">{work.title_ko}</p>
               <p className="truncate text-[11px] text-brass-deep">{work.highlight_label}</p>
             </>

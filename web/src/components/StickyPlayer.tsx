@@ -328,7 +328,7 @@ export function StickyPlayer() {
           {current && work && !expanded && (
             <>
               <div className="min-w-0 flex-1">
-                <p className="truncate text-[13.5px] font-bold">{lastName} · {work.title_ko}</p>
+                <p className="truncate text-[13.5px] font-bold">{lastName ? `${lastName} · ` : ""}{work.title_ko}</p>
                 <p className="truncate font-mono text-[10.5px] text-ivory/60">{hasVideo ? `${timeText} · ` : ""}{current.concertTitle}</p>
               </div>
               {hasVideo ? (
@@ -347,7 +347,7 @@ export function StickyPlayer() {
 
           {current && work && expanded && (
             <div className="min-w-0">
-              <p className="font-display text-[clamp(44px,14vw,58px)] italic leading-none tracking-[-0.03em]">{lastName}</p>
+              {lastName && <p className="font-display text-[clamp(44px,14vw,58px)] italic leading-none tracking-[-0.03em]">{lastName}</p>}
               <p className="mt-2 text-[15px] font-bold leading-snug">{work.title_ko}</p>
               <p className="mt-0.5 text-[12px] text-ivory/60">{work.highlight_label}</p>
               {hasVideo ? (
