@@ -19,9 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -46,14 +46,14 @@ jobs:
       # CI 빌드는 Supabase 없이 목업 데이터로 수행합니다 (운영 값은 Vercel 에 설정).
       NEXT_PUBLIC_SITE_URL: https://classicpick.vercel.app
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
       # setup-node 의 cache: npm 은 lock 파일이 없으면 실패하므로 직접 캐시합니다.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v5
         with:
           path: ~/.npm
           key: npm-${{ runner.os }}-${{ hashFiles('web/package.json', 'web/package-lock.json') }}
@@ -69,7 +69,7 @@ jobs:
           fi
 
       - name: Next 캐시
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: web/.next/cache
           key: next-${{ runner.os }}-${{ hashFiles('web/package.json', 'web/package-lock.json') }}-${{ hashFiles('web/src/**') }}

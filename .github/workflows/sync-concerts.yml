@@ -47,9 +47,9 @@ jobs:
       IN_NO_LLM: ${{ github.event.inputs.no_llm }}
       PYTHONUTF8: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -128,7 +128,7 @@ jobs:
 
       - name: 미매핑 곡 Artifact 업로드
         if: always() && steps.pending.outputs.count != '' && steps.pending.outputs.count != '0'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: pending-works-${{ github.run_id }}
           path: data/processed/pending_works.json
