@@ -1,3 +1,4 @@
+import { splitClassical } from "@/lib/classical";
 import { dedupePrograms } from "@/lib/programs";
 import type {
   BookingLink,
@@ -200,21 +201,24 @@ let cached: Promise<Catalog> | null = null;
 export function loadCatalog(): Promise<Catalog> {
   if (cached) return cached;
   cached = (async (): Promise<Catalog> => {
-    const cfg = getSupabaseConfig();
-    if (cfg) {
-      try {
-        const concerts = await fetchSupabaseConcerts(cfg);
-        return { concerts, source: "supabase" };
-      } catch (e) {
-        const reason = e instanceof Error ? e.message : String(e);
-        return { ...(await loadLocal()), fallbackReason: reason };
-      }
-    }
-    return loadLocal();
+    const all = await loadAll();
+    const { kept, hidden } = splitClassical(all.concerts);
+    return { ...all, concerts: kept, hidden };
   })();
   // 실패 결과가 영구 캐시되지 않도록
   cached.catch(() => {
     cached = null;
   });
   return cached;
+}
+
+async function loadAll(): Promise<Catalog> {
+  const cfg = getSupabaseConfig();
+  if (!cfg) return loadLocal();
+  try {
+    return { concerts: await fetchSupabaseConcerts(cfg), source: "supabase" };
+  } catch (e) {
+    const reason = e instanceof Error ? e.message : String(e);
+    return { ...(await loadLocal()), fallbackReason: reason };
+  }
 }

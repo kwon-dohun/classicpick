@@ -79,7 +79,7 @@ export function ScheduleView() {
   ];
 
   return (
-    <div className="mx-auto max-w-3xl px-5 pb-16 pt-5 lg:max-w-[1100px] lg:px-10 lg:pt-10">
+    <div className="mx-auto max-w-3xl px-5 pb-16 pt-5 xl:max-w-[1100px] lg:px-10 lg:pt-10">
       <div className="flex items-center justify-between gap-3">
         <h1 className="font-display text-[26px]">일정</h1>
         <div className="flex gap-1.5" role="group" aria-label="공연 범위">
@@ -129,7 +129,7 @@ export function ScheduleView() {
         </label>
       </div>
 
-      <div className="lg:grid lg:grid-cols-[456px_minmax(0,1fr)] lg:gap-12">
+      <div className="xl:grid xl:grid-cols-[456px_minmax(0,1fr)] xl:gap-12">
       <div>
       {loading && <div className="mt-8"><LoadingCards /></div>}
       {error && <div className="mt-8"><LoadError message={error} /></div>}
@@ -173,7 +173,7 @@ export function ScheduleView() {
       {catalog && <DataSourceNote catalog={catalog} />}
       </div>
       {selected && (
-        <aside className="no-scrollbar sticky top-8 mt-4 hidden max-h-[calc(100dvh-4rem)] self-start overflow-y-auto rounded-[32px] bg-[#EAE4FF] p-8 lg:block" aria-label="선택한 공연">
+        <aside className="no-scrollbar sticky top-8 mt-4 hidden max-h-[calc(100dvh-4rem)] self-start overflow-y-auto rounded-[32px] bg-[#EAE4FF] p-8 xl:block" aria-label="선택한 공연">
           <Detail key={selected.id} concert={selected} embedded />
         </aside>
       )}

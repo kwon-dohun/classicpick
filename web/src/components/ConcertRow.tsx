@@ -21,14 +21,14 @@ export function ConcertRow({ concert, big = false, sameDay = false, poster = fal
   const date = ongoing && end ? `~${end}` : `${String(p.month).padStart(2, "0")}.${String(p.day).padStart(2, "0")}`;
   const time = `${String(p.hour).padStart(2, "0")}:${String(p.minute).padStart(2, "0")}`;
   return (
-    <li className={`relative flex items-center gap-3 border-t border-line ${big ? "py-5" : "py-4"} ${selected ? "lg:bg-sand/60 lg:-mx-3 lg:px-3 lg:rounded-xl" : ""}`}>
+    <li className={`relative flex items-center gap-3 border-t border-line ${big ? "py-5" : "py-4"} ${selected ? "xl:bg-sand/60 xl:-mx-3 xl:px-3 xl:rounded-xl" : ""}`}>
       <Link
         href={`/concerts/${encodeURIComponent(concert.id)}`}
         className="flex min-w-0 flex-1 items-center gap-3"
         aria-label={`${concert.title} 상세`}
         onClick={(e) => {
           // 데스크톱 마스터-디테일에서는 이동 대신 오른쪽 패널을 바꾼다
-          if (onSelect && window.matchMedia("(min-width: 1024px)").matches) {
+          if (onSelect && window.matchMedia("(min-width: 1280px)").matches) {
             e.preventDefault();
             onSelect();
           }

@@ -85,6 +85,8 @@ export type CatalogSource = "supabase" | "live" | "mock";
 
 export interface Catalog {
   concerts: Concert[];
+  /** 클래식 전용 기준에서 빠진 공연과 사유 (/excluded 에서 점검용) */
+  hidden?: { concert: Concert; why: string }[];
   source: CatalogSource;
   /** Supabase 설정이 있었지만 조회에 실패해 목업으로 대체된 경우의 사유 */
   fallbackReason?: string;

@@ -1,4 +1,5 @@
 import { cache } from "react";
+import { splitClassical } from "@/lib/classical";
 import { fetchSupabaseConcerts, getSupabaseConfig, loadLocal } from "@/lib/data";
 import type { Concert } from "@/types/domain";
 
@@ -11,7 +12,7 @@ export const REVALIDATE_SECONDS = 3600;
 const nextFetch: typeof fetch = (input, init) =>
   fetch(input, { ...init, next: { revalidate: REVALIDATE_SECONDS } } as RequestInit);
 
-export const getServerConcerts = cache(async (): Promise<Concert[]> => {
+async function loadServerConcerts(): Promise<Concert[]> {
   const cfg = getSupabaseConfig();
   if (cfg) {
     try {
@@ -21,7 +22,10 @@ export const getServerConcerts = cache(async (): Promise<Concert[]> => {
     }
   }
   return (await loadLocal()).concerts;
-});
+}
+
+/** 클래식 전용 기준을 통과한 공연만 (브라우저 loadCatalog 와 같은 기준) */
+export const getServerConcerts = cache(async (): Promise<Concert[]> => splitClassical(await loadServerConcerts()).kept);
 
 export async function findServerConcert(id: string): Promise<Concert | null> {
   const all = await getServerConcerts();
