@@ -77,6 +77,8 @@ export interface Concert {
   /** 외부 예매처 아웃링크 (자체 예매 없음) */
   booking_links: BookingLink[];
   programs: Program[];
+  /** 제목·곡목에서 확인된 작곡가 slug (data/composers.json). 모르면 [] */
+  composers: string[];
 }
 
 export type CatalogSource = "supabase" | "live" | "mock";
@@ -120,6 +122,7 @@ export interface RawMockConcert {
   price_info: string | null;
   booking_links: BookingLink[];
   raw_program_text?: string | null;
+  composers?: string[];
   programs: RawMockProgram[];
 }
 

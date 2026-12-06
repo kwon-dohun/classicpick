@@ -9,6 +9,7 @@ import type {
   RawSupabaseConcert,
   RawSupabaseProgram,
 } from "@/types/domain";
+import { composerSlugs } from "@/lib/composers";
 import { safeUrl, secureUrl } from "@/lib/format";
 
 // ---------------------------------------------------------------------------
@@ -78,13 +79,18 @@ export function normalizeMajor(flag: unknown, venue: string): boolean {
   return typeof flag === "boolean" ? flag : LEGACY_MAJOR_VENUE.test(venue);
 }
 
+/** 곡 매핑으로 알게 된 작곡가 + 파이프라인이 제목·곡목에서 찾은 작곡가를 합친다 */
+function withComposers(c: Concert, declared?: string[]): Concert {
+  return { ...c, composers: composerSlugs(declared, c.programs) };
+}
+
 const byDate = (a: Concert, b: Concert) => (a.concert_date < b.concert_date ? -1 : a.concert_date > b.concert_date ? 1 : 0);
 
 /** 목업 JSON: programs[].work_slug 를 마스터 slug 와 조인 */
 export function normalizeMock(masters: MasterWork[], mock: RawMockFile): Concert[] {
   const bySlug = new Map(masters.map((w) => [w.slug, normalizeWork(w)]));
   return mock.concerts
-    .map<Concert>((c) => ({
+    .map<Concert>((c) => withComposers({
       id: c.kopis_id,
       kopis_id: c.kopis_id,
       title: c.title,
@@ -97,6 +103,7 @@ export function normalizeMock(masters: MasterWork[], mock: RawMockFile): Concert
       poster_url: secureUrl(c.poster_url ?? null),
       price_info: c.price_info ?? null,
       booking_links: normalizeBookingLinks(c.booking_links),
+      composers: [],
       programs: [...c.programs]
         .sort((a, b) => a.order_index - b.order_index)
         .map<Program>((p) => ({
@@ -106,7 +113,7 @@ export function normalizeMock(masters: MasterWork[], mock: RawMockFile): Concert
           match_confidence: p.match_confidence ?? null,
           match_method: p.match_method ?? null,
         })),
-    }))
+    }, c.composers))
     .sort(byDate);
 }
 
@@ -118,7 +125,7 @@ function pickWork(v: RawSupabaseProgram["master_works"]): MasterWork | null {
 /** Supabase 응답: concerts?select=*,concert_programs(*,master_works(*)) */
 export function normalizeSupabase(rows: RawSupabaseConcert[]): Concert[] {
   return rows
-    .map<Concert>((c) => ({
+    .map<Concert>((c) => withComposers({
       id: c.id,
       kopis_id: c.kopis_id,
       title: c.title,
@@ -131,6 +138,7 @@ export function normalizeSupabase(rows: RawSupabaseConcert[]): Concert[] {
       poster_url: secureUrl(c.poster_url ?? null),
       price_info: c.price_info ?? null,
       booking_links: normalizeBookingLinks(c.booking_links),
+      composers: [],
       programs: asArray<RawSupabaseProgram>(c.concert_programs)
         .sort((a, b) => a.order_index - b.order_index)
         .map<Program>((p) => ({
@@ -140,7 +148,7 @@ export function normalizeSupabase(rows: RawSupabaseConcert[]): Concert[] {
           match_confidence: p.match_confidence ?? null,
           match_method: p.match_method ?? null,
         })),
-    }))
+    }, undefined))
     .sort(byDate);
 }
 

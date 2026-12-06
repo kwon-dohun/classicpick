@@ -7,21 +7,30 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+from composers import detect_composers, load_composers  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
 
 raw = load("data/raw/kopis_concerts.json")
 raw = raw if isinstance(raw, list) else raw["concerts"]
 programs = {c["kopis_id"]: c["programs"] for c in load("data/processed/concert_programs.json")}
+full_en = {c["name_full_en"]: c["slug"] for c in load_composers()}
+work_composer = {w["slug"]: full_en.get(w["composer_en"]) for w in load("data/master_works_150.json")}
 
 out = []
 for c in raw:
     if not c.get("booking_links"):  # 예매할 수 없는 공연은 서비스 목적과 맞지 않아 제외
         continue
+    progs = programs.get(c["kopis_id"], [])
+    found = set(detect_composers(c.get("title"), c.get("raw_program_text"), *[p["raw_title"] for p in progs]))
+    found |= {work_composer.get(p.get("work_slug")) for p in progs} - {None}
     c = {k: v for k, v in c.items() if k not in ("styurls", "raw_program_text", "source")}
+    c["composers"] = [s for s in (x["slug"] for x in load_composers()) if s in found]  # 사전 순서로 고정
     c["programs"] = [
         {k: p.get(k) for k in ("order_index", "raw_title", "work_slug", "match_confidence", "match_method")}
-        for p in programs.get(c["kopis_id"], [])
+        for p in progs
     ]
     out.append(c)
 

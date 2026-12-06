@@ -38,6 +38,7 @@
      "url": "http://www.lotteconcerthall.com/kor/Performance/ConcertDetails/260922"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -90,6 +91,7 @@
      "url": "https://ticket.yes24.com/Perf/57303"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -114,63 +116,8 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26001640"
     }
    ],
+   "composers": [],
    "programs": []
-  },
-  {
-   "kopis_id": "PF296289",
-   "title": "Sunday Vibe (선데이 바이브)",
-   "venue": "자양스테이션 파리뮤직포럼",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-08-02T17:00:00+09:00",
-   "run_end_date": "2026-12-06",
-   "performers": [
-    {
-     "name": "김세희",
-     "role": null
-    },
-    {
-     "name": "김경은",
-     "role": null
-    },
-    {
-     "name": "지석영",
-     "role": null
-    },
-    {
-     "name": "오소라",
-     "role": null
-    },
-    {
-     "name": "윤은경",
-     "role": null
-    },
-    {
-     "name": "박혜영",
-     "role": null
-    },
-    {
-     "name": "김애리",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF296289_260716_153105.png",
-   "price_info": "일반 20,000원, 학생 10,000원",
-   "booking_links": [
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/5/bizes/1561441"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "오케스트라와 함께할 때 가장 화려하게 빛나는 피아노 협주곡. 이번 공연에서는 줄리어드 동문 피아니스트 5인이 두 대의 피아노만으로 그 압도적인 감동을 선사합니다.",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
   },
   {
    "kopis_id": "PF306938",
@@ -198,6 +145,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1767108"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -233,6 +181,12 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/314157"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "brahms",
+    "rachmaninoff",
+    "chopin"
    ],
    "programs": [
     {
@@ -383,62 +337,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015653"
     }
    ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF285072",
-   "title": "국립오페라단 정기공연, 돈 카를로스",
-   "venue": "예술의전당 [서울] 오페라극장",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-03T17:00:00+09:00",
-   "run_end_date": "2026-12-06",
-   "performers": [
-    {
-     "name": "야니니 코코스",
-     "role": null
-    },
-    {
-     "name": "발레리오 갈리",
-     "role": null
-    },
-    {
-     "name": "김정훈",
-     "role": null
-    },
-    {
-     "name": "레오나르도 이",
-     "role": null
-    },
-    {
-     "name": "노동용",
-     "role": null
-    },
-    {
-     "name": "리카르도 자넬라토",
-     "role": null
-    },
-    {
-     "name": "최웅조",
-     "role": null
-    },
-    {
-     "name": "줄리 로바르-장드르",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF285072_260212_132347.gif",
-   "price_info": "R석 180,000원, S석 150,000원, A석 120,000원, B석 90,000원, C석 70,000원, D석 50,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26001653"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/57105"
-    }
-   ],
+   "composers": [],
    "programs": []
   },
   {
@@ -458,812 +357,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF307679",
-   "title": "박민혜 피아노 독주회",
-   "venue": "예술의전당 [서울] 인춘아트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T14:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "박민혜",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307679_261127_141107.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016914"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Ludwig van Beethoven (1770–1827)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Piano Sonata No. 17 in D minor, Op. 31, No. 2 “Tempest”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Frédéric Chopin (1810–1849)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Ballade No. 2 in F major, Op. 38",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Franz Schubert (1797–1828)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Four Impromptus, D. 899",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306466",
-   "title": "박미희 바이올린 독주회",
-   "venue": "예술의전당 [서울] 리사이틀홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T14:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "박미희",
-     "role": null
-    },
-    {
-     "name": "피오트르 쿠프카",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306466_261116_113204.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016021"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/61264"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF301250",
-   "title": "도슨트 이창용과 함께하는 아르츠 콘서트 시즌 2: 구스타프 클림트",
-   "venue": "예술의전당 [서울] IBK챔버홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T14:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "이창용",
-     "role": null
-    },
-    {
-     "name": "김명현",
-     "role": null
-    },
-    {
-     "name": "이우일",
-     "role": null
-    },
-    {
-     "name": "노원빈",
-     "role": null
-    },
-    {
-     "name": "박건우",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301250_260918_104029.gif",
-   "price_info": "R석 65,000원, S석 55,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013583"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/60492"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF305795",
-   "title": "이지혜 피아노 독주회",
-   "venue": "금호아트홀 연세",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T15:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "이지혜",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305795_261109_142329.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014765"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF306277",
-   "title": "렉처콘서트, 안종도의 음악읽기 [인천]",
-   "venue": "아트센터 인천 다목적홀",
-   "region": "인천",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T15:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "안종도",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306277_261112_145340.gif",
-   "price_info": "전석 15,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016148"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF307376",
-   "title": "월간연주자, Hermann Trio (12월)",
-   "venue": "갤러리 디 아르테 청담 공연장 (B1",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T16:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "조민현",
-     "role": null
-    },
-    {
-     "name": "안수빈",
-     "role": null
-    },
-    {
-     "name": "임정은",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307376_261125_102247.gif",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013800"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF302791",
-   "title": "지브리 & 디즈니 영화음악 FESTA [서울]",
-   "venue": "세종문화회관 세종대극장",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T16:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "백윤학",
-     "role": null
-    },
-    {
-     "name": "이희주",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302791_261008_112038.png",
-   "price_info": "VIP석 120,000원, R석 100,000원, S석 80,000원, A석 60,000원, B석 50,000원",
-   "booking_links": [
-    {
-     "provider": "세종문화회관",
-     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37680&menuNo=200320"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF302383",
-   "title": "러브액츄얼리 인 콘서트 [서울]",
-   "venue": "롯데콘서트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김재원",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302383_261002_143258.jpg",
-   "price_info": "R석 150,000원, S석 120,000원, A석 90,000원, B석 60,000원, 시야방해 R석 105,000원, 시야방해 A석 63,000원, 시야방해 B석 42,000원",
-   "booking_links": [
-    {
-     "provider": "롯데콘서트홀",
-     "url": "https://www.lotteconcerthall.com/product/performance/261218"
-    },
-    {
-     "provider": "놀유니버스",
-     "url": "https://nol.yanolja.com/ticket/products/26013765"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF294057",
-   "title": "제120회 강남심포니오케스트라 정기연주회",
-   "venue": "예술의전당 [서울] 콘서트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "데이비드 이",
-     "role": null
-    },
-    {
-     "name": "서선영",
-     "role": null
-    },
-    {
-     "name": "김세린",
-     "role": null
-    },
-    {
-     "name": "손지훈",
-     "role": null
-    },
-    {
-     "name": "이동환",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF294057_260618_152843.gif",
-   "price_info": "R석 50,000원, S석 30,000원, A석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008717"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/58939"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF308071",
-   "title": "제39회 용인시립청소년오케스트라 정기연주회: Romanticism",
-   "venue": "용인포은아트홀",
-   "region": "경기",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김영랑",
-     "role": null
-    },
-    {
-     "name": "이정은",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308071_261203_103039.jpg",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015497"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF303325",
-   "title": "고양상주단체 시리즈 2, 고잉홈프로젝트: 베토벤 교향곡 제9번 합창",
-   "venue": "고양아람누리 아람음악당",
-   "region": "경기",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "홍혜란",
-     "role": null
-    },
-    {
-     "name": "이단비",
-     "role": null
-    },
-    {
-     "name": "이범주",
-     "role": null
-    },
-    {
-     "name": "안정민",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303325_261014_145245.jpg",
-   "price_info": "R석 70,000원, S석 50,000원, A석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015351"
-    },
-    {
-     "provider": "고양아람누리(고양문화재단)",
-     "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008487"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF300863",
-   "title": "리드 테츨로프 피아노 리사이틀 [부천]",
-   "venue": "부천아트센터 콘서트홀",
-   "region": "경기",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "리드 테츨로프",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300863_260914_152025.gif",
-   "price_info": "R석 30,000원, S석 20,000원, A석 10,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010631"
-    },
-    {
-     "provider": "부천아트센터",
-     "url": "https://www.bac.or.kr/product/ko/performance/253494"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "R. Schumann - Arabeske, Op.18",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "R. Schumann - Sonata No.1 in F-sharp minor, Op.11",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "J. Brahms - Sonata No.3 in f minor, Op.5",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF302912",
-   "title": "크리스마스 지브리 & 디즈니 OST 콘서트 [인천]",
-   "venue": "아트센터 인천 콘서트홀",
-   "region": "인천",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T17:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "최영선",
-     "role": null
-    },
-    {
-     "name": "이상은",
-     "role": null
-    },
-    {
-     "name": "조세형",
-     "role": null
-    },
-    {
-     "name": "오춘화",
-     "role": null
-    },
-    {
-     "name": "강지성",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302912_261012_125151.gif",
-   "price_info": "VIP석 120,000원, R석 90,000원, S석 70,000원, A석 50,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014369"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF307337",
-   "title": "쌀롱드무지끄, Casse-Noisette: 호두까기인형",
-   "venue": "쌀롱드무지끄",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T18:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "최보윤",
-     "role": null
-    },
-    {
-     "name": "원희선",
-     "role": null
-    },
-    {
-     "name": "홍현주",
-     "role": null
-    },
-    {
-     "name": "한다현",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307337_261124_131815.jpg",
-   "price_info": "전석 22,000원",
-   "booking_links": [
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/205605"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Arioso e Toccata / SAKA, Takamasa",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Suite tiree du Ballet 'Casse-Noisette', OP.71",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Pyotr Ilyich Tchaikovsky",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "A Christmas Festival / LEROY Anderson",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307873",
-   "title": "트리오 트레, December Serenade",
-   "venue": "클래시카 서울",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T19:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김혜란",
-     "role": null
-    },
-    {
-     "name": "박태형",
-     "role": null
-    },
-    {
-     "name": "최재원",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307873_261201_101114.jpg",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/5/bizes/1668304"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Franz Schubert (1797-1828)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Adagio in E flat, Op. Posth., D. 897 \"Notturno\"",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Wolfgang Amadeus Mozart (1756-1791)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Piano Trio in Bb K. 502",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Farewell to Cucullain (Londonderry Air / Oh Danny Boy)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Piano Trio No. 2, Op. 76",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "Lento - Allegro molto moderato",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "Lento - Andante mosso - Allegretto",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306829",
-   "title": "피아노 퀸텟 아마란테 From Vienna to Budapest",
-   "venue": "영산아트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김수정",
-     "role": null
-    },
-    {
-     "name": "정채은",
-     "role": null
-    },
-    {
-     "name": "이현아",
-     "role": null
-    },
-    {
-     "name": "정윤아",
-     "role": null
-    },
-    {
-     "name": "김수민",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306829_261118_142255.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016456"
-    }
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "J.Brahms Piano Quartet No. 1 in G minor, Op. 25(1883~1897)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "E. von Dohnanyi Piano Quintet No. 1 in C minor, Op. 1(1877~1960)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF305662",
-   "title": "제4회 국제 영아티스트 발굴 콩쿠르 수상자 리사이틀",
-   "venue": "꿈의숲아트센터 콘서트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "조예나",
-     "role": null
-    },
-    {
-     "name": "금수환",
-     "role": null
-    },
-    {
-     "name": "장영란",
-     "role": null
-    },
-    {
-     "name": "이하린",
-     "role": null
-    },
-    {
-     "name": "육혜서",
-     "role": null
-    },
-    {
-     "name": "김리원",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305662_261106_171938.png",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "세종문화회관",
-     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37814&menuNo=1200007"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF304490",
-   "title": "임현정 귀국 피아노 독주회",
-   "venue": "금호아트홀 연세",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-06T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "임현정",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304490_261026_151459.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015431"
-    }
-   ],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF307789",
-   "title": "제8회 모노폴 클라리넷 앙상블 정기연주회",
-   "venue": "예술의전당 [서울] 리사이틀홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-06T20:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "최용기",
-     "role": null
-    },
-    {
-     "name": "이현강",
-     "role": null
-    },
-    {
-     "name": "박재성",
-     "role": null
-    },
-    {
-     "name": "최수지",
-     "role": null
-    },
-    {
-     "name": "유문선",
-     "role": null
-    },
-    {
-     "name": "홍세화",
-     "role": null
-    },
-    {
-     "name": "최윤석",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307789_261130_142107.gif",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016932"
-    }
-   ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1316,6 +410,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015823"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1340,6 +435,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016065"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1388,6 +484,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016278"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1420,6 +517,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015618"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1447,6 +545,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016459"
     }
+   ],
+   "composers": [
+    "schubert"
    ],
    "programs": []
   },
@@ -1476,6 +577,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015972"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1532,6 +634,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37812&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1555,6 +658,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012939"
     }
+   ],
+   "composers": [
+    "rachmaninoff"
    ],
    "programs": []
   },
@@ -1584,6 +690,9 @@
      "url": "https://thehouseconcert.com/sub/concert/schedule_view.php?idx=1517"
     }
    ],
+   "composers": [
+    "satie"
+   ],
    "programs": []
   },
   {
@@ -1607,6 +716,9 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37887&menuNo=1200007"
     }
+   ],
+   "composers": [
+    "mozart"
    ],
    "programs": []
   },
@@ -1636,6 +748,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016929"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1660,6 +773,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261299"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1688,6 +802,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015806"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1720,6 +835,7 @@
      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14214"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1752,6 +868,7 @@
      "url": "https://ticket.yes24.com/Perf/61270"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1780,6 +897,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37824&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1808,6 +926,7 @@
      "url": "https://nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14238"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1843,6 +962,10 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015487"
     }
+   ],
+   "composers": [
+    "mahler",
+    "paganini"
    ],
    "programs": [
     {
@@ -1905,6 +1028,7 @@
      "url": "https://ticket.yes24.com/Perf/60565"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1929,6 +1053,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011076"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -1965,6 +1090,7 @@
      "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267154"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2017,6 +1143,9 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253581"
     }
    ],
+   "composers": [
+    "mahler"
+   ],
    "programs": []
   },
   {
@@ -2065,6 +1194,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014612"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2105,6 +1235,7 @@
      "url": "https://www.bac.or.kr/product/performance/253550?q=ZGI5MTZiNDE4ZTU5NDFhYWI1ZWE3MGFhNTMwMjU2MTA%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2137,6 +1268,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1772662"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -2196,6 +1328,12 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37877&menuNo=200320"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "puccini",
+    "j-strauss"
    ],
    "programs": [
     {
@@ -2323,6 +1461,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261301"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2351,6 +1490,7 @@
      "url": "https://ticket.melon.com/performance/index.htm?prodId=214317"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2390,6 +1530,12 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37832&menuNo=1200007"
     }
+   ],
+   "composers": [
+    "schubert",
+    "bach",
+    "debussy",
+    "faure"
    ],
    "programs": [
     {
@@ -2475,6 +1621,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016078"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2499,6 +1646,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015700"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2527,6 +1675,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015699"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2554,6 +1703,11 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015551"
     }
+   ],
+   "composers": [
+    "schumann",
+    "franck",
+    "bruch"
    ],
    "programs": [
     {
@@ -2644,6 +1798,7 @@
      "url": "https://ticket.yes24.com/Perf/60759"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2672,6 +1827,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014181"
     }
    ],
+   "composers": [
+    "bruckner"
+   ],
    "programs": []
   },
   {
@@ -2699,6 +1857,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014279"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -2740,6 +1901,7 @@
      "url": "https://ticket.yes24.com/Perf/59995"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2767,6 +1929,12 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017232"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "r-strauss",
+    "puccini",
+    "faure"
    ],
    "programs": [
     {
@@ -2886,6 +2054,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016197"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2930,6 +2099,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1743105"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -2978,6 +2148,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016844"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3006,6 +2177,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016859"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -3074,6 +2246,9 @@
      "url": "https://ticket.yes24.com/Perf/61292"
     }
    ],
+   "composers": [
+    "mozart"
+   ],
    "programs": []
   },
   {
@@ -3122,6 +2297,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015960"
     }
    ],
+   "composers": [
+    "berlioz"
+   ],
    "programs": []
   },
   {
@@ -3158,6 +2336,7 @@
      "url": "https://ticket.yes24.com/Perf/60971"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3182,6 +2361,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016119"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3209,6 +2389,11 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37876&menuNo=200320"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "liszt",
+    "bach"
    ],
    "programs": [
     {
@@ -3301,6 +2486,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016048"
     }
    ],
+   "composers": [
+    "vivaldi"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -3379,6 +2567,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015121"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3419,6 +2608,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1710910"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3459,6 +2649,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016829"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3495,6 +2686,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008532"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3526,6 +2718,9 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/58870"
     }
+   ],
+   "composers": [
+    "mussorgsky"
    ],
    "programs": []
   },
@@ -3567,6 +2762,7 @@
      "url": "https://www.incheon.go.kr/art/ART010101/view?resveProgrmSeCode=C&resveGroupSn=5&progrmSn=11040"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3607,6 +2803,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016488"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3634,6 +2831,9 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/205605"
     }
+   ],
+   "composers": [
+    "schubert"
    ],
    "programs": [
     {
@@ -3675,6 +2875,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016395"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3726,6 +2927,12 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37836&menuNo=200320"
     }
+   ],
+   "composers": [
+    "schubert",
+    "vivaldi",
+    "satie",
+    "bizet"
    ],
    "programs": [
     {
@@ -3794,6 +3001,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016084"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3834,6 +3042,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015553"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3862,6 +3071,7 @@
      "url": "https://ticket.yes24.com/Perf/61274"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3918,6 +3128,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1750713"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -3953,6 +3164,9 @@
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261203"
     }
+   ],
+   "composers": [
+    "rachmaninoff"
    ],
    "programs": []
   },
@@ -4002,6 +3216,7 @@
      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14100"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4033,6 +3248,9 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/58855"
     }
+   ],
+   "composers": [
+    "mussorgsky"
    ],
    "programs": []
   },
@@ -4070,6 +3288,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016730"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4094,6 +3313,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015544"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4154,6 +3374,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015869"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4182,6 +3403,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253498"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4218,6 +3440,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012863"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4242,6 +3465,9 @@
      "url": "https://booking.naver.com/booking/12/bizes/1246855"
     }
    ],
+   "composers": [
+    "brahms"
+   ],
    "programs": []
   },
   {
@@ -4261,6 +3487,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1740644"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4313,6 +3540,7 @@
      "url": "https://ticket.yes24.com/Perf/61376"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4337,6 +3565,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016426"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4393,6 +3622,7 @@
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37779&menuNo=1200007"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4437,6 +3667,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016965"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4477,6 +3708,7 @@
      "url": "https://ticket.yes24.com/Perf/61049"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4533,6 +3765,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017068"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4581,6 +3814,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016842"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4625,6 +3859,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26002894"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4661,6 +3896,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016544"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4680,6 +3916,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1740644"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4703,6 +3940,11 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
+   ],
+   "composers": [
+    "schumann",
+    "chopin",
+    "paganini"
    ],
    "programs": [
     {
@@ -4788,6 +4030,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016774"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4831,6 +4074,9 @@
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261300"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": [
     {
@@ -4907,6 +4153,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37849&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4926,6 +4173,7 @@
      "url": "http://www.ticketlink.co.kr/product/67095"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -4962,6 +4210,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1660394"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5014,6 +4263,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016071"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5054,6 +4304,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015609"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5097,6 +4348,11 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1725754"
     }
+   ],
+   "composers": [
+    "ravel",
+    "britten",
+    "piazzolla"
    ],
    "programs": [
     {
@@ -5191,6 +4447,7 @@
      "url": "http://www.ticketlink.co.kr/product/63612"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5235,6 +4492,7 @@
      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=78958"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5263,6 +4521,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253614"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5281,6 +4540,9 @@
      "provider": "남양주티켓예매시스템(다산아트홀)",
      "url": "https://culture.nyj.go.kr/home/7?action-value=3630&action=read&date=2026-12-12"
     }
+   ],
+   "composers": [
+    "mozart"
    ],
    "programs": [
     {
@@ -5338,6 +4600,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253582"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5382,6 +4645,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015406"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5418,6 +4682,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014392"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5458,6 +4723,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016198"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5482,6 +4748,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014779"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5506,6 +4773,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015522"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5562,6 +4830,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016068"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5622,6 +4891,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009873"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5658,6 +4928,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017163"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5686,6 +4957,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015736"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5713,6 +4985,11 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015685"
     }
+   ],
+   "composers": [
+    "schumann",
+    "brahms",
+    "clara-schumann"
    ],
    "programs": [
     {
@@ -5792,6 +5069,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1443938"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5816,6 +5094,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016026"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5856,6 +5135,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013183"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5880,6 +5160,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015237"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5928,6 +5209,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1711113"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5956,6 +5238,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -5975,6 +5258,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1740644"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6003,6 +5287,7 @@
      "url": "https://www.tinyticket.net/event/EVdCirl74gdu"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6030,6 +5315,7 @@
      "url": "https://timeticket.co.kr/product/7586"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6054,6 +5340,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013072"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6086,6 +5373,7 @@
      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79447"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6114,6 +5402,7 @@
      "url": "https://ticket.yes24.com/Perf/59557"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6166,6 +5455,7 @@
      "url": "https://www.bac.or.kr/product/performance/253613?q=NTU5NDUxODBkOGQ5NDYzZmJlOGJmMzYxYmI3ZjcxYzE%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6214,6 +5504,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016524"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6242,6 +5533,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253580"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6274,6 +5566,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4479"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6297,6 +5590,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4476"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6332,6 +5626,10 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/205605"
     }
+   ],
+   "composers": [
+    "bach",
+    "bizet"
    ],
    "programs": [
     {
@@ -6400,6 +5698,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4533"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6419,6 +5718,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1595824"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6447,6 +5747,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016903"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6471,6 +5772,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015250"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6503,6 +5805,7 @@
      "url": "https://ticket.yes24.com/Perf/61397"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6551,6 +5854,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016116"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6569,6 +5873,12 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37774&menuNo=200320"
     }
+   ],
+   "composers": [
+    "schubert",
+    "brahms",
+    "prokofiev",
+    "vivaldi"
    ],
    "programs": [
     {
@@ -6630,6 +5940,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010937"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6670,6 +5981,7 @@
      "url": "https://thehouseconcert.com/sub/concert/schedule_view.php?idx=1518"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -6725,6 +6037,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261238"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6765,6 +6078,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1557372"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -6804,6 +6118,9 @@
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37902&menuNo=1200007"
     }
    ],
+   "composers": [
+    "mozart"
+   ],
    "programs": []
   },
   {
@@ -6836,6 +6153,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017083"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6884,6 +6202,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016821"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6916,6 +6235,7 @@
      "url": "http://paju.moonhwain.kr/rsvc/rsv_pm.html?b_id=paju&p_idx=867"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -6940,6 +6260,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7000,6 +6321,9 @@
      "url": "https://booking.naver.com/booking/12/bizes/1387815"
     }
    ],
+   "composers": [
+    "monteverdi"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -7040,6 +6364,7 @@
      "url": "http://www.ticketlink.co.kr/product/67330"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7072,6 +6397,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015788"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7104,6 +6430,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016107"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7152,6 +6479,7 @@
      "url": "https://ticket.yes24.com/Perf/61059"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7192,6 +6520,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37772&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7232,6 +6561,9 @@
      "url": "https://ticket.yes24.com/Perf/57575"
     }
    ],
+   "composers": [
+    "handel"
+   ],
    "programs": []
   },
   {
@@ -7268,6 +6600,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1789880"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7308,6 +6641,7 @@
      "url": "https://www.gdfac.or.kr/product/performance/258460"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7327,6 +6661,7 @@
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37878&menuNo=1200007"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7383,6 +6718,7 @@
      "url": "https://ticket.yes24.com/Perf/61138"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7431,6 +6767,7 @@
      "url": "https://ticket.melon.com/performance/index.htm?prodId=214395"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7475,6 +6812,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017148"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7503,6 +6841,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017043"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7527,6 +6866,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016031"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7571,6 +6911,7 @@
      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14208"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -7598,6 +6939,9 @@
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261240"
     }
+   ],
+   "composers": [
+    "prokofiev"
    ],
    "programs": [
     {
@@ -7708,6 +7052,10 @@
      "url": "https://ticket.yes24.com/Perf/60689"
     }
    ],
+   "composers": [
+    "mendelssohn",
+    "shostakovich"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -7785,6 +7133,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/58749"
     }
+   ],
+   "composers": [
+    "shostakovich",
+    "britten"
    ],
    "programs": [
     {
@@ -7873,6 +7225,9 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008527"
     }
    ],
+   "composers": [
+    "bizet"
+   ],
    "programs": []
   },
   {
@@ -7925,6 +7280,9 @@
      "url": "https://ticket.yes24.com/Perf/60523"
     }
    ],
+   "composers": [
+    "bach"
+   ],
    "programs": []
   },
   {
@@ -7943,6 +7301,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014278"
     }
+   ],
+   "composers": [
+    "handel"
    ],
    "programs": []
   },
@@ -8000,6 +7361,9 @@
      "url": "https://www.bac.or.kr/product/performance/253344?q=YjhiYTc2ODU2NDBhNDgxZDg3ZGFhOWIzYzAxYTRjZWY%3d"
     }
    ],
+   "composers": [
+    "handel"
+   ],
    "programs": []
   },
   {
@@ -8048,6 +7412,7 @@
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37888&menuNo=1200007"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8072,6 +7437,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8095,6 +7461,9 @@
      "provider": "엔티켓",
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4490"
     }
+   ],
+   "composers": [
+    "rachmaninoff"
    ],
    "programs": []
   },
@@ -8120,6 +7489,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017139"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8148,6 +7518,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017149"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8208,6 +7579,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37896&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8231,6 +7603,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016866"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -8260,6 +7635,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015339"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8307,6 +7683,11 @@
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261186"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "verdi",
+    "bizet"
    ],
    "programs": [
     {
@@ -8413,6 +7794,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25586"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8464,6 +7846,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/56247"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "schumann"
    ],
    "programs": [
     {
@@ -8526,6 +7912,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253615"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8554,6 +7941,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016736"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8594,6 +7982,7 @@
      "url": "http://www.artsuwon.or.kr/?p=10_view&p_idx=5008"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8622,6 +8011,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4522"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8658,6 +8048,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37883&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8694,6 +8085,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015590"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8726,6 +8118,7 @@
      "url": "https://ticket.yes24.com/Perf/61413"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8750,6 +8143,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016579"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8769,6 +8163,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016309"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8804,6 +8199,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013669"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -8861,6 +8259,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25587&s_idx=11&vwY=2025&vwM=&se_idx="
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -8912,6 +8311,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/56248"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "schumann"
    ],
    "programs": [
     {
@@ -8981,6 +8384,7 @@
      "url": "http://paju.moonhwain.kr/rsvc/rsv_pm.html?b_id=paju&p_idx=866"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9041,6 +8445,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015957"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9065,6 +8470,7 @@
      "url": "https://www.bac.or.kr/product/performance/253573?q=NjRkOGJlMzI4OGY5NDBkNTk0NWQwYTQ4MjFlMGFhZGM%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9097,6 +8503,7 @@
      "url": "http://incheon9.moonhwain.net/rsvc/rsv_pm.html?b_id=incheon&p_idx=936"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9115,6 +8522,9 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1653635"
     }
+   ],
+   "composers": [
+    "tchaikovsky"
    ],
    "programs": [
     {
@@ -9214,6 +8624,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1506900"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9246,6 +8657,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26000818"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9265,6 +8677,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1740644"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9297,6 +8710,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016085"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9324,6 +8738,14 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/314157"
     }
+   ],
+   "composers": [
+    "schubert",
+    "schumann",
+    "tchaikovsky",
+    "rachmaninoff",
+    "liszt",
+    "r-strauss"
    ],
    "programs": [
     {
@@ -9500,6 +8922,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016940"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9532,6 +8955,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9556,6 +8980,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013907"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9592,6 +9017,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1566782"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9636,6 +9062,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016490"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9663,6 +9090,9 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37785&menuNo=200320"
     }
+   ],
+   "composers": [
+    "rachmaninoff"
    ],
    "programs": [
     {
@@ -9874,6 +9304,9 @@
      "url": "https://ticket.yes24.com/Perf/59821"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -9910,6 +9343,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25877"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9946,6 +9380,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008528"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -9994,6 +9429,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014673"
     }
    ],
+   "composers": [
+    "handel"
+   ],
    "programs": []
   },
   {
@@ -10025,6 +9463,7 @@
      "url": "https://www.bac.or.kr/product/performance/253552?q=YjU3ZjYwOTgxNjY1NDI2YTkwZTRjZjQ1MmMwMzhiM2M%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10085,6 +9524,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4526"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10117,6 +9557,9 @@
      "url": "https://www.incheon.go.kr/art/ART010104/view?resveProgrmSeCode=C&resveGroupSn=5&progrmSn=10662"
     }
    ],
+   "composers": [
+    "mahler"
+   ],
    "programs": []
   },
   {
@@ -10145,6 +9588,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10169,6 +9613,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26007947"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10201,6 +9646,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014827"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10237,6 +9683,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261229"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10260,6 +9707,12 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/5/bizes/1417626"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "brahms",
+    "bach",
+    "paganini"
    ],
    "programs": [
     {
@@ -10355,6 +9808,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016533"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10402,6 +9856,10 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015738"
     }
+   ],
+   "composers": [
+    "vivaldi",
+    "bartok"
    ],
    "programs": [
     {
@@ -10480,6 +9938,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017257"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10504,6 +9963,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016977"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10544,6 +10004,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015327"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10568,6 +10029,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016912"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10592,6 +10054,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1775357"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10615,6 +10078,7 @@
      "url": "https://nol.yanolja.com/ticket/products/26016893"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10634,6 +10098,7 @@
      "url": "https://booking.naver.com/booking/5/bizes/1740644"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10662,6 +10127,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10714,6 +10180,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261239"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10766,6 +10233,7 @@
      "url": "https://nol.yanolja.com/ticket/products/26014468"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10818,6 +10286,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014355"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10840,6 +10309,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/59864"
     }
+   ],
+   "composers": [
+    "mozart",
+    "handel"
    ],
    "programs": [
     {
@@ -10901,6 +10374,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011903"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10929,6 +10403,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014553"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10965,6 +10440,7 @@
      "url": "http://www.ticketlink.co.kr/product/66886"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -10989,6 +10465,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016733"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11025,6 +10502,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11053,6 +10531,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017128"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11097,6 +10576,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016928"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11125,6 +10605,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11161,6 +10642,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016834"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11208,6 +10690,10 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37845&menuNo=200320"
     }
+   ],
+   "composers": [
+    "brahms",
+    "franck"
    ],
    "programs": [
     {
@@ -11262,6 +10748,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016111"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11306,6 +10793,7 @@
      "url": "https://ticket.yes24.com/Perf/61013"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11330,6 +10818,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014630"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11378,6 +10867,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261230"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11406,6 +10896,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261279"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11438,6 +10929,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11490,6 +10982,7 @@
      "url": "https://ticket.yes24.com/Perf/61217"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11513,6 +11006,12 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015171"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "brahms",
+    "bach",
+    "bartok"
    ],
    "programs": [
     {
@@ -11623,6 +11122,10 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37819&menuNo=200320"
     }
    ],
+   "composers": [
+    "franck",
+    "faure"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -11683,6 +11186,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016005"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11711,6 +11215,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015199"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11739,6 +11244,7 @@
      "url": "https://ticket.yes24.com/Perf/61472"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11767,6 +11273,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261187"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11786,6 +11293,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012377"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11834,6 +11342,7 @@
      "url": "https://www.bac.or.kr/product/performance/253499?q=MWNjZmE4NGI1ZDA1NDE1MTkwNmI3MjEyYzE4YWU4NzQ%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11894,6 +11403,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?p_idx=4313"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11918,6 +11428,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008424"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11950,6 +11461,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010621"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -11994,6 +11506,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261251"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12038,6 +11551,7 @@
      "url": "https://ticket.melon.com/performance/index.htm?prodId=214443"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12074,6 +11588,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016675"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12121,6 +11636,11 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016130"
     }
+   ],
+   "composers": [
+    "mozart",
+    "rachmaninoff",
+    "shostakovich"
    ],
    "programs": [
     {
@@ -12244,6 +11764,11 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37875&menuNo=200320"
     }
    ],
+   "composers": [
+    "beethoven",
+    "gershwin",
+    "rossini"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -12325,6 +11850,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015454"
     }
    ],
+   "composers": [
+    "tchaikovsky"
+   ],
    "programs": []
   },
   {
@@ -12369,6 +11897,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015068"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12392,6 +11921,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014736"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -12424,6 +11956,9 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/60427"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -12485,6 +12020,9 @@
      "url": "https://booking.naver.com/booking/12/bizes/1740230"
     }
    ],
+   "composers": [
+    "bach"
+   ],
    "programs": []
   },
   {
@@ -12504,6 +12042,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016749"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12528,6 +12067,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016464"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12564,6 +12104,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1766838"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12596,6 +12137,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014655"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12647,6 +12189,10 @@
      "provider": "부천아트센터",
      "url": "https://www.bac.or.kr/product/ko/performance/253345"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart"
    ],
    "programs": [
     {
@@ -12713,6 +12259,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12745,6 +12292,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016971"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12789,6 +12337,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37911&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12833,6 +12382,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017151"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12857,6 +12407,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017208"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12897,6 +12448,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017092"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12945,6 +12497,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016672"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -12977,6 +12530,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016542"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13025,6 +12579,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1756420"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13065,6 +12620,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015434"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13105,6 +12661,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253563"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13133,6 +12690,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008472"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13177,6 +12735,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26007906"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13205,6 +12764,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009760"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13237,6 +12797,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016189"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13256,6 +12817,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016091"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13280,6 +12842,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014563"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13327,6 +12890,9 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/60661"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": [
     {
@@ -13393,6 +12959,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016911"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13425,6 +12992,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016223"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13465,6 +13033,7 @@
      "url": "https://ticket.yes24.com/Perf/60633"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13509,6 +13078,7 @@
      "url": "https://nol.yanolja.com/ticket/products/26014232"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13541,6 +13111,7 @@
      "url": "https://ticket.yes24.com/Perf/60686"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13589,6 +13160,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1711418"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13608,6 +13180,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016011"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13660,6 +13233,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1761166"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13704,6 +13278,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016171"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13752,6 +13327,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015205"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13800,6 +13376,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017114"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13848,6 +13425,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017089"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13896,6 +13474,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016431"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13928,6 +13507,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015403"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -13956,6 +13536,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016404"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14004,6 +13585,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016403"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -14124,6 +13706,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1620850"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14156,6 +13739,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013814"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14208,6 +13792,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37813&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14236,6 +13821,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261255"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14264,6 +13850,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253541"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14308,6 +13895,7 @@
      "url": "https://www.incheon.go.kr/art/ART010101/view?resveProgrmSeCode=C&resveGroupSn=5&progrmSn=10672"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14355,6 +13943,11 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37741&menuNo=1200007"
     }
+   ],
+   "composers": [
+    "schubert",
+    "brahms",
+    "saint-saens"
    ],
    "programs": [
     {
@@ -14445,6 +14038,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014728"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14464,6 +14058,7 @@
      "url": "https://thehouseconcert.com/sub/concert/schedule_view.php?idx=1519"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14487,6 +14082,12 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015964"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "schubert",
+    "mendelssohn"
    ],
    "programs": [
     {
@@ -14622,6 +14223,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017248"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14654,6 +14256,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015333"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14682,6 +14285,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013514"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14717,6 +14321,9 @@
      "provider": "나눔티켓",
      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14200"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": [
     {
@@ -14771,6 +14378,7 @@
      "url": "https://ticket.yes24.com/Perf/61229"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14803,6 +14411,7 @@
      "url": "https://ticket.yes24.com/Perf/61182"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14839,6 +14448,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261254"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -14890,6 +14500,12 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/60732"
     }
+   ],
+   "composers": [
+    "rossini",
+    "verdi",
+    "puccini",
+    "bizet"
    ],
    "programs": [
     {
@@ -14955,6 +14571,12 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017153"
     }
+   ],
+   "composers": [
+    "rossini",
+    "bizet",
+    "j-strauss",
+    "sarasate"
    ],
    "programs": [
     {
@@ -15064,6 +14686,12 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015485"
     }
+   ],
+   "composers": [
+    "haydn",
+    "schubert",
+    "rachmaninoff",
+    "debussy"
    ],
    "programs": [
     {
@@ -15188,6 +14816,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015731"
     }
    ],
+   "composers": [
+    "mozart"
+   ],
    "programs": []
   },
   {
@@ -15232,6 +14863,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261277"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15260,6 +14892,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016889"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15312,6 +14945,7 @@
      "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37890&menuNo=1200007"
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -15372,6 +15006,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15420,6 +15055,7 @@
      "url": "https://www.gdfac.or.kr/product/performance/258528?q=MDRlNGQ3YTU3YTU4NGY4M2IxNTg3NGMwYjRhYjNjYTc%3d"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15464,6 +15100,7 @@
      "url": "https://ticket.yes24.com/Perf/56897"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15496,6 +15133,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015076"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15544,6 +15182,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37892&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15584,6 +15223,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261248"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15632,6 +15272,7 @@
      "url": "https://nol.yanolja.com/ticket/products/26017210"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15672,6 +15313,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1109124"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15704,6 +15346,7 @@
      "url": "https://ticket.melon.com/performance/index.htm?prodId=214319"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15728,6 +15371,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016597"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15752,6 +15396,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015402"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -15787,6 +15432,14 @@
      "provider": "놀유니버스",
      "url": "https://nol.yanolja.com/ticket/products/P0004860"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "schubert",
+    "handel",
+    "puccini",
+    "scarlatti"
    ],
    "programs": [
     {
@@ -15925,6 +15578,12 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015164"
     }
    ],
+   "composers": [
+    "beethoven",
+    "schubert",
+    "brahms",
+    "debussy"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -16015,6 +15674,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008489"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16062,6 +15722,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/56447"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart"
    ],
    "programs": [
     {
@@ -16132,6 +15796,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016139"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16151,6 +15816,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017184"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16203,6 +15869,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37844&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16239,6 +15906,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015656"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16267,6 +15935,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014573"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16298,6 +15967,11 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015718"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "tchaikovsky",
+    "rachmaninoff"
    ],
    "programs": []
   },
@@ -16343,6 +16017,7 @@
      "url": "https://ticket.yes24.com/Perf/60893"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16395,6 +16070,7 @@
      "url": "https://www.bac.or.kr/product/ko/performance/253560"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16439,6 +16115,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016712"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16463,6 +16140,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008535"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16495,6 +16173,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261295"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16527,6 +16206,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261234"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16551,6 +16231,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015973"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16578,6 +16259,9 @@
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37733&menuNo=200320"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -16643,6 +16327,7 @@
      "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?perfId=267195&mi=21008"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16691,6 +16376,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261306"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16727,6 +16413,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261305"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16759,6 +16446,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261307"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16791,6 +16479,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016946"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16827,6 +16516,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25984"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16855,6 +16545,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37891&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16879,6 +16570,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016195"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16915,6 +16607,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1788237"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16939,6 +16632,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016023"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -16971,6 +16665,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015684"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17002,6 +16697,11 @@
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261280"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "prokofiev",
+    "bruch"
    ],
    "programs": [
     {
@@ -17060,6 +16760,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26076&s_idx=11&vwY=2026&vwM=&se_idx="
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17096,6 +16797,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015459"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17115,6 +16817,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016822"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17155,6 +16858,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017283"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17179,6 +16883,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016511"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17214,6 +16919,10 @@
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/61238"
     }
+   ],
+   "composers": [
+    "tchaikovsky",
+    "rachmaninoff"
    ],
    "programs": []
   },
@@ -17263,6 +16972,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016160"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17311,6 +17021,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016423"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17351,6 +17062,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1768529"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17395,6 +17107,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017262"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17431,6 +17144,9 @@
      "url": "https://booking.naver.com/booking/12/bizes/1783790"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -17458,6 +17174,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016880"
     }
+   ],
+   "composers": [
+    "brahms"
    ],
    "programs": []
   },
@@ -17491,6 +17210,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25994&s_idx=11&vwY=2026&vwM=&se_idx="
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17518,6 +17238,9 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016686"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": [
     {
@@ -17607,6 +17330,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017287"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17635,6 +17359,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017260"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17659,6 +17384,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25697&s_idx=11&vwY=2027&vwM=01&se_idx="
     }
    ],
+   "composers": [],
    "programs": [
     {
      "order_index": 1,
@@ -17754,6 +17480,9 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261296"
     }
    ],
+   "composers": [
+    "j-strauss"
+   ],
    "programs": [
     {
      "order_index": 1,
@@ -17832,6 +17561,7 @@
      "url": "https://ticket.yes24.com/Perf/61196"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17867,6 +17597,9 @@
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1783791"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -17932,6 +17665,7 @@
      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008551"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -17972,6 +17706,9 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261252"
     }
    ],
+   "composers": [
+    "j-strauss"
+   ],
    "programs": []
   },
   {
@@ -17996,6 +17733,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37895&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18028,6 +17766,9 @@
      "url": "https://ticket.yes24.com/Perf/60955"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -18056,6 +17797,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261298"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18080,6 +17822,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016878"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18112,6 +17855,9 @@
      "url": "https://ticket.yes24.com/Perf/60956"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -18131,6 +17877,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1791920"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18155,6 +17902,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015919"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18215,6 +17963,9 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017150"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -18239,6 +17990,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25665&s_idx=11&vwY=2026&vwM=&se_idx="
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18267,6 +18019,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017240"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18291,6 +18044,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016782"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18339,6 +18093,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015464"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18379,6 +18134,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261273"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18411,6 +18167,9 @@
      "url": "https://ticket.yes24.com/Perf/60957"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -18434,6 +18193,11 @@
      "provider": "더하우스콘서트",
      "url": "https://thehouseconcert.com/sub/concert/schedule_view.php?idx=1521"
     }
+   ],
+   "composers": [
+    "beethoven",
+    "schubert",
+    "liszt"
    ],
    "programs": [
     {
@@ -18546,6 +18310,7 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26006"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18590,6 +18355,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37792&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18634,6 +18400,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37793&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18661,6 +18428,11 @@
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016238"
     }
+   ],
+   "composers": [
+    "saint-saens",
+    "verdi",
+    "telemann"
    ],
    "programs": [
     {
@@ -18805,6 +18577,7 @@
      "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4464"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18857,6 +18630,7 @@
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37794&menuNo=200320"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18885,6 +18659,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015733"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18921,6 +18696,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015594"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -18957,6 +18733,9 @@
      "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25999"
     }
    ],
+   "composers": [
+    "beethoven"
+   ],
    "programs": []
   },
   {
@@ -18985,6 +18764,7 @@
      "url": "https://www.lotteconcerthall.com/product/performance/261241"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -19013,6 +18793,7 @@
      "url": "https://booking.naver.com/booking/12/bizes/1787541"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -19057,6 +18838,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015664"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -19092,6 +18874,9 @@
      "provider": "놀유니버스",
      "url": "https://nol.yanolja.com/ticket/products/26016347"
     }
+   ],
+   "composers": [
+    "beethoven"
    ],
    "programs": []
   },
@@ -19133,6 +18918,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016233"
     }
    ],
+   "composers": [],
    "programs": []
   },
   {
@@ -19161,6 +18947,7 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016781"
     }
    ],
+   "composers": [],
    "programs": []
   }
  ]

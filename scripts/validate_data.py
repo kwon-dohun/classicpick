@@ -168,7 +168,7 @@ def validate_seed_fresh() -> None:
 
 
 def validate_web_copy() -> None:
-    for f in ("master_works_150.json", "mock_concerts.json"):
+    for f in ("master_works_150.json", "mock_concerts.json", "composers.json"):
         a, b = ROOT / "data" / f, ROOT / "web" / "data" / f
         check(b.exists() and filecmp.cmp(a, b, shallow=False), f"web/data/{f} 가 data/{f} 와 다름 → (cd web && npm run sync-data)")
 

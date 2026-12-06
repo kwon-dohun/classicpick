@@ -1,0 +1,1025 @@
+{
+ "composers": [
+  {
+   "slug": "beethoven",
+   "name_full_en": "Ludwig van Beethoven",
+   "name_en": "Beethoven",
+   "name_ko": "베토벤",
+   "born": 1770,
+   "died": 1827,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "베토벤",
+    "베토픈"
+   ],
+   "aliases_en": [
+    "Beethoven"
+   ]
+  },
+  {
+   "slug": "mozart",
+   "name_full_en": "Wolfgang Amadeus Mozart",
+   "name_en": "Mozart",
+   "name_ko": "모차르트",
+   "born": 1756,
+   "died": 1791,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "모차르트"
+   ],
+   "aliases_en": [
+    "Mozart"
+   ]
+  },
+  {
+   "slug": "haydn",
+   "name_full_en": "Joseph Haydn",
+   "name_en": "Haydn",
+   "name_ko": "하이든",
+   "born": 1732,
+   "died": 1809,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "하이든"
+   ],
+   "aliases_en": [
+    "Haydn"
+   ]
+  },
+  {
+   "slug": "schubert",
+   "name_full_en": "Franz Schubert",
+   "name_en": "Schubert",
+   "name_ko": "슈베르트",
+   "born": 1797,
+   "died": 1828,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "슈베르트"
+   ],
+   "aliases_en": [
+    "Schubert"
+   ]
+  },
+  {
+   "slug": "mendelssohn",
+   "name_full_en": "Felix Mendelssohn",
+   "name_en": "Mendelssohn",
+   "name_ko": "멘델스존",
+   "born": 1809,
+   "died": 1847,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "멘델스존",
+    "멘델스죤"
+   ],
+   "aliases_en": [
+    "Mendelssohn"
+   ]
+  },
+  {
+   "slug": "schumann",
+   "name_full_en": "Robert Schumann",
+   "name_en": "Schumann",
+   "name_ko": "슈만",
+   "born": 1810,
+   "died": 1856,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "슈만"
+   ],
+   "aliases_en": [
+    "Schumann"
+   ]
+  },
+  {
+   "slug": "brahms",
+   "name_full_en": "Johannes Brahms",
+   "name_en": "Brahms",
+   "name_ko": "브람스",
+   "born": 1833,
+   "died": 1897,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "브람스"
+   ],
+   "aliases_en": [
+    "Brahms"
+   ]
+  },
+  {
+   "slug": "dvorak",
+   "name_full_en": "Antonín Dvořák",
+   "name_en": "Dvořák",
+   "name_ko": "드보르자크",
+   "born": 1841,
+   "died": 1904,
+   "country_ko": "체코",
+   "aliases_ko": [
+    "드보르자크",
+    "드보르작",
+    "드보르쟈크"
+   ],
+   "aliases_en": [
+    "Dvorak",
+    "Dvořák"
+   ]
+  },
+  {
+   "slug": "tchaikovsky",
+   "name_full_en": "Pyotr Ilyich Tchaikovsky",
+   "name_en": "Tchaikovsky",
+   "name_ko": "차이콥스키",
+   "born": 1840,
+   "died": 1893,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "차이코프스키",
+    "차이콥스키"
+   ],
+   "aliases_en": [
+    "Tchaikovsky",
+    "Tchaikowsky",
+    "Chaikovsky"
+   ]
+  },
+  {
+   "slug": "bruckner",
+   "name_full_en": "Anton Bruckner",
+   "name_en": "Bruckner",
+   "name_ko": "브루크너",
+   "born": 1824,
+   "died": 1896,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "브루크너",
+    "브루크네르"
+   ],
+   "aliases_en": [
+    "Bruckner"
+   ]
+  },
+  {
+   "slug": "mahler",
+   "name_full_en": "Gustav Mahler",
+   "name_en": "Mahler",
+   "name_ko": "말러",
+   "born": 1860,
+   "died": 1911,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "말러",
+    "말레르"
+   ],
+   "aliases_en": [
+    "Mahler"
+   ]
+  },
+  {
+   "slug": "franck",
+   "name_full_en": "César Franck",
+   "name_en": "Franck",
+   "name_ko": "프랑크",
+   "born": 1822,
+   "died": 1890,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "세자르 프랑크",
+    "프랑크"
+   ],
+   "aliases_en": [
+    "Franck"
+   ]
+  },
+  {
+   "slug": "saint-saens",
+   "name_full_en": "Camille Saint-Saëns",
+   "name_en": "Saint-Saëns",
+   "name_ko": "생상스",
+   "born": 1835,
+   "died": 1921,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "생상",
+    "생상스"
+   ],
+   "aliases_en": [
+    "Saint-Saens",
+    "Saint-Saëns",
+    "Saint Saens"
+   ]
+  },
+  {
+   "slug": "berlioz",
+   "name_full_en": "Hector Berlioz",
+   "name_en": "Berlioz",
+   "name_ko": "베를리오즈",
+   "born": 1803,
+   "died": 1869,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "베를리오즈"
+   ],
+   "aliases_en": [
+    "Berlioz"
+   ]
+  },
+  {
+   "slug": "sibelius",
+   "name_full_en": "Jean Sibelius",
+   "name_en": "Sibelius",
+   "name_ko": "시벨리우스",
+   "born": 1865,
+   "died": 1957,
+   "country_ko": "핀란드",
+   "aliases_ko": [
+    "시벨리우스"
+   ],
+   "aliases_en": [
+    "Sibelius"
+   ]
+  },
+  {
+   "slug": "rachmaninoff",
+   "name_full_en": "Sergei Rachmaninoff",
+   "name_en": "Rachmaninoff",
+   "name_ko": "라흐마니노프",
+   "born": 1873,
+   "died": 1943,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "라흐마니노브",
+    "라흐마니노프"
+   ],
+   "aliases_en": [
+    "Rachmaninoff",
+    "Rachmaninov",
+    "Rakhmaninov"
+   ]
+  },
+  {
+   "slug": "shostakovich",
+   "name_full_en": "Dmitri Shostakovich",
+   "name_en": "Shostakovich",
+   "name_ko": "쇼스타코비치",
+   "born": 1906,
+   "died": 1975,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "쇼스타코비치"
+   ],
+   "aliases_en": [
+    "Shostakovich"
+   ]
+  },
+  {
+   "slug": "prokofiev",
+   "name_full_en": "Sergei Prokofiev",
+   "name_en": "Prokofiev",
+   "name_ko": "프로코피예프",
+   "born": 1891,
+   "died": 1953,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "프로코피에프",
+    "프로코피예프"
+   ],
+   "aliases_en": [
+    "Prokofiev"
+   ]
+  },
+  {
+   "slug": "chopin",
+   "name_full_en": "Frédéric Chopin",
+   "name_en": "Chopin",
+   "name_ko": "쇼팽",
+   "born": 1810,
+   "died": 1849,
+   "country_ko": "폴란드",
+   "aliases_ko": [
+    "쇼팽"
+   ],
+   "aliases_en": [
+    "Chopin"
+   ]
+  },
+  {
+   "slug": "grieg",
+   "name_full_en": "Edvard Grieg",
+   "name_en": "Grieg",
+   "name_ko": "그리그",
+   "born": 1843,
+   "died": 1907,
+   "country_ko": "노르웨이",
+   "aliases_ko": [
+    "그리그"
+   ],
+   "aliases_en": [
+    "Grieg"
+   ]
+  },
+  {
+   "slug": "liszt",
+   "name_full_en": "Franz Liszt",
+   "name_en": "Liszt",
+   "name_ko": "리스트",
+   "born": 1811,
+   "died": 1886,
+   "country_ko": "헝가리",
+   "aliases_ko": [
+    "리스트",
+    "프란츠 리스트"
+   ],
+   "aliases_en": [
+    "Liszt"
+   ]
+  },
+  {
+   "slug": "ravel",
+   "name_full_en": "Maurice Ravel",
+   "name_en": "Ravel",
+   "name_ko": "라벨",
+   "born": 1875,
+   "died": 1937,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "라벨"
+   ],
+   "aliases_en": [
+    "Ravel"
+   ]
+  },
+  {
+   "slug": "gershwin",
+   "name_full_en": "George Gershwin",
+   "name_en": "Gershwin",
+   "name_ko": "거슈윈",
+   "born": 1898,
+   "died": 1937,
+   "country_ko": "미국",
+   "aliases_ko": [
+    "거쉬인",
+    "거쉰",
+    "거슈윈"
+   ],
+   "aliases_en": [
+    "Gershwin"
+   ]
+  },
+  {
+   "slug": "bruch",
+   "name_full_en": "Max Bruch",
+   "name_en": "Bruch",
+   "name_ko": "브루흐",
+   "born": 1838,
+   "died": 1920,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "브루흐"
+   ],
+   "aliases_en": [
+    "Bruch"
+   ]
+  },
+  {
+   "slug": "lalo",
+   "name_full_en": "Édouard Lalo",
+   "name_en": "Lalo",
+   "name_ko": "랄로",
+   "born": 1823,
+   "died": 1892,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "에두아르 랄로"
+   ],
+   "aliases_en": [
+    "Lalo"
+   ]
+  },
+  {
+   "slug": "vivaldi",
+   "name_full_en": "Antonio Vivaldi",
+   "name_en": "Vivaldi",
+   "name_ko": "비발디",
+   "born": 1678,
+   "died": 1741,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "비발디"
+   ],
+   "aliases_en": [
+    "Vivaldi"
+   ]
+  },
+  {
+   "slug": "bach",
+   "name_full_en": "Johann Sebastian Bach",
+   "name_en": "Bach",
+   "name_ko": "바흐",
+   "born": 1685,
+   "died": 1750,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "바흐"
+   ],
+   "aliases_en": [
+    "Bach"
+   ]
+  },
+  {
+   "slug": "paganini",
+   "name_full_en": "Niccolò Paganini",
+   "name_en": "Paganini",
+   "name_ko": "파가니니",
+   "born": 1782,
+   "died": 1840,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "파가니니"
+   ],
+   "aliases_en": [
+    "Paganini"
+   ]
+  },
+  {
+   "slug": "elgar",
+   "name_full_en": "Edward Elgar",
+   "name_en": "Elgar",
+   "name_ko": "엘가",
+   "born": 1857,
+   "died": 1934,
+   "country_ko": "영국",
+   "aliases_ko": [
+    "엘가"
+   ],
+   "aliases_en": [
+    "Elgar"
+   ]
+  },
+  {
+   "slug": "rodrigo",
+   "name_full_en": "Joaquín Rodrigo",
+   "name_en": "Rodrigo",
+   "name_ko": "로드리고",
+   "born": 1901,
+   "died": 1999,
+   "country_ko": "스페인",
+   "aliases_ko": [
+    "로드리고",
+    "호아킨 로드리고"
+   ],
+   "aliases_en": [
+    "Rodrigo"
+   ]
+  },
+  {
+   "slug": "rossini",
+   "name_full_en": "Gioachino Rossini",
+   "name_en": "Rossini",
+   "name_ko": "로시니",
+   "born": 1792,
+   "died": 1868,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "로시니"
+   ],
+   "aliases_en": [
+    "Rossini"
+   ]
+  },
+  {
+   "slug": "weber",
+   "name_full_en": "Carl Maria von Weber",
+   "name_en": "Weber",
+   "name_ko": "베버",
+   "born": 1786,
+   "died": 1826,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "카를 마리아 폰 베버"
+   ],
+   "aliases_en": [
+    "Carl Maria von Weber"
+   ]
+  },
+  {
+   "slug": "wagner",
+   "name_full_en": "Richard Wagner",
+   "name_en": "Wagner",
+   "name_ko": "바그너",
+   "born": 1813,
+   "died": 1883,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "바그너",
+    "바그네르"
+   ],
+   "aliases_en": [
+    "Wagner"
+   ]
+  },
+  {
+   "slug": "verdi",
+   "name_full_en": "Giuseppe Verdi",
+   "name_en": "Verdi",
+   "name_ko": "베르디",
+   "born": 1813,
+   "died": 1901,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "베르디"
+   ],
+   "aliases_en": [
+    "Verdi"
+   ]
+  },
+  {
+   "slug": "smetana",
+   "name_full_en": "Bedřich Smetana",
+   "name_en": "Smetana",
+   "name_ko": "스메타나",
+   "born": 1824,
+   "died": 1884,
+   "country_ko": "체코",
+   "aliases_ko": [
+    "스메타나"
+   ],
+   "aliases_en": [
+    "Smetana"
+   ]
+  },
+  {
+   "slug": "mussorgsky",
+   "name_full_en": "Modest Mussorgsky",
+   "name_en": "Mussorgsky",
+   "name_ko": "무소륵스키",
+   "born": 1839,
+   "died": 1881,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "무소르그스키",
+    "무소르크스키",
+    "무소륵스키"
+   ],
+   "aliases_en": [
+    "Mussorgsky",
+    "Moussorgsky"
+   ]
+  },
+  {
+   "slug": "rimsky-korsakov",
+   "name_full_en": "Nikolai Rimsky-Korsakov",
+   "name_en": "Rimsky-Korsakov",
+   "name_ko": "림스키코르사코프",
+   "born": 1844,
+   "died": 1908,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "림스키 코르사코프",
+    "림스키-코르사코프",
+    "림스키코르사코프"
+   ],
+   "aliases_en": [
+    "Rimsky-Korsakov",
+    "Rimsky Korsakov"
+   ]
+  },
+  {
+   "slug": "borodin",
+   "name_full_en": "Alexander Borodin",
+   "name_en": "Borodin",
+   "name_ko": "보로딘",
+   "born": 1833,
+   "died": 1887,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "보로딘"
+   ],
+   "aliases_en": [
+    "Borodin"
+   ]
+  },
+  {
+   "slug": "r-strauss",
+   "name_full_en": "Richard Strauss",
+   "name_en": "R. Strauss",
+   "name_ko": "R. 슈트라우스",
+   "born": 1864,
+   "died": 1949,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "R. 슈트라우스",
+    "리하르트 슈트라우스",
+    "리햐르트 슈트라우스"
+   ],
+   "aliases_en": [
+    "Richard Strauss",
+    "R. Strauss"
+   ]
+  },
+  {
+   "slug": "debussy",
+   "name_full_en": "Claude Debussy",
+   "name_en": "Debussy",
+   "name_ko": "드뷔시",
+   "born": 1862,
+   "died": 1918,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "드뷔시",
+    "드뷔씨",
+    "드뷰시"
+   ],
+   "aliases_en": [
+    "Debussy"
+   ]
+  },
+  {
+   "slug": "stravinsky",
+   "name_full_en": "Igor Stravinsky",
+   "name_en": "Stravinsky",
+   "name_ko": "스트라빈스키",
+   "born": 1882,
+   "died": 1971,
+   "country_ko": "러시아",
+   "aliases_ko": [
+    "스트라빈스키"
+   ],
+   "aliases_en": [
+    "Stravinsky"
+   ]
+  },
+  {
+   "slug": "holst",
+   "name_full_en": "Gustav Holst",
+   "name_en": "Holst",
+   "name_ko": "홀스트",
+   "born": 1874,
+   "died": 1934,
+   "country_ko": "영국",
+   "aliases_ko": [
+    "홀스트"
+   ],
+   "aliases_en": [
+    "Holst"
+   ]
+  },
+  {
+   "slug": "dukas",
+   "name_full_en": "Paul Dukas",
+   "name_en": "Dukas",
+   "name_ko": "뒤카",
+   "born": 1865,
+   "died": 1935,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "폴 뒤카"
+   ],
+   "aliases_en": [
+    "Dukas"
+   ]
+  },
+  {
+   "slug": "barber",
+   "name_full_en": "Samuel Barber",
+   "name_en": "Barber",
+   "name_ko": "바버",
+   "born": 1910,
+   "died": 1981,
+   "country_ko": "미국",
+   "aliases_ko": [
+    "사무엘 바버",
+    "새뮤얼 바버"
+   ],
+   "aliases_en": [
+    "Samuel Barber"
+   ]
+  },
+  {
+   "slug": "bartok",
+   "name_full_en": "Béla Bartók",
+   "name_en": "Bartók",
+   "name_ko": "버르토크",
+   "born": 1881,
+   "died": 1945,
+   "country_ko": "헝가리",
+   "aliases_ko": [
+    "바르톡",
+    "버르토크"
+   ],
+   "aliases_en": [
+    "Bartok",
+    "Bartók"
+   ]
+  },
+  {
+   "slug": "respighi",
+   "name_full_en": "Ottorino Respighi",
+   "name_en": "Respighi",
+   "name_ko": "레스피기",
+   "born": 1879,
+   "died": 1936,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "레스피기"
+   ],
+   "aliases_en": [
+    "Respighi"
+   ]
+  },
+  {
+   "slug": "britten",
+   "name_full_en": "Benjamin Britten",
+   "name_en": "Britten",
+   "name_ko": "브리튼",
+   "born": 1913,
+   "died": 1976,
+   "country_ko": "영국",
+   "aliases_ko": [
+    "브리튼"
+   ],
+   "aliases_en": [
+    "Britten"
+   ]
+  },
+  {
+   "slug": "handel",
+   "name_full_en": "George Frideric Handel",
+   "name_en": "Handel",
+   "name_ko": "헨델",
+   "born": 1685,
+   "died": 1759,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "헨델"
+   ],
+   "aliases_en": [
+    "Handel",
+    "Händel"
+   ]
+  },
+  {
+   "slug": "puccini",
+   "name_full_en": "Giacomo Puccini",
+   "name_en": "Puccini",
+   "name_ko": "푸치니",
+   "born": 1858,
+   "died": 1924,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "푸치니"
+   ],
+   "aliases_en": [
+    "Puccini"
+   ]
+  },
+  {
+   "slug": "faure",
+   "name_full_en": "Gabriel Fauré",
+   "name_en": "Fauré",
+   "name_ko": "포레",
+   "born": 1845,
+   "died": 1924,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "가브리엘 포레",
+    "포레"
+   ],
+   "aliases_en": [
+    "Fauré",
+    "Faure"
+   ]
+  },
+  {
+   "slug": "satie",
+   "name_full_en": "Erik Satie",
+   "name_en": "Satie",
+   "name_ko": "사티",
+   "born": 1866,
+   "died": 1925,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "사티",
+    "에릭 사티"
+   ],
+   "aliases_en": [
+    "Satie"
+   ]
+  },
+  {
+   "slug": "bizet",
+   "name_full_en": "Georges Bizet",
+   "name_en": "Bizet",
+   "name_ko": "비제",
+   "born": 1838,
+   "died": 1875,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "비제"
+   ],
+   "aliases_en": [
+    "Bizet"
+   ]
+  },
+  {
+   "slug": "j-strauss",
+   "name_full_en": "Johann Strauss II",
+   "name_en": "J. Strauss II",
+   "name_ko": "J. 슈트라우스",
+   "born": 1825,
+   "died": 1899,
+   "country_ko": "오스트리아",
+   "aliases_ko": [
+    "요한 슈트라우스",
+    "요한슈트라우스"
+   ],
+   "aliases_en": [
+    "Johann Strauss",
+    "J. Strauss"
+   ]
+  },
+  {
+   "slug": "piazzolla",
+   "name_full_en": "Astor Piazzolla",
+   "name_en": "Piazzolla",
+   "name_ko": "피아졸라",
+   "born": 1921,
+   "died": 1992,
+   "country_ko": "아르헨티나",
+   "aliases_ko": [
+    "피아졸라"
+   ],
+   "aliases_en": [
+    "Piazzolla"
+   ]
+  },
+  {
+   "slug": "bernstein",
+   "name_full_en": "Leonard Bernstein",
+   "name_en": "Bernstein",
+   "name_ko": "번스타인",
+   "born": 1918,
+   "died": 1990,
+   "country_ko": "미국",
+   "aliases_ko": [
+    "번스타인"
+   ],
+   "aliases_en": [
+    "Bernstein"
+   ]
+  },
+  {
+   "slug": "scarlatti",
+   "name_full_en": "Domenico Scarlatti",
+   "name_en": "Scarlatti",
+   "name_ko": "스카를라티",
+   "born": 1685,
+   "died": 1757,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "스카를라티"
+   ],
+   "aliases_en": [
+    "Scarlatti"
+   ]
+  },
+  {
+   "slug": "telemann",
+   "name_full_en": "Georg Philipp Telemann",
+   "name_en": "Telemann",
+   "name_ko": "텔레만",
+   "born": 1681,
+   "died": 1767,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "텔레만"
+   ],
+   "aliases_en": [
+    "Telemann"
+   ]
+  },
+  {
+   "slug": "offenbach",
+   "name_full_en": "Jacques Offenbach",
+   "name_en": "Offenbach",
+   "name_ko": "오펜바흐",
+   "born": 1819,
+   "died": 1880,
+   "country_ko": "프랑스",
+   "aliases_ko": [
+    "오펜바흐"
+   ],
+   "aliases_en": [
+    "Offenbach"
+   ]
+  },
+  {
+   "slug": "albeniz",
+   "name_full_en": "Isaac Albéniz",
+   "name_en": "Albéniz",
+   "name_ko": "알베니스",
+   "born": 1860,
+   "died": 1909,
+   "country_ko": "스페인",
+   "aliases_ko": [
+    "알베니스",
+    "알베니즈"
+   ],
+   "aliases_en": [
+    "Albeniz",
+    "Albéniz"
+   ]
+  },
+  {
+   "slug": "granados",
+   "name_full_en": "Enrique Granados",
+   "name_en": "Granados",
+   "name_ko": "그라나도스",
+   "born": 1867,
+   "died": 1916,
+   "country_ko": "스페인",
+   "aliases_ko": [
+    "그라나도스"
+   ],
+   "aliases_en": [
+    "Granados"
+   ]
+  },
+  {
+   "slug": "janacek",
+   "name_full_en": "Leoš Janáček",
+   "name_en": "Janáček",
+   "name_ko": "야나체크",
+   "born": 1854,
+   "died": 1928,
+   "country_ko": "체코",
+   "aliases_ko": [
+    "야나체크"
+   ],
+   "aliases_en": [
+    "Janacek",
+    "Janáček"
+   ]
+  },
+  {
+   "slug": "clara-schumann",
+   "name_full_en": "Clara Schumann",
+   "name_en": "C. Schumann",
+   "name_ko": "클라라 슈만",
+   "born": 1819,
+   "died": 1896,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "클라라 슈만"
+   ],
+   "aliases_en": [
+    "Clara Schumann"
+   ]
+  },
+  {
+   "slug": "pachelbel",
+   "name_full_en": "Johann Pachelbel",
+   "name_en": "Pachelbel",
+   "name_ko": "파헬벨",
+   "born": 1653,
+   "died": 1706,
+   "country_ko": "독일",
+   "aliases_ko": [
+    "파헬벨"
+   ],
+   "aliases_en": [
+    "Pachelbel"
+   ]
+  },
+  {
+   "slug": "monteverdi",
+   "name_full_en": "Claudio Monteverdi",
+   "name_en": "Monteverdi",
+   "name_ko": "몬테베르디",
+   "born": 1567,
+   "died": 1643,
+   "country_ko": "이탈리아",
+   "aliases_ko": [
+    "몬테베르디"
+   ],
+   "aliases_en": [
+    "Monteverdi"
+   ]
+  },
+  {
+   "slug": "sarasate",
+   "name_full_en": "Pablo de Sarasate",
+   "name_en": "Sarasate",
+   "name_ko": "사라사테",
+   "born": 1844,
+   "died": 1908,
+   "country_ko": "스페인",
+   "aliases_ko": [
+    "사라사테"
+   ],
+   "aliases_en": [
+    "Sarasate"
+   ]
+  }
+ ]
+}

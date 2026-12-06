@@ -14,7 +14,7 @@ if (!src) {
   process.exit(1);
 }
 mkdirSync(dest, { recursive: true });
-for (const f of ["master_works_150.json", "mock_concerts.json"]) {
+for (const f of ["master_works_150.json", "mock_concerts.json", "composers.json"]) {
   copyFileSync(join(src, f), join(dest, f));
   console.log(`복사: ${join(src, f)} -> ${join(dest, f)}`);
 }
