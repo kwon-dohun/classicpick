@@ -28,11 +28,6 @@ interface Props {
   kindCounts: Record<Kind, number>;
   scopeCounts: Record<Scope, number>;
   resultCount: number;
-  /** 범위 칩을 따로 보여 주는 화면에서는 숨긴다 */
-  hideScope?: boolean;
-  /** 곡 하이라이트가 있는 공연만 보기 (주면 칩이 생긴다) */
-  listenOnly?: boolean;
-  onListenOnly?: (on: boolean) => void;
   /** dark = 포스터 피드 위(유리 질감), light = 목록 */
   tone?: "dark" | "light";
 }
@@ -54,7 +49,7 @@ function Chip({ active, tone, onClick, children, label }: { active: boolean; ton
   );
 }
 
-export function FilterChips({ filters, onChange, months, venues, kindCounts, scopeCounts, resultCount, hideScope, listenOnly, onListenOnly, tone = "light" }: Props) {
+export function FilterChips({ filters, onChange, months, venues, kindCounts, scopeCounts, resultCount, tone = "light" }: Props) {
   const [open, setOpen] = useState<Which | null>(null);
   const close = () => setOpen(null);
   const set = (patch: Partial<Filters>) => {
@@ -66,17 +61,10 @@ export function FilterChips({ filters, onChange, months, venues, kindCounts, sco
   return (
     <>
       <div className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4" role="group" aria-label="공연 필터">
-        {!hideScope && (
-          <Chip tone={tone} active={filters.scope !== "major"} onClick={() => setOpen("scope")}>
-            {SCOPE_LABEL[filters.scope]}
-            {caret}
-          </Chip>
-        )}
-        {onListenOnly && (
-          <Chip tone={tone} active={Boolean(listenOnly)} onClick={() => onListenOnly(!listenOnly)}>
-            ▶ 들어볼 수 있는 공연
-          </Chip>
-        )}
+        <Chip tone={tone} active={filters.scope !== "major"} onClick={() => setOpen("scope")}>
+          {SCOPE_LABEL[filters.scope]}
+          {caret}
+        </Chip>
         <Chip tone={tone} active={Boolean(filters.when || filters.month)} onClick={() => setOpen("when")}>
           {filters.when ? WHEN_LABEL[filters.when] : (filters.month ?? "날짜")}
           {caret}
@@ -93,8 +81,8 @@ export function FilterChips({ filters, onChange, months, venues, kindCounts, sco
           <Search className="h-4 w-4" aria-hidden />
           {filters.query.trim() && <span className="max-w-[88px] truncate">{filters.query.trim()}</span>}
         </Chip>
-        {(isFiltered(filters) || listenOnly) && (
-          <Chip tone={tone} active={false} onClick={() => { onChange({ ...EMPTY_FILTERS, scope: filters.scope }); onListenOnly?.(false); }} label="필터 초기화">
+        {isFiltered(filters) && (
+          <Chip tone={tone} active={false} onClick={() => onChange(EMPTY_FILTERS)} label="필터 초기화">
             <X className="h-4 w-4" aria-hidden /> 초기화
           </Chip>
         )}
