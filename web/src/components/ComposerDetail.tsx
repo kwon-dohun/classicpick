@@ -118,7 +118,7 @@ export function ComposerDetail({ slug }: { slug: string }) {
       <ListenFirst works={works} concerts={concerts} />
       <div className="mt-10 flex items-baseline justify-between">
         <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-mute">Upcoming {concerts.length}</p>
-        <Link href="/schedule" className="text-[13px] font-bold text-velvet">전체 일정 →</Link>
+        <Link href="/" className="text-[13px] font-bold text-velvet">전체 일정 →</Link>
       </div>
       <ul className="mt-3">
         {concerts.length ? concerts.map((x, i) => <ConcertRow key={x.id} concert={x} big={i === 0} />) : <li className="border-t border-line py-6 text-sm text-mute">예정된 공연이 없어요.</li>}

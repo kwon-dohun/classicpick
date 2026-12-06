@@ -7,8 +7,8 @@ import { Wordmark } from "@/components/Logo";
 import { useFavorites } from "@/lib/favorites";
 
 const NAV = [
-  { href: "/", label: "작곡가" },
-  { href: "/schedule", label: "일정" },
+  { href: "/", label: "일정" },
+  { href: "/composers", label: "작곡가" },
   { href: "/my", label: "내 목록" },
 ];
 
@@ -16,7 +16,7 @@ const NAV = [
 export function SideRail() {
   const pathname = usePathname();
   const { ids } = useFavorites();
-  const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/composers") : pathname.startsWith(href));
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
   return (
     <aside className="fixed inset-y-0 left-0 z-40 hidden w-[256px] flex-col border-r border-line bg-ivory px-8 py-8 lg:flex" aria-label="사이드 메뉴">
       <Link href="/" aria-label="classicpick 홈" className="press block"><Wordmark className="h-[56px] w-auto" /></Link>

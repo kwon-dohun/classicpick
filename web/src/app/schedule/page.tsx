@@ -1,8 +1,6 @@
-import type { Metadata } from "next";
-import { ScheduleView } from "@/components/ScheduleView";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = { title: "일정" };
-
+/** 일정이 홈(/)이 되었다. 기존 링크 호환용 */
 export default function SchedulePage() {
-  return <ScheduleView />;
+  redirect("/");
 }

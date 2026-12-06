@@ -107,7 +107,7 @@ export function MyList() {
           </div>
           <p className="mt-6 text-[18px] font-bold">아직 저장한 공연이 없어요</p>
           <p className="mt-2 text-[14px] font-light text-mute">공연 상세 오른쪽 위의 북마크를 누르면 여기에 모여요.</p>
-          <Link href="/schedule" className="press mt-6 inline-flex h-12 items-center rounded-full bg-ink px-6 text-[14px] font-bold text-white">
+          <Link href="/" className="press mt-6 inline-flex h-12 items-center rounded-full bg-ink px-6 text-[14px] font-bold text-white">
             일정 둘러보기
           </Link>
         </div>

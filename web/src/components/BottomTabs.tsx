@@ -7,8 +7,8 @@ import { useEffect, useRef } from "react";
 import { useFavorites } from "@/lib/favorites";
 
 const TABS = [
-  { href: "/", label: "작곡가", Icon: Music2 },
-  { href: "/schedule", label: "일정", Icon: CalendarDays },
+  { href: "/", label: "일정", Icon: CalendarDays },
+  { href: "/composers", label: "작곡가", Icon: Music2 },
   { href: "/my", label: "내 목록", Icon: Bookmark },
 ] as const;
 
@@ -32,7 +32,7 @@ export function BottomTabs() {
   }, [hidden]);
 
   if (hidden) return null;
-  const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/composers") : pathname.startsWith(href));
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
     <nav
