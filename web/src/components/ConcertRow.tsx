@@ -1,6 +1,7 @@
 "use client";
 
 import { Pause, Play } from "lucide-react";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { usePlayer } from "@/components/PlayerProvider";
 import { isOngoing, tracksOfConcert } from "@/lib/filter";
@@ -8,7 +9,7 @@ import { kstParts, venueShort } from "@/lib/format";
 import type { Concert } from "@/types/domain";
 
 /** 공연 한 줄: 큰 날짜(Serif) · 공연명 · 공연장 · 우측 ▶ 30초 듣기. big=가장 가까운 첫 공연 */
-export function ConcertRow({ concert, big = false, sub }: { concert: Concert; big?: boolean; sub?: string }) {
+export function ConcertRow({ concert, big = false, sub, badge, trailing }: { concert: Concert; big?: boolean; sub?: string; badge?: string; trailing?: ReactNode }) {
   const { current, playing, playQueue, togglePlayPause } = usePlayer();
   const tracks = tracksOfConcert(concert);
   const active = tracks.some((t) => t.key === current?.key);
@@ -19,13 +20,14 @@ export function ConcertRow({ concert, big = false, sub }: { concert: Concert; bi
   return (
     <li className={`relative flex items-center gap-3 border-t border-line ${big ? "py-5" : "py-4"}`}>
       <Link href={`/concerts/${encodeURIComponent(concert.id)}`} className="flex min-w-0 flex-1 items-center gap-3" aria-label={`${concert.title} 상세`}>
-        <span className={`font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
+        <span className={`shrink-0 font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
         <span className="min-w-0">
+          {badge && <span className="mb-0.5 block font-mono text-[11px] font-medium text-velvet">{badge}</span>}
           <span className="block truncate text-[15px] font-bold text-ink">{concert.title}</span>
           <span className="mt-0.5 block truncate text-[12px] text-mute">{sub ?? `${venueShort(concert.venue)}${concert.region ? ` · ${concert.region}` : ""}`}</span>
         </span>
       </Link>
-      <button
+      {trailing ?? <button
         type="button"
         disabled={!tracks.length}
         onClick={() => (active ? togglePlayPause() : playQueue(tracks, 0))}
@@ -35,7 +37,7 @@ export function ConcertRow({ concert, big = false, sub }: { concert: Concert; bi
         }`}
       >
         {active && playing ? <Pause className="h-4 w-4 fill-current" aria-hidden /> : <Play className="h-4 w-4 fill-current" aria-hidden />}
-      </button>
+      </button>}
     </li>
   );
 }

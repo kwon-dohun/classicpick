@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart } from "lucide-react";
+import { Bookmark } from "lucide-react";
 import { useFavorites } from "@/lib/favorites";
 
 interface Props {
@@ -24,8 +24,8 @@ export function FavButton({ concertId, variant = "icon", className = "" }: Props
           on ? "border-velvet bg-rose text-velvet" : "border-line bg-paper text-ink hover:border-velvet/40"
         } ${className}`}
       >
-        <Heart key={String(on)} className={`h-[18px] w-[18px] ${on ? "animate-pop fill-velvet" : ""}`} aria-hidden />
-        {on ? "예습함에 담았어요" : "예습함에 담기"}
+        <Bookmark key={String(on)} className={`h-[18px] w-[18px] ${on ? "animate-pop fill-velvet" : ""}`} aria-hidden />
+        {on ? "저장했어요" : "저장하기"}
       </button>
     );
   }
@@ -35,12 +35,12 @@ export function FavButton({ concertId, variant = "icon", className = "" }: Props
       type="button"
       onClick={() => toggle(concertId)}
       aria-pressed={on}
-      aria-label={on ? "예습함에서 빼기" : "예습함에 담기"}
+      aria-label={on ? "저장 해제" : "저장하기"}
       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition active:scale-90 ${
         on ? "bg-rose text-velvet" : "text-mute hover:bg-sand"
       } ${className}`}
     >
-      <Heart key={String(on)} className={`h-5 w-5 ${on ? "animate-pop fill-velvet" : ""}`} aria-hidden />
+      <Bookmark key={String(on)} className={`h-5 w-5 ${on ? "animate-pop fill-velvet" : ""}`} aria-hidden />
     </button>
   );
 }
