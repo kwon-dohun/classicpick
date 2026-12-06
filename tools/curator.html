@@ -89,6 +89,7 @@
   .empty { padding: 24px 12px; text-align: center; color: var(--mute); }
 
   /* ---------- 자동 수집 후보 ---------- */
+  .tag.auto { background: #fde9b8; color: #7a5200; }
   .cand { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-top: 8px; background: #fff; }
   .cand.using { border-color: var(--velvet); }
   .cand .top { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
@@ -167,6 +168,7 @@
   <h1>클픽 하이라이트 큐레이터 <small>로컬 전용 · 서버로 아무것도 전송하지 않아요</small></h1>
   <span class="spacer"></span>
   <span class="savestate" id="saveState" role="status"></span>
+  <button class="btn gold" id="btnAutoFill" type="button" title="비어 있는 곡 전부에 1순위 후보(★겹침 → 히트맵 → 댓글 → 챕터)를 자동으로 채웁니다. 확정 전까지 '자동(미검수)'로 표시돼요">🪄 자동 지정</button>
   <button class="btn" id="btnLoad" type="button">📂 JSON 불러오기</button>
   <button class="btn primary" id="btnExportBoth" type="button" disabled>⬇ JSON + CSV 내보내기</button>
   <button class="btn sm ghost" id="btnExportJson" type="button" disabled>JSON만</button>
@@ -199,6 +201,7 @@
       <div class="pct"><span id="stPct">0%</span><span id="stExtra"></span></div>
     </div>
     <label class="check"><input type="checkbox" id="fUnfinished"> 미완료만 보기</label>
+    <label class="check"><input type="checkbox" id="fAuto"> 자동 지정(미검수)만 <span id="autoCount" class="hint"></span></label>
     <label class="check" title="히트맵과 댓글이 30초 안에서 겹치는 후보가 있는 곡 — 먼저 처리하면 빨라요"><input type="checkbox" id="fStar"> ★ 겹침 후보 있는 곡만 <span id="starCount" class="hint"></span></label>
     <div class="seg" id="fCats" role="group" aria-label="카테고리"></div>
     <input class="field" id="fQuery" type="search" placeholder="작곡가 검색 (예: 브람스, Brahms)" aria-label="작곡가 검색" autocomplete="off">
@@ -235,6 +238,12 @@
     </section>
 
     <section class="card" id="candCard" hidden>
+      <div class="row" id="altRow" style="margin-bottom:10px;align-items:center;flex-wrap:wrap">
+        <span class="pill" id="altState"></span>
+        <button class="btn sm" id="btnAltPrev" type="button">◀ 이전 구간 <kbd>A</kbd></button>
+        <button class="btn sm primary" id="btnAltNext" type="button">다른 구간 ▶ <kbd>D</kbd></button>
+        <button class="btn sm gold" id="btnConfirmAuto" type="button">✔ 확정 <kbd>C</kbd></button>
+      </div>
       <h3>자동 수집 후보 <span class="hint" id="candHint" style="text-transform:none;letter-spacing:0"></span></h3>
       <div id="candList"></div>
     </section>
@@ -337,8 +346,9 @@
     works: [],            // 1단계 스키마 객체 배열 (원본 순서 유지)
     flags: {},            // slug -> {id, code}  임베드 오류 기록
     sel: null,            // 선택된 slug
-    filter: { unfinished: false, star: false, cat: 'ALL', q: '' },
+    filter: { unfinished: false, star: false, auto: false, cat: 'ALL', q: '' },
     savedAt: null,
+    auto: {},             // slug -> {i}  자동 지정(미검수) 곡. 확정하거나 직접 고치면 사라짐
   };
   const $ = (id) => document.getElementById(id);
   const bySlug = (slug) => S.works.find((w) => w.slug === slug) || null;
@@ -459,8 +469,8 @@
     let parsed;
     try { parsed = JSON.parse(text.replace(/^﻿/, '')); } catch (e) { throw new Error('JSON 파싱 실패: ' + e.message); }
     const { works, warnings } = normalizeWorks(parsed);
-    S.works = works; S.flags = {}; S.sel = null; S.filter = { unfinished: false, cat: 'ALL', q: '' };
-    $('fUnfinished').checked = false; $('fQuery').value = '';
+    S.works = works; S.flags = {}; S.auto = {}; S.sel = null; S.filter = { unfinished: false, star: false, auto: false, cat: 'ALL', q: '' };
+    $('fUnfinished').checked = false; $('fStar').checked = false; $('fAuto').checked = false; $('fQuery').value = '';
     start();
     selectFirstUseful();
     saveNow();
@@ -484,7 +494,7 @@
     if (!S.works.length) return;
     try {
       const savedAt = new Date().toISOString();
-      localStorage.setItem(STORE_KEY, JSON.stringify({ v: 1, savedAt, works: S.works, flags: S.flags, sel: S.sel }));
+      localStorage.setItem(STORE_KEY, JSON.stringify({ v: 1, savedAt, works: S.works, flags: S.flags, sel: S.sel, auto: S.auto }));
       S.savedAt = savedAt;
       $('saveState').textContent = '💾 자동 저장됨 ' + new Date(savedAt).toLocaleTimeString('ko-KR', { hour12: false });
     } catch (e) { $('saveState').textContent = '⚠ 자동 저장 실패 (브라우저 저장공간) — 내보내기로 백업하세요'; }
@@ -498,7 +508,7 @@
     } catch { return null; }
   }
   function restore(d) {
-    S.works = d.works; S.flags = d.flags || {}; S.sel = bySlug(d.sel) ? d.sel : null; S.savedAt = d.savedAt;
+    S.works = d.works; S.flags = d.flags || {}; S.auto = d.auto || {}; S.sel = bySlug(d.sel) ? d.sel : null; S.savedAt = d.savedAt;
     start(); if (!S.sel) selectFirstUseful(); else select(S.sel, true);
     $('saveState').textContent = '💾 저장본 복원됨 ' + new Date(d.savedAt).toLocaleString('ko-KR', { hour12: false });
   }
@@ -541,6 +551,7 @@
       if (S.filter.cat !== 'ALL' && w.category !== S.filter.cat) return false;
       if (S.filter.unfinished && isDone(w)) return false;
       if (S.filter.star && !hasStar(w)) return false;
+      if (S.filter.auto && !S.auto[w.slug]) return false;
       if (q) {
         const hay = [w.composer_ko, w.composer_en, w.title_ko, w.title_en, w.slug].join(' ').toLowerCase().replace(/\s+/g, '');
         if (!hay.includes(q)) return false;
@@ -556,7 +567,8 @@
     $('stPct').textContent = total ? Math.round(done / total * 100) + '% 완료' : '';
     const bad = S.works.filter((w) => statusOf(w) === 'invalid').length;
     const warn = S.works.filter((w) => statusOf(w) === 'warn').length;
-    $('stExtra').textContent = [bad ? `값 오류 ${bad}` : '', warn ? `임베드 불가 ${warn}` : ''].filter(Boolean).join(' · ');
+    const na = Object.keys(S.auto).length; $('autoCount').textContent = na ? `(${na}곡)` : '';
+    $('stExtra').textContent = [na ? `자동 지정 미검수 ${na}` : '', bad ? `값 오류 ${bad}` : '', warn ? `임베드 불가 ${warn}` : ''].filter(Boolean).join(' · ');
     for (const chip of $('fCats').children) {
       const key = chip.dataset.cat;
       const sub = key === 'ALL' ? S.works : S.works.filter((w) => w.category === key);
@@ -576,7 +588,7 @@
       return `<li data-slug="${esc(w.slug)}" class="${w.slug === S.sel ? 'sel' : ''}" title="${esc(w.composer_ko + ' — ' + w.title_ko)} (${STATUS_TEXT[st]})">
         <span class="dot ${st}">${STATUS_MARK[st]}</span>
         <span class="t"><b>${hasStar(w) ? '★ ' : ''}${esc(w.title_ko)}</b><span>${esc(short)} · ${esc(w.highlight_label)}</span></span>
-        <span class="tag">${esc(CATS[w.category] || w.category)}</span></li>`;
+        <span class="tag ${S.auto[w.slug] ? 'auto' : ''}">${S.auto[w.slug] ? '자동' : esc(CATS[w.category] || w.category)}</span></li>`;
     }).join('');
     const selEl = ul.querySelector('li.sel');
     if (selEl && !renderList.noScroll) selEl.scrollIntoView({ block: 'nearest' });
@@ -640,11 +652,80 @@
   /** 데이터 변경의 단일 진입점 */
   function commit() { renderStats(); renderList.noScroll = true; renderList(); renderList.noScroll = false; renderPanelDerived(); scheduleSave(); }
 
+  /* ---- 순위 기반 옵션 (★겹침 → 히트맵 → 댓글 → 챕터/악장영상, 목표 악장 밖은 뒤로) ---- */
+  const isIndexCmt = (m) => (m.text.match(/\d{1,2}:\d{2}/g) || []).length >= 3;
+  const OPT = new Map();
+  function optionsOf(slug) {
+    if (OPT.has(slug)) return OPT.get(slug);
+    const opts = [];
+    (CANDS[slug] || []).forEach((c, ci) => {
+      const rg = c.movement && c.movement.range;
+      const inR = (sec) => !rg || (sec >= rg[0] - 2 && sec < rg[1]);
+      const heats = c.heatmap_highlights || [], cms = (c.comment_highlights || []).filter((m) => !isIndexCmt(m));
+      const near = (h, m) => m.sec >= h.start - 30 && m.sec <= h.end + 30;
+      const push = (k, strength, sec, label) => {
+        const out = !inR(sec);
+        const end = rg && sec < rg[1] ? Math.max(sec + 5, Math.min(sec + 30, rg[1])) : sec + 30;
+        opts.push({ ci, c, k: k + (out ? 10 : 0), strength, sec, end, out, label });
+      };
+      heats.forEach((h, j) => { const m = cms.some((x) => near(h, x)); push(m ? 0 : 1, h.value, h.start, `${m ? '★ ' : ''}히트맵 ${j + 1}`); });
+      cms.forEach((m) => { if (!heats.some((h) => near(h, m))) push(2, m.likes, m.sec, `댓글 ${mmss(m.sec)}`); });
+      if ((c.timing === 'chapter' || c.timing === 'movement_video') && c.start != null) push(3, 0, c.start, c.timing === 'chapter' ? '챕터(악장 시작)' : '악장 영상 처음');
+    });
+    opts.sort((a, b) => a.k - b.k || b.c.score - a.c.score || b.strength - a.strength);
+    const seen = new Set();
+    const uniq = opts.filter((o) => { const key = o.c.video_id + ':' + Math.round(o.sec / 5); if (seen.has(key)) return false; seen.add(key); return true; });
+    OPT.set(slug, uniq); return uniq;
+  }
+  const curIdx = (w) => optionsOf(w.slug).findIndex((o) => o.c.video_id === w.youtube_video_id && w.highlight_start_sec === o.sec);
+
+  function assignOption(w, o) {
+    w.youtube_video_id = o.c.video_id; w.highlight_start_sec = o.sec; w.highlight_end_sec = o.end;
+    delete S.flags[w.slug];
+  }
+  function autoFill() {
+    const targets = S.works.filter((w) => statusOf(w) === 'empty' && optionsOf(w.slug).length);
+    if (!targets.length) { toast('자동으로 채울 빈 곡이 없어요 (후보가 없는 곡은 직접 찾아야 해요)'); return; }
+    if (!confirm(`비어 있는 ${targets.length}곡에 1순위 후보를 자동으로 채울까요?\n\n· 확정 전까지는 '자동(미검수)'로 표시돼요.\n· 이미 입력한 곡은 건드리지 않아요.`)) return;
+    for (const w of targets) { assignOption(w, optionsOf(w.slug)[0]); S.auto[w.slug] = { i: 0 }; }
+    renderAll(); if (cur()) select(S.sel, true); scheduleSave();
+    toast(`자동 지정 ${targets.length}곡 — 곡마다 듣고 [다른 구간] 또는 [확정] 하세요`, 'ok');
+  }
+  function altStep(d) {
+    const w = cur(); if (!w) return;
+    const opts = optionsOf(w.slug); if (!opts.length) { toast('이 곡은 자동 후보가 없어요'); return; }
+    if (!S.auto[w.slug] && statusOf(w) === 'done' && !confirm('이미 확정한 값이에요. 다른 구간으로 바꿀까요?')) return;
+    const i0 = curIdx(w), i = ((i0 < 0 ? (d > 0 ? -1 : 0) : i0) + d + opts.length) % opts.length, o = opts[i];
+    const switching = w.youtube_video_id !== o.c.video_id;
+    assignOption(w, o); S.auto[w.slug] = { i };
+    $('urlIn').value = w.youtube_video_id; $('startIn').value = w.highlight_start_sec; $('endIn').value = w.highlight_end_sec;
+    commit(); renderCands();
+    const go = () => withPlayer((p) => { loadedId = o.c.video_id; p.loadVideoById({ videoId: o.c.video_id, startSeconds: Math.max(0, o.sec - 1) }); });
+    if (switching) setTimeout(go, 600); else go();
+    toast(`구간 ${i + 1}/${opts.length}: ${o.label}${o.out ? ' (다른 악장일 수 있음)' : ''} ${mmss(o.sec)}`, '');
+  }
+  function confirmAuto() {
+    const w = cur(); if (!w) return;
+    if (!S.auto[w.slug]) { toast('이미 확정된 곡이에요'); return; }
+    delete S.auto[w.slug]; commit(); renderCands();
+    toast('✔ 확정했어요', 'ok');
+    const next = S.works.find((x) => S.auto[x.slug]); if (next) select(next.slug);
+  }
+  function renderAlt() {
+    const w = cur(); const row = $('altRow'); if (!w) return;
+    const opts = optionsOf(w.slug); row.hidden = !opts.length; if (!opts.length) return;
+    const i = curIdx(w), a = S.auto[w.slug];
+    const st = $('altState');
+    st.textContent = a ? `🪄 자동 지정(미검수) · ${i >= 0 ? `${i + 1}/${opts.length}` : '수정됨'}` : (i >= 0 ? `후보 ${i + 1}/${opts.length}` : `후보 ${opts.length}개`);
+    st.style.background = a ? '#fde9b8' : ''; st.style.color = a ? '#7a5200' : '';
+    $('btnConfirmAuto').disabled = !a;
+  }
+
   /* ---- 자동 수집 후보 (pipeline/find_highlights.py → data/highlight_candidates.json) ---- */
   let CANDS = {};
   const mmss = (s) => fmtSec(s);
   function renderCands() {
-    const w = cur(); const card = $('candCard');
+    const w = cur(); const card = $('candCard'); renderAlt();
     const list = (w && CANDS[w.slug]) || [];
     card.hidden = list.length === 0;
     if (!list.length) return;
@@ -709,7 +790,7 @@
     try {
       const r = await fetch(new URL('../data/highlight_candidates.json', location.href), { cache: 'no-store' });
       if (!r.ok) return;
-      CANDS = await r.json(); STAR.clear();
+      CANDS = await r.json(); STAR.clear(); OPT.clear();
       $('starCount').textContent = `(${S.works.filter(hasStar).length}곡)`;
       renderCands(); renderList();
     } catch { /* 후보 파일이 없으면 기존 방식 그대로 */ }
@@ -717,6 +798,7 @@
 
   function applyVideoId(id, { fromUrl } = {}) {
     const w = cur(); if (!w || w.youtube_video_id === id) return;
+    delete S.auto[w.slug];
     const hadTimes = w.highlight_start_sec != null || w.highlight_end_sec != null;
     w.youtube_video_id = id;
     if (id != null && hadTimes && confirm('영상이 바뀌었어요.\n기존에 입력한 시작/종료 초를 지울까요?\n(확인 = 지우기, 취소 = 유지)')) {
@@ -730,6 +812,7 @@
 
   function setTime(which, value, { syncInput = true } = {}) {
     const w = cur(); if (!w) return;
+    delete S.auto[w.slug];   // 직접 시각을 고쳤으면 검수한 것으로 본다
     w[which === 'start' ? 'highlight_start_sec' : 'highlight_end_sec'] = value;
     if (syncInput) $(which === 'start' ? 'startIn' : 'endIn').value = value ?? '';
     commit();
@@ -964,6 +1047,7 @@
     const partial = S.works.filter((w) => statusOf(w) === 'partial' && w.youtube_video_id != null).length;
     const warn = S.works.filter((w) => statusOf(w) === 'warn').length;
     const parts = [];
+    const na = Object.keys(S.auto).length; if (na) parts.push(`⚠ 자동 지정 미검수 ${na}곡 포함 — 듣지 않은 값이 마스터에 들어가요`);
     if (partial) parts.push(`영상 ID만 있고 구간이 없는 곡 ${partial}곡`);
     if (warn) parts.push(`임베드 불가로 확인된 곡 ${warn}곡`);
     return parts.length ? ' (참고: ' + parts.join(', ') + ')' : '';
@@ -989,7 +1073,7 @@
   $('btnExportJson').addEventListener('click', () => doExport('json'));
   $('btnExportCsv').addEventListener('click', () => doExport('csv'));
   $('dlgBody').addEventListener('click', (e) => {
-    const go = e.target.closest('[data-go]'); if (go) { $('dlg').close(); S.filter = { unfinished: false, star: false, cat: 'ALL', q: '' }; $('fUnfinished').checked = false; $('fStar').checked = false; $('fQuery').value = ''; renderAll(); select(go.dataset.go); }
+    const go = e.target.closest('[data-go]'); if (go) { $('dlg').close(); S.filter = { unfinished: false, star: false, auto: false, cat: 'ALL', q: '' }; $('fUnfinished').checked = false; $('fStar').checked = false; $('fAuto').checked = false; $('fQuery').value = ''; renderAll(); select(go.dataset.go); }
     if (e.target.id === 'dlgClose') $('dlg').close();
   });
 
@@ -1008,6 +1092,11 @@
 
   // 필터
   $('fUnfinished').addEventListener('change', (e) => { S.filter.unfinished = e.target.checked; renderAll(); e.target.blur(); });
+  $('btnAutoFill').addEventListener('click', autoFill);
+  $('btnAltNext').addEventListener('click', () => altStep(1));
+  $('btnAltPrev').addEventListener('click', () => altStep(-1));
+  $('btnConfirmAuto').addEventListener('click', confirmAuto);
+  $('fAuto').addEventListener('change', (e) => { S.filter.auto = e.target.checked; renderAll(); e.target.blur(); });
   $('fStar').addEventListener('change', (e) => { S.filter.star = e.target.checked; renderAll(); e.target.blur(); });
   $('fQuery').addEventListener('input', (e) => { S.filter.q = e.target.value; renderList(); });
   $('list').addEventListener('click', (e) => { const li = e.target.closest('li[data-slug]'); if (li) select(li.dataset.slug); });
@@ -1096,6 +1185,9 @@
     else if (k === '[') move(-1);
     else if (k === ']') move(1);
     else if (k === 'n' || k === 'N') nextTodo();
+    else if (k === 'd' || k === 'D') altStep(1);
+    else if (k === 'a' || k === 'A') altStep(-1);
+    else if (k === 'c' || k === 'C') confirmAuto();
     else handled = false;
     if (handled) e.preventDefault();
   });
