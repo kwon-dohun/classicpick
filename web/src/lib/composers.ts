@@ -11,6 +11,8 @@ export interface Composer {
   born: number;
   died: number;
   country_ko: string;
+  aliases_ko: string[];
+  aliases_en: string[];
   /** 입문자용 소개 2문장 (두 번째 문장이 처음 들을 곡 추천) */
   intro_ko: string;
 }
