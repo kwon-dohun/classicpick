@@ -117,6 +117,62 @@
    "programs": []
   },
   {
+   "kopis_id": "PF296289",
+   "title": "Sunday Vibe (선데이 바이브)",
+   "venue": "자양스테이션 파리뮤직포럼",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-08-02T17:00:00+09:00",
+   "run_end_date": "2026-12-06",
+   "performers": [
+    {
+     "name": "김세희",
+     "role": null
+    },
+    {
+     "name": "김경은",
+     "role": null
+    },
+    {
+     "name": "지석영",
+     "role": null
+    },
+    {
+     "name": "오소라",
+     "role": null
+    },
+    {
+     "name": "윤은경",
+     "role": null
+    },
+    {
+     "name": "박혜영",
+     "role": null
+    },
+    {
+     "name": "김애리",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF296289_260716_153105.png",
+   "price_info": "일반 20,000원, 학생 10,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1561441"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "오케스트라와 함께할 때 가장 화려하게 빛나는 피아노 협주곡. 이번 공연에서는 줄리어드 동문 피아니스트 5인이 두 대의 피아노만으로 그 압도적인 감동을 선사합니다.",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF306938",
    "title": "호두까기인형의 크리스마스 초대, 피아노4 hadns [서울]",
    "venue": "쇼팽아트홀",
@@ -330,6 +386,62 @@
    "programs": []
   },
   {
+   "kopis_id": "PF285072",
+   "title": "국립오페라단 정기공연, 돈 카를로스",
+   "venue": "예술의전당 [서울] 오페라극장",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-03T17:00:00+09:00",
+   "run_end_date": "2026-12-06",
+   "performers": [
+    {
+     "name": "야니니 코코스",
+     "role": null
+    },
+    {
+     "name": "발레리오 갈리",
+     "role": null
+    },
+    {
+     "name": "김정훈",
+     "role": null
+    },
+    {
+     "name": "레오나르도 이",
+     "role": null
+    },
+    {
+     "name": "노동용",
+     "role": null
+    },
+    {
+     "name": "리카르도 자넬라토",
+     "role": null
+    },
+    {
+     "name": "최웅조",
+     "role": null
+    },
+    {
+     "name": "줄리 로바르-장드르",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF285072_260212_132347.gif",
+   "price_info": "R석 180,000원, S석 150,000원, A석 120,000원, B석 90,000원, C석 70,000원, D석 50,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26001653"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/57105"
+    }
+   ],
+   "programs": []
+  },
+  {
    "kopis_id": "PF305817",
    "title": "처음 만나는 클래식: 크리스마스의 추억 (12월)",
    "venue": "콘서트홀 나누",
@@ -344,6 +456,812 @@
     {
      "provider": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1269745"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF307679",
+   "title": "박민혜 피아노 독주회",
+   "venue": "예술의전당 [서울] 인춘아트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T14:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "박민혜",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307679_261127_141107.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016914"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Ludwig van Beethoven (1770–1827)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Piano Sonata No. 17 in D minor, Op. 31, No. 2 “Tempest”",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Frédéric Chopin (1810–1849)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Ballade No. 2 in F major, Op. 38",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Franz Schubert (1797–1828)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "Four Impromptus, D. 899",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF306466",
+   "title": "박미희 바이올린 독주회",
+   "venue": "예술의전당 [서울] 리사이틀홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T14:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "박미희",
+     "role": null
+    },
+    {
+     "name": "피오트르 쿠프카",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306466_261116_113204.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016021"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61264"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF301250",
+   "title": "도슨트 이창용과 함께하는 아르츠 콘서트 시즌 2: 구스타프 클림트",
+   "venue": "예술의전당 [서울] IBK챔버홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T14:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이창용",
+     "role": null
+    },
+    {
+     "name": "김명현",
+     "role": null
+    },
+    {
+     "name": "이우일",
+     "role": null
+    },
+    {
+     "name": "노원빈",
+     "role": null
+    },
+    {
+     "name": "박건우",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF301250_260918_104029.gif",
+   "price_info": "R석 65,000원, S석 55,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013583"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/60492"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF305795",
+   "title": "이지혜 피아노 독주회",
+   "venue": "금호아트홀 연세",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T15:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이지혜",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305795_261109_142329.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014765"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF306277",
+   "title": "렉처콘서트, 안종도의 음악읽기 [인천]",
+   "venue": "아트센터 인천 다목적홀",
+   "region": "인천",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T15:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "안종도",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306277_261112_145340.gif",
+   "price_info": "전석 15,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016148"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF307376",
+   "title": "월간연주자, Hermann Trio (12월)",
+   "venue": "갤러리 디 아르테 청담 공연장 (B1",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T16:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "조민현",
+     "role": null
+    },
+    {
+     "name": "안수빈",
+     "role": null
+    },
+    {
+     "name": "임정은",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307376_261125_102247.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013800"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF302791",
+   "title": "지브리 & 디즈니 영화음악 FESTA [서울]",
+   "venue": "세종문화회관 세종대극장",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T16:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "백윤학",
+     "role": null
+    },
+    {
+     "name": "이희주",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302791_261008_112038.png",
+   "price_info": "VIP석 120,000원, R석 100,000원, S석 80,000원, A석 60,000원, B석 50,000원",
+   "booking_links": [
+    {
+     "provider": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37680&menuNo=200320"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF302383",
+   "title": "러브액츄얼리 인 콘서트 [서울]",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김재원",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302383_261002_143258.jpg",
+   "price_info": "R석 150,000원, S석 120,000원, A석 90,000원, B석 60,000원, 시야방해 R석 105,000원, 시야방해 A석 63,000원, 시야방해 B석 42,000원",
+   "booking_links": [
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261218"
+    },
+    {
+     "provider": "놀유니버스",
+     "url": "https://nol.yanolja.com/ticket/products/26013765"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF294057",
+   "title": "제120회 강남심포니오케스트라 정기연주회",
+   "venue": "예술의전당 [서울] 콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "데이비드 이",
+     "role": null
+    },
+    {
+     "name": "서선영",
+     "role": null
+    },
+    {
+     "name": "김세린",
+     "role": null
+    },
+    {
+     "name": "손지훈",
+     "role": null
+    },
+    {
+     "name": "이동환",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF294057_260618_152843.gif",
+   "price_info": "R석 50,000원, S석 30,000원, A석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008717"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/58939"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF308071",
+   "title": "제39회 용인시립청소년오케스트라 정기연주회: Romanticism",
+   "venue": "용인포은아트홀",
+   "region": "경기",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김영랑",
+     "role": null
+    },
+    {
+     "name": "이정은",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308071_261203_103039.jpg",
+   "price_info": "전석무료",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015497"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF303325",
+   "title": "고양상주단체 시리즈 2, 고잉홈프로젝트: 베토벤 교향곡 제9번 합창",
+   "venue": "고양아람누리 아람음악당",
+   "region": "경기",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "홍혜란",
+     "role": null
+    },
+    {
+     "name": "이단비",
+     "role": null
+    },
+    {
+     "name": "이범주",
+     "role": null
+    },
+    {
+     "name": "안정민",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303325_261014_145245.jpg",
+   "price_info": "R석 70,000원, S석 50,000원, A석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015351"
+    },
+    {
+     "provider": "고양아람누리(고양문화재단)",
+     "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008487"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF300863",
+   "title": "리드 테츨로프 피아노 리사이틀 [부천]",
+   "venue": "부천아트센터 콘서트홀",
+   "region": "경기",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "리드 테츨로프",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300863_260914_152025.gif",
+   "price_info": "R석 30,000원, S석 20,000원, A석 10,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26010631"
+    },
+    {
+     "provider": "부천아트센터",
+     "url": "https://www.bac.or.kr/product/ko/performance/253494"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "R. Schumann - Arabeske, Op.18",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "R. Schumann - Sonata No.1 in F-sharp minor, Op.11",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "J. Brahms - Sonata No.3 in f minor, Op.5",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF302912",
+   "title": "크리스마스 지브리 & 디즈니 OST 콘서트 [인천]",
+   "venue": "아트센터 인천 콘서트홀",
+   "region": "인천",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최영선",
+     "role": null
+    },
+    {
+     "name": "이상은",
+     "role": null
+    },
+    {
+     "name": "조세형",
+     "role": null
+    },
+    {
+     "name": "오춘화",
+     "role": null
+    },
+    {
+     "name": "강지성",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF302912_261012_125151.gif",
+   "price_info": "VIP석 120,000원, R석 90,000원, S석 70,000원, A석 50,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014369"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF307337",
+   "title": "쌀롱드무지끄, Casse-Noisette: 호두까기인형",
+   "venue": "쌀롱드무지끄",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T18:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최보윤",
+     "role": null
+    },
+    {
+     "name": "원희선",
+     "role": null
+    },
+    {
+     "name": "홍현주",
+     "role": null
+    },
+    {
+     "name": "한다현",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307337_261124_131815.jpg",
+   "price_info": "전석 22,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/205605"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Arioso e Toccata / SAKA, Takamasa",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Suite tiree du Ballet 'Casse-Noisette', OP.71",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Pyotr Ilyich Tchaikovsky",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "A Christmas Festival / LEROY Anderson",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF307873",
+   "title": "트리오 트레, December Serenade",
+   "venue": "클래시카 서울",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김혜란",
+     "role": null
+    },
+    {
+     "name": "박태형",
+     "role": null
+    },
+    {
+     "name": "최재원",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307873_261201_101114.jpg",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1668304"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Franz Schubert (1797-1828)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Adagio in E flat, Op. Posth., D. 897 \"Notturno\"",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Wolfgang Amadeus Mozart (1756-1791)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Piano Trio in Bb K. 502",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Farewell to Cucullain (Londonderry Air / Oh Danny Boy)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "Piano Trio No. 2, Op. 76",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "Lento - Allegro molto moderato",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "Lento - Andante mosso - Allegretto",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF306829",
+   "title": "피아노 퀸텟 아마란테 From Vienna to Budapest",
+   "venue": "영산아트홀",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김수정",
+     "role": null
+    },
+    {
+     "name": "정채은",
+     "role": null
+    },
+    {
+     "name": "이현아",
+     "role": null
+    },
+    {
+     "name": "정윤아",
+     "role": null
+    },
+    {
+     "name": "김수민",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306829_261118_142255.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016456"
+    }
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "J.Brahms Piano Quartet No. 1 in G minor, Op. 25(1883~1897)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "E. von Dohnanyi Piano Quintet No. 1 in C minor, Op. 1(1877~1960)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF305662",
+   "title": "제4회 국제 영아티스트 발굴 콩쿠르 수상자 리사이틀",
+   "venue": "꿈의숲아트센터 콘서트홀",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "조예나",
+     "role": null
+    },
+    {
+     "name": "금수환",
+     "role": null
+    },
+    {
+     "name": "장영란",
+     "role": null
+    },
+    {
+     "name": "이하린",
+     "role": null
+    },
+    {
+     "name": "육혜서",
+     "role": null
+    },
+    {
+     "name": "김리원",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305662_261106_171938.png",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37814&menuNo=1200007"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF304490",
+   "title": "임현정 귀국 피아노 독주회",
+   "venue": "금호아트홀 연세",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-06T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "임현정",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304490_261026_151459.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015431"
+    }
+   ],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF307789",
+   "title": "제8회 모노폴 클라리넷 앙상블 정기연주회",
+   "venue": "예술의전당 [서울] 리사이틀홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-06T20:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최용기",
+     "role": null
+    },
+    {
+     "name": "이현강",
+     "role": null
+    },
+    {
+     "name": "박재성",
+     "role": null
+    },
+    {
+     "name": "최수지",
+     "role": null
+    },
+    {
+     "name": "유문선",
+     "role": null
+    },
+    {
+     "name": "홍세화",
+     "role": null
+    },
+    {
+     "name": "최윤석",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307789_261130_142107.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016932"
     }
    ],
    "programs": []
