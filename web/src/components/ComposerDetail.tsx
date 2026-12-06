@@ -67,12 +67,12 @@ function ListenFirst({ works, concerts }: { works: MasterWork[]; concerts: Conce
 /** 입문자가 궁금해할 만한 사실 모음 (시대·국적·작품 규모·클픽 수록 곡) */
 function MoreAbout({ c, works }: { c: Composer; works: MasterWork[] }) {
   const [open, setOpen] = useState(false);
-  const facts = FACTS[c.slug];
+  const facts = FACTS[c.slug] ?? (c.facts_ko.length ? c.facts_ko : undefined);
   const rows: [string, string][] = [
     ["시대", eraOf(c.born)],
     ["국적", c.country_ko],
     ["생애", `${c.born} — ${c.died} (${c.died - c.born}세)`],
-    ...(facts ? ([["작품 규모", facts.join(" · ")]] as [string, string][]) : []),
+    ...(facts ? ([["작품·기록", facts.join(" · ")]] as [string, string][]) : []),
     ...(works.length ? ([["클픽에서 듣기", `${works.length}곡 · ${genreSummary(works)}`]] as [string, string][]) : []),
   ];
   return (
@@ -81,7 +81,9 @@ function MoreAbout({ c, works }: { c: Composer; works: MasterWork[] }) {
         작곡가 더 알아보기 <ChevronDown className={`h-4 w-4 transition ${open ? "rotate-180" : ""}`} aria-hidden />
       </button>
       {open && (
-        <dl className="animate-rise mt-1 rounded-2xl bg-white/60 px-4 py-1">
+        <div className="animate-rise mt-1 rounded-2xl bg-white/60 px-4 py-2">
+        <p className="py-3 text-[15px] font-light leading-[1.7] tracking-[-0.01em]">{c.bio_ko}</p>
+        <dl className="border-t border-line">
           {rows.map(([k, v]) => (
             <div key={k} className="flex gap-4 border-b border-line py-3 last:border-0">
               <dt className="w-24 shrink-0 font-mono text-[10px] uppercase tracking-[0.12em] text-mute">{k}</dt>
@@ -89,6 +91,7 @@ function MoreAbout({ c, works }: { c: Composer; works: MasterWork[] }) {
             </div>
           ))}
         </dl>
+        </div>
       )}
     </div>
   );

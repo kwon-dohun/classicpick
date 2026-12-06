@@ -15,6 +15,10 @@ export interface Composer {
   aliases_en: string[];
   /** 입문자용 소개 2문장 (두 번째 문장이 처음 들을 곡 추천) */
   intro_ko: string;
+  /** "더 알아보기" 본문 (3~4문장) */
+  bio_ko: string;
+  /** 작품 규모·핵심 연표 짧은 항목들 */
+  facts_ko: string[];
 }
 
 export const COMPOSERS: Composer[] = composersJson.composers;
