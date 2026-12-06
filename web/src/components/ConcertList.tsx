@@ -55,7 +55,7 @@ function Row({ concert }: { concert: Concert }) {
               예매하기
             </a>
           )}
-          {urgent && <span className="text-[13px] font-bold tabular-nums text-brass">{dday.label}</span>}
+          {urgent && <span className="text-[13px] font-bold tabular-nums text-velvet">{dday.label}</span>}
         </div>
       </div>
       <FavButton concertId={concert.id} className="!-mr-2 -mt-1 self-start" />

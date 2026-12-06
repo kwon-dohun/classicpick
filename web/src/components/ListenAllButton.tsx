@@ -23,7 +23,7 @@ export function ListenAllButton({ concert, size = "sm", className = "" }: Props)
       type="button"
       disabled={disabled}
       onClick={() => playQueue(tracks, 0)}
-      className={`inline-flex items-center justify-center gap-2 rounded-full bg-velvet font-semibold text-ivory shadow-[0_10px_24px_-12px_rgba(110,27,56,0.9)] transition active:scale-[0.98] disabled:bg-sand disabled:text-mute disabled:shadow-none ${dim} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-full bg-lime font-bold text-ink shadow-[0_10px_24px_-14px_rgba(75,47,224,0.55)] transition active:scale-[0.98] disabled:bg-sand disabled:text-mute disabled:shadow-none ${dim} ${className}`}
     >
       <Headphones className="h-[18px] w-[18px]" aria-hidden />
       {disabled ? "들려드릴 곡을 준비 중이에요" : `하이라이트 이어 듣기 · ${tracks.length}곡`}

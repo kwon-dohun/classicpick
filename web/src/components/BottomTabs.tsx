@@ -49,7 +49,7 @@ export function BottomTabs() {
                 <span className={`relative transition-colors ${active ? "text-velvet" : "text-faint"}`}>
                   <Icon className="h-[22px] w-[22px]" strokeWidth={active ? 2.4 : 2} aria-hidden />
                   {href === "/my" && ids.length > 0 && (
-                    <span className="absolute -right-2.5 -top-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-brass px-1 text-[10px] font-bold text-white tabular-nums">
+                    <span className="absolute -right-2.5 -top-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-velvet px-1 text-[10px] font-bold text-white tabular-nums">
                       {ids.length}
                     </span>
                   )}

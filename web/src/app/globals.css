@@ -1,25 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #f4f0e8;
-  --color-paper: #fbf9f4;
-  --color-sand: #e9e3d6;
-  --color-line: #ddd6c7;
-  --color-ink: #121110;
-  --color-mute: #6b665c;
-  --color-faint: #8d877b;
-  --color-velvet: #e2421f;
-  --color-velvet-deep: #bf3213;
-  --color-rose: #f6e0d6;
-  --color-brass: #e2421f;
-  --color-brass-deep: #4a463f;
-  --color-stage: #121110;
-  --color-stage-2: #1c1a18;
+  /* 디자인 확정본: 라일락 × 라임 (DESIGN.md) */
+  --color-ivory: #f3f0ff;
+  --color-paper: #fbfaff;
+  --color-sand: #e7e1fa;
+  --color-line: #dcd5f2;
+  --color-ink: #1a1233;
+  --color-mute: #6b6490;
+  --color-faint: #8d87ad;
+  --color-velvet: #4b2fe0;
+  --color-velvet-deep: #3a20bf;
+  --color-rose: #e4ddff;
+  --color-lilac: #b9a8ff;
+  --color-lime: #c8f25a;
+  --color-brass: #c8f25a;
+  --color-brass-deep: #4d4673;
+  --color-stage: #1a1233;
+  --color-stage-2: #241a47;
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR",
     "Malgun Gothic", system-ui, sans-serif;
-  --font-display: "Bodoni Moda", "Noto Serif KR", "Nanum Myeongjo", serif;
-  --font-numeric: "Bodoni Moda", "Noto Serif KR", serif;
+  --font-display: "Instrument Serif", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", serif;
+  --font-numeric: "Instrument Serif", serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
 }
 
 :root {
@@ -35,7 +39,7 @@ html {
 body {
   caret-color: var(--color-velvet);
   accent-color: var(--color-velvet);
-  scrollbar-color: #cfc8b8 transparent;
+  scrollbar-color: #cbc3ea transparent;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -48,11 +52,12 @@ body {
 .num-display {
   font-family: var(--font-display);
   font-variant-numeric: lining-nums;
-  font-weight: 500;
+  font-weight: 400;
   letter-spacing: -0.02em;
 }
 .font-display {
   font-family: var(--font-display);
+  font-synthesis: none; /* Instrument Serif 는 400 하나뿐: 라틴 가짜 볼드 방지 (한글은 Pretendard 로 굵게) */
   letter-spacing: -0.01em;
 }
 
@@ -160,7 +165,7 @@ details > summary::-webkit-details-marker {
 }
 
 .skeleton {
-  background: linear-gradient(100deg, #ebe4d4 30%, #f6f1e6 50%, #ebe4d4 70%);
+  background: linear-gradient(100deg, #e7e1fa 30%, #f3f0ff 50%, #e7e1fa 70%);
   background-size: 200% 100%;
   animation: shimmer 1.4s linear infinite;
 }
@@ -201,7 +206,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(226, 66, 31, 0.22);
+  box-shadow: 0 0 0 4px rgba(200, 242, 90, 0.25);
 }
 .cp-range::-moz-range-thumb {
   width: 14px;
@@ -209,7 +214,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(226, 66, 31, 0.22);
+  box-shadow: 0 0 0 4px rgba(200, 242, 90, 0.25);
 }
 
 @media (prefers-reduced-motion: reduce) {

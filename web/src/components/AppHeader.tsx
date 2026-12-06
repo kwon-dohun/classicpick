@@ -20,7 +20,7 @@ export function AppHeader() {
     <header className="app-header sticky top-0 z-40 border-b border-line/70 bg-ivory/85 backdrop-blur-xl">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="press flex items-center gap-2" aria-label="classicpick 홈">
-          <Wordmark className="h-[34px] w-auto text-ink" />
+          <Wordmark className="h-[52px] w-auto" />
         </Link>
         <nav className="hidden items-center gap-1 md:flex" aria-label="주요 메뉴">
           {NAV.map(({ href, label }) => (
