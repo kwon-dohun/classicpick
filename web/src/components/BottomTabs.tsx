@@ -1,15 +1,15 @@
 "use client";
 
-import { Bookmark, CalendarDays, Compass } from "lucide-react";
+import { Bookmark, CalendarDays, Music2 } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useFavorites } from "@/lib/favorites";
 
 const TABS = [
-  { href: "/", label: "일정", Icon: CalendarDays },
-  { href: "/discover", label: "탐색", Icon: Compass },
-  { href: "/my", label: "예습함", Icon: Bookmark },
+  { href: "/", label: "작곡가", Icon: Music2 },
+  { href: "/schedule", label: "일정", Icon: CalendarDays },
+  { href: "/my", label: "내 목록", Icon: Bookmark },
 ] as const;
 
 /** 모바일 하단 탭바. 공연 상세에서는 하단 예매 바가 대신 자리를 차지하므로 숨긴다 */
@@ -32,7 +32,7 @@ export function BottomTabs() {
   }, [hidden]);
 
   if (hidden) return null;
-  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
+  const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/composers") : pathname.startsWith(href));
 
   return (
     <nav

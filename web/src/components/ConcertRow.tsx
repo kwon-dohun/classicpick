@@ -1,0 +1,41 @@
+"use client";
+
+import { Pause, Play } from "lucide-react";
+import Link from "next/link";
+import { usePlayer } from "@/components/PlayerProvider";
+import { isOngoing, tracksOfConcert } from "@/lib/filter";
+import { kstParts, venueShort } from "@/lib/format";
+import type { Concert } from "@/types/domain";
+
+/** 공연 한 줄: 큰 날짜(Serif) · 공연명 · 공연장 · 우측 ▶ 30초 듣기. big=가장 가까운 첫 공연 */
+export function ConcertRow({ concert, big = false, sub }: { concert: Concert; big?: boolean; sub?: string }) {
+  const { current, playing, playQueue, togglePlayPause } = usePlayer();
+  const tracks = tracksOfConcert(concert);
+  const active = tracks.some((t) => t.key === current?.key);
+  const p = kstParts(concert.concert_date);
+  const ongoing = isOngoing(concert);
+  const end = concert.run_end_date?.slice(5, 10).replace("-", ".");
+  const date = ongoing && end ? `~${end}` : `${String(p.month).padStart(2, "0")}.${String(p.day).padStart(2, "0")}`;
+  return (
+    <li className={`relative flex items-center gap-3 border-t border-line ${big ? "py-5" : "py-4"}`}>
+      <Link href={`/concerts/${encodeURIComponent(concert.id)}`} className="flex min-w-0 flex-1 items-center gap-3" aria-label={`${concert.title} 상세`}>
+        <span className={`font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
+        <span className="min-w-0">
+          <span className="block truncate text-[15px] font-bold text-ink">{concert.title}</span>
+          <span className="mt-0.5 block truncate text-[12px] text-mute">{sub ?? `${venueShort(concert.venue)}${concert.region ? ` · ${concert.region}` : ""}`}</span>
+        </span>
+      </Link>
+      <button
+        type="button"
+        disabled={!tracks.length}
+        onClick={() => (active ? togglePlayPause() : playQueue(tracks, 0))}
+        aria-label={`${concert.title} 30초 듣기`}
+        className={`press flex h-11 w-11 shrink-0 items-center justify-center rounded-full disabled:opacity-30 ${
+          big || active ? "bg-lime text-ink" : "border border-line text-ink"
+        }`}
+      >
+        {active && playing ? <Pause className="h-4 w-4 fill-current" aria-hidden /> : <Play className="h-4 w-4 fill-current" aria-hidden />}
+      </button>
+    </li>
+  );
+}

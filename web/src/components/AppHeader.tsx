@@ -6,15 +6,15 @@ import { Wordmark } from "@/components/Logo";
 import { useFavorites } from "@/lib/favorites";
 
 const NAV = [
-  { href: "/", label: "일정" },
-  { href: "/discover", label: "탐색" },
-  { href: "/my", label: "예습함" },
+  { href: "/", label: "작곡가" },
+  { href: "/schedule", label: "일정" },
+  { href: "/my", label: "내 목록" },
 ];
 
 export function AppHeader() {
   const pathname = usePathname();
   const { ids } = useFavorites();
-  const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/concerts") : pathname.startsWith(href));
+  const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/composers") : pathname.startsWith(href));
 
   return (
     <header className="app-header sticky top-0 z-40 border-b border-line/70 bg-ivory/85 backdrop-blur-xl">

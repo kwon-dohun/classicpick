@@ -1,5 +1,5 @@
-import { HomeFeed } from "@/components/HomeFeed";
+import { ComposerHome } from "@/components/ComposerHome";
 
 export default function HomePage() {
-  return <HomeFeed />;
+  return <ComposerHome />;
 }

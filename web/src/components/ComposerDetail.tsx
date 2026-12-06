@@ -1,0 +1,31 @@
+"use client";
+
+import { ArrowLeft } from "lucide-react";
+import Link from "next/link";
+import { ConcertRow } from "@/components/ConcertRow";
+import { EmptyState, LoadError, LoadingCards } from "@/components/StateViews";
+import { composerEntry } from "@/lib/composerView";
+import { useCatalog } from "@/lib/useCatalog";
+
+export function ComposerDetail({ slug }: { slug: string }) {
+  const { catalog, loading, error } = useCatalog();
+  if (loading) return <div className="mx-auto max-w-3xl px-5 pt-8"><LoadingCards /></div>;
+  if (error || !catalog) return <div className="mx-auto max-w-3xl px-5 pt-8"><LoadError message={error ?? "불러오지 못했어요"} /></div>;
+  const e = composerEntry(catalog.concerts, slug);
+  if (!e) return <div className="mx-auto max-w-3xl px-5 pt-8"><EmptyState title="작곡가를 찾을 수 없어요">목록에서 다시 골라 주세요.</EmptyState></div>;
+  const { composer: c, concerts } = e;
+  return (
+    <div className="mx-auto max-w-3xl px-5 pb-16 pt-3">
+      <Link href="/composers" aria-label="작곡가 목록으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" /></Link>
+      <h1 className="mt-4 font-display text-[clamp(52px,17vw,94px)] italic leading-[0.95] tracking-[-0.045em]">{c.name_en}</h1>
+      <p className="mt-2 font-mono text-[11px] text-mute">{c.born} — {c.died} · {c.country_ko}</p>
+      <div className="mt-10 flex items-baseline justify-between">
+        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-mute">Upcoming {concerts.length}</p>
+        <Link href="/schedule" className="text-[13px] font-bold text-velvet">전체 일정 →</Link>
+      </div>
+      <ul className="mt-3">
+        {concerts.length ? concerts.map((x, i) => <ConcertRow key={x.id} concert={x} big={i === 0} />) : <li className="border-t border-line py-6 text-sm text-mute">예정된 공연이 없어요.</li>}
+      </ul>
+    </div>
+  );
+}
