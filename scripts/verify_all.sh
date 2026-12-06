@@ -19,5 +19,5 @@ echo "== 3. 데이터 정합성"
 python3 scripts/validate_data.py
 
 echo "== 4. 파이프라인 테스트 (가짜 KOPIS/LLM/Supabase 서버)"
-python3 -m unittest discover -s pipeline/tests 2>&1 | grep -vE "^s+!" | tail -60
+python3 -u -m unittest discover -s pipeline/tests -v 2>&1 | grep -E "... |^Ran|^OK|FAILED|Error|Traceback|File " | tail -80
 find . -name __pycache__ -prune -exec rm -rf {} + 2>/dev/null || true
