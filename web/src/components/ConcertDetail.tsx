@@ -3,6 +3,7 @@
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { AttendButton } from "@/components/AttendButton";
 import { FavButton } from "@/components/FavButton";
 import { ListenAllButton } from "@/components/ListenAllButton";
 import { ProgramRow } from "@/components/ProgramRow";
@@ -36,7 +37,7 @@ export function Detail({ concert, embedded = false }: { concert: Concert; embedd
     <div className={embedded ? "" : "mx-auto max-w-3xl px-5 pb-[calc(var(--player-h,0px)+3rem)] pt-3"}>
       <div className="flex items-center justify-between">
         {embedded ? <span /> : <Link href="/" aria-label="일정으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" aria-hidden /></Link>}
-        <FavButton concertId={concert.id} />
+        <div className="flex items-center gap-1"><AttendButton concert={concert} /><FavButton concertId={concert.id} /></div>
       </div>
 
       <Label>{WEEK_EN[p.weekday] ?? p.weekday} · {two(p.hour)}:{two(p.minute)} · {venueShort(concert.venue)}</Label>
