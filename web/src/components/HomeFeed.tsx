@@ -61,16 +61,14 @@ export function HomeFeed() {
 
   return (
     <div className="mx-auto max-w-5xl px-4 pb-[calc(var(--player-h,0px)+2.5rem)]">
-      <section className="relative pb-6 pt-8 sm:pt-12">
-        <p className="animate-rise text-[11px] font-bold tracking-[0.32em] text-brass-deep">국내 클래식 공연 · 예매처 링크 한눈에</p>
-        <h1 className="animate-rise mt-3 font-display text-[30px] font-bold leading-[1.25] tracking-tight text-ink [animation-delay:60ms] sm:text-[40px]">
+      <section className="pb-5 pt-6 sm:pt-12">
+        <h1 className="animate-rise font-display text-[28px] font-bold leading-[1.3] tracking-tight text-ink sm:text-[40px]">
           듣고 나서 고르는
           <br />
           <span className="text-velvet">클래식 공연</span>
         </h1>
-        <p className="animate-rise mt-3 max-w-md text-[15px] leading-relaxed text-mute [animation-delay:120ms]">
-          어렵게 느껴지던 프로그램도, 가장 좋은 한 소절부터 먼저 들어보면 훨씬 가까워져요.
-          마음에 드는 공연은 각 예매처 링크로 바로 이동해요.
+        <p className="animate-rise mt-2.5 max-w-sm text-[14px] leading-relaxed text-mute [animation-delay:80ms]">
+          수도권 클래식 공연 일정을 한곳에서 보고, 예매처로 바로 이동해요.
         </p>
       </section>
 

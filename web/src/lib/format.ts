@@ -167,3 +167,14 @@ export function safeUrl(url: string): string | null {
     return null;
   }
 }
+
+/** "R석 150,000원 / S석 110,000원" -> "150,000원부터" (가장 싼 금액). 금액이 없으면 null, 무료는 "무료" */
+export function priceFrom(info: string | null): string | null {
+  if (!info) return null;
+  const won = [...info.matchAll(/([\d,]+)\s*원/g)].map((m) => Number(m[1].replace(/,/g, ""))).filter((n) => n > 0);
+  if (won.length === 0) return /무료/.test(info) ? "무료" : null;
+  const min = Math.min(...won);
+  return `${min.toLocaleString("ko-KR")}원${won.length > 1 && Math.max(...won) !== min ? "부터" : ""}`;
+}
+
+export const MONTH_EN = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];

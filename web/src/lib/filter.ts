@@ -4,7 +4,7 @@ import { dayNumber, instrumentLabel, kstParts, monthKey, CATEGORY_LABEL } from "
 /** 수집·표시 범위: 주요 콘서트홀 / 서울·수도권 / 전국 */
 export type Scope = "major" | "metro" | "all";
 export const SCOPE_ORDER: Scope[] = ["major", "metro", "all"];
-export const SCOPE_LABEL: Record<Scope, string> = { major: "주요 콘서트홀", metro: "서울·수도권", all: "전국" };
+export const SCOPE_LABEL: Record<Scope, string> = { major: "주요 홀", metro: "서울·수도권", all: "전국" };
 export const DEFAULT_SCOPE: Scope = "major";
 export const METRO_REGIONS: ReadonlySet<string> = new Set(["서울", "경기", "인천"]);
 

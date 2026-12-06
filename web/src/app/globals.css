@@ -5,8 +5,8 @@
   --color-paper: #fffcf6;
   --color-sand: #efe6d4;
   --color-line: #e3d8c2;
-  --color-ink: #1b1420;
-  --color-mute: #6d6273;
+  --color-ink: #22181b;
+  --color-mute: #74665f;
   --color-velvet: #6e1b38;
   --color-velvet-deep: #4a1126;
   --color-rose: #f4e1e5;
@@ -17,6 +17,7 @@
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR",
     "Malgun Gothic", system-ui, sans-serif;
+  --font-numeric: "Cormorant Garamond", "Noto Serif KR", "Iowan Old Style", Georgia, serif;
   --font-display: "Noto Serif KR", "Nanum Myeongjo", "Apple Myungjo", "Iowan Old Style", "Times New Roman", serif;
 }
 
@@ -31,10 +32,25 @@ html {
 }
 
 body {
-  background-image:
-    radial-gradient(1200px 500px at 85% -10%, rgba(193, 154, 79, 0.16), transparent 60%),
-    radial-gradient(900px 480px at -10% 0%, rgba(110, 27, 56, 0.08), transparent 55%);
-  background-repeat: no-repeat;
+  /* 인쇄물 같은 종이 결: 4% 정도의 아주 옅은 노이즈 */
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .15  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  font-feature-settings: "ss01" 0;
+  caret-color: var(--color-velvet);
+  accent-color: var(--color-velvet);
+  scrollbar-color: #cdbfa6 transparent;
+}
+
+::selection {
+  background: var(--color-velvet);
+  color: var(--color-ivory);
+}
+
+/* 날짜 숫자: 라이닝 숫자 + 같은 폭 */
+.num-display {
+  font-family: var(--font-numeric);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 button,
