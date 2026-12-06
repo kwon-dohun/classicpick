@@ -101,7 +101,7 @@ export function formatYmd(ymd: string): string {
   return ymd.slice(0, 10).replace(/-/g, ".");
 }
 
-function dayNumber(year: number, month: number, day: number): number {
+export function dayNumber(year: number, month: number, day: number): number {
   return Math.round(Date.UTC(year, month - 1, day) / 86_400_000);
 }
 

@@ -5,14 +5,15 @@ import { ConcertCard } from "@/components/ConcertCard";
 import { FilterBar } from "@/components/FilterBar";
 import { DataSourceNote, EmptyState, LoadError, LoadingCards } from "@/components/StateViews";
 import {
-  availableInstruments,
   availableMonths,
   availableVenues,
   buildHaystack,
   EMPTY_FILTERS,
   filterConcerts,
   inScope,
+  kindCounts as countByKind,
   sanitizeFilters,
+  sortByEffectiveDate,
   SCOPE_LABEL,
   scopeCounts as countByScope,
   type Filters,
@@ -36,7 +37,6 @@ export function HomeFeed() {
     const scoped = catalog.concerts.filter((c) => inScope(c, filters.scope));
     return {
       months: availableMonths(scoped),
-      instruments: availableInstruments(scoped),
       venues: availableVenues(catalog.concerts, filters.scope),
     };
   }, [catalog, filters.scope]);
@@ -46,11 +46,16 @@ export function HomeFeed() {
     [catalog, derived, filters],
   );
 
+  const kinds = useMemo(
+    () => (catalog && derived ? countByKind(catalog.concerts.filter((c) => inScope(c, filters.scope)), filters, derived.haystacks) : null),
+    [catalog, derived, filters],
+  );
+
   const change = (next: Filters) => setFilters(catalog ? sanitizeFilters(next, catalog.concerts) : next);
   const widen = (scope: Scope) => change({ ...filters, scope });
 
   const results = useMemo(
-    () => (catalog && derived ? filterConcerts(catalog.concerts, filters, derived.haystacks) : []),
+    () => (catalog && derived ? sortByEffectiveDate(filterConcerts(catalog.concerts, filters, derived.haystacks)) : []),
     [catalog, derived, filters],
   );
 
@@ -74,7 +79,7 @@ export function HomeFeed() {
         onChange={change}
         months={options?.months ?? []}
         venues={options?.venues ?? []}
-        instruments={options?.instruments ?? []}
+        kindCounts={kinds ?? { orchestra: 0, recital: 0, vocal: 0, crossover: 0, family: 0, etc: 0 }}
         resultCount={results.length}
         scopeCounts={counts}
       />

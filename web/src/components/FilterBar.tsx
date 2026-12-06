@@ -2,9 +2,19 @@
 
 import { Search, X } from "lucide-react";
 import { useState, type ReactNode } from "react";
-import { CATEGORY_LABEL, CATEGORY_ORDER, instrumentLabel } from "@/lib/format";
-import { EMPTY_FILTERS, isFiltered, SCOPE_LABEL, SCOPE_ORDER, type Filters, type Scope } from "@/lib/filter";
-import type { Category, Instrument } from "@/types/domain";
+import {
+  EMPTY_FILTERS,
+  isFiltered,
+  KIND_LABEL,
+  KIND_ORDER,
+  SCOPE_LABEL,
+  SCOPE_ORDER,
+  WHEN_LABEL,
+  WHEN_ORDER,
+  type Filters,
+  type Kind,
+  type Scope,
+} from "@/lib/filter";
 
 function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: ReactNode }) {
   return (
@@ -64,12 +74,12 @@ interface Props {
   months: string[];
   /** 현재 범위에 실제로 있는 공연장 (공연 수 많은 순) */
   venues: { venue: string; count: number }[];
-  instruments: Instrument[];
+  kindCounts: Record<Kind, number>;
   resultCount: number;
   scopeCounts: Record<Scope, number>;
 }
 
-export function FilterBar({ filters, onChange, months, venues, instruments, resultCount, scopeCounts }: Props) {
+export function FilterBar({ filters, onChange, months, venues, kindCounts, resultCount, scopeCounts }: Props) {
   const set = (patch: Partial<Filters>) => onChange({ ...filters, ...patch });
   const [showAllVenues, setShowAllVenues] = useState(false);
   const collapsible = venues.length > VENUE_COLLAPSED;
@@ -106,12 +116,17 @@ export function FilterBar({ filters, onChange, months, venues, instruments, resu
         )}
       </div>
 
-      <Row label="월">
-        <Chip active={filters.month === null} onClick={() => set({ month: null })}>
+      <Row label="언제">
+        <Chip active={filters.month === null && filters.when === null} onClick={() => set({ month: null, when: null })}>
           전체
         </Chip>
+        {WHEN_ORDER.map((w) => (
+          <Chip key={w} active={filters.when === w} onClick={() => set({ when: filters.when === w ? null : w, month: null })}>
+            {WHEN_LABEL[w]}
+          </Chip>
+        ))}
         {months.map((m) => (
-          <Chip key={m} active={filters.month === m} onClick={() => set({ month: filters.month === m ? null : m })}>
+          <Chip key={m} active={filters.month === m} onClick={() => set({ month: filters.month === m ? null : m, when: null })}>
             {m}
           </Chip>
         ))}
@@ -140,35 +155,17 @@ export function FilterBar({ filters, onChange, months, venues, instruments, resu
         )}
       </Row>
 
-      <Row label="장르">
-        <Chip active={filters.category === null} onClick={() => set({ category: null, instrument: null })}>
+      <Row label="유형">
+        <Chip active={filters.kind === null} onClick={() => set({ kind: null })}>
           전체
         </Chip>
-        {CATEGORY_ORDER.map((c: Category) => (
-          <Chip
-            key={c}
-            active={filters.category === c}
-            onClick={() => set({ category: filters.category === c ? null : c, instrument: null })}
-          >
-            {CATEGORY_LABEL[c]}
+        {KIND_ORDER.filter((k) => kindCounts[k] > 0 || filters.kind === k).map((k) => (
+          <Chip key={k} active={filters.kind === k} onClick={() => set({ kind: filters.kind === k ? null : k })}>
+            {KIND_LABEL[k]}
+            <span className="ml-1 text-[11px] font-bold tabular-nums opacity-60">{kindCounts[k]}</span>
           </Chip>
         ))}
       </Row>
-
-      {filters.category === "CONCERTO" && instruments.length > 0 && (
-        <div className="animate-rise">
-          <Row label="악기">
-            <Chip active={filters.instrument === null} onClick={() => set({ instrument: null })}>
-              전체
-            </Chip>
-            {instruments.map((i) => (
-              <Chip key={i} active={filters.instrument === i} onClick={() => set({ instrument: filters.instrument === i ? null : i })}>
-                {instrumentLabel(i)}
-              </Chip>
-            ))}
-          </Row>
-        </div>
-      )}
 
       <div className="flex items-center justify-between pt-1 text-sm">
         <p className="text-mute" aria-live="polite">
