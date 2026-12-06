@@ -290,7 +290,7 @@ export function StickyPlayer() {
       aria-hidden={current ? undefined : true}
       className={current ? "fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-50 lg:left-[256px] px-2 pb-[calc(env(safe-area-inset-bottom)+8px)] sm:px-3" : "hidden"}
     >
-      <div className="animate-sheet relative mx-auto max-h-[88dvh] max-w-[680px] overflow-y-auto overscroll-contain rounded-[20px] bg-stage text-ivory shadow-[0_-12px_40px_-8px_rgba(26,18,51,0.5)]">
+      <div className={`animate-sheet no-scrollbar relative mx-auto max-h-[88dvh] overflow-y-auto overscroll-contain rounded-[20px] bg-stage text-ivory shadow-[0_-12px_40px_-8px_rgba(26,18,51,0.5)] ${expanded ? "max-w-[680px] lg:max-w-[960px]" : "max-w-[680px]"}`}>
         {expanded && current && (
           <div className="flex items-center justify-between px-4 pt-3">
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ivory/60">Now playing · 30 sec</p>
@@ -301,7 +301,7 @@ export function StickyPlayer() {
           </div>
         )}
 
-        <div className={expanded && hasVideo ? "flex flex-col gap-3 px-4 pb-4 pt-2" : "flex items-center gap-3 px-3 py-2"}>
+        <div className={expanded && hasVideo ? "flex flex-col gap-3 px-4 pb-4 pt-2 lg:grid lg:grid-cols-[1.2fr_1fr] lg:items-start lg:gap-8 lg:px-6 lg:pb-6" : "flex items-center gap-3 px-3 py-2"}>
           {/* 영상 프레임: display:none 으로 숨기지 않고 접힘=작은 썸네일, 펼침=16:9 전체 폭으로 항상 노출 */}
           <div
             className={

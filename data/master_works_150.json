@@ -83,7 +83,7 @@
     ],
     "youtube_search_query": "Beethoven Symphony No. 3 1st movement Allegro con brio full performance official orchestra",
     "youtube_video_id": "DWwppYEEdcI",
-    "highlight_start_sec": 1042,
+    "highlight_start_sec": 1028,
     "highlight_end_sec": 1058
   },
   {
@@ -349,7 +349,7 @@
     ],
     "youtube_search_query": "Mozart Symphony No. 35 1st movement Allegro con spirito full performance official orchestra",
     "youtube_video_id": "-nk7jFEKCHE",
-    "highlight_start_sec": 358,
+    "highlight_start_sec": 335,
     "highlight_end_sec": 365
   },
   {
@@ -379,7 +379,7 @@
     ],
     "youtube_search_query": "Mozart Symphony No. 38 1st movement Adagio Allegro full performance official orchestra",
     "youtube_video_id": "tLinpqckLGw",
-    "highlight_start_sec": 780,
+    "highlight_start_sec": 772,
     "highlight_end_sec": 802
   },
   {
@@ -525,7 +525,7 @@
     ],
     "youtube_search_query": "Schubert Symphony No. 5 1st movement Allegro full performance official orchestra",
     "youtube_video_id": "OHkot1TmvZU",
-    "highlight_start_sec": 429,
+    "highlight_start_sec": 418,
     "highlight_end_sec": 448
   },
   {
@@ -644,7 +644,7 @@
     ],
     "youtube_search_query": "Mendelssohn Symphony No. 4 1st movement Allegro vivace full performance official orchestra",
     "youtube_video_id": "_HX_jF1_Tgc",
-    "highlight_start_sec": 664,
+    "highlight_start_sec": 640,
     "highlight_end_sec": 670
   },
   {
@@ -673,7 +673,7 @@
     ],
     "youtube_search_query": "Schumann Symphony No. 3 1st movement Lebhaft full performance official orchestra",
     "youtube_video_id": "d9GiVpXQS3k",
-    "highlight_start_sec": 581,
+    "highlight_start_sec": 557,
     "highlight_end_sec": 587
   },
   {
@@ -846,7 +846,7 @@
     ],
     "youtube_search_query": "Dvorak Symphony No. 7 1st movement Allegro maestoso full performance official orchestra",
     "youtube_video_id": "bkJxMs5104Q",
-    "highlight_start_sec": 715,
+    "highlight_start_sec": 690,
     "highlight_end_sec": 720
   },
   {
@@ -1285,7 +1285,7 @@
     ],
     "youtube_search_query": "Berlioz Symphonie fantastique 4th movement March to the Scaffold full performance official orchestra",
     "youtube_video_id": "598i8b3HGrw",
-    "highlight_start_sec": 373,
+    "highlight_start_sec": 348,
     "highlight_end_sec": 378
   },
   {
@@ -1517,7 +1517,7 @@
     ],
     "youtube_search_query": "Beethoven Piano Concerto No. 4 1st movement Allegro moderato full performance official orchestra",
     "youtube_video_id": "suUk959u42o",
-    "highlight_start_sec": 1126,
+    "highlight_start_sec": 1106,
     "highlight_end_sec": 1136
   },
   {
@@ -1605,7 +1605,7 @@
     ],
     "youtube_search_query": "Mozart Piano Concerto No. 21 2nd movement Andante full performance official orchestra",
     "youtube_video_id": "WQ2ejGuLqv0",
-    "highlight_start_sec": 1289,
+    "highlight_start_sec": 1270,
     "highlight_end_sec": 1300
   },
   {
@@ -1749,7 +1749,7 @@
     ],
     "youtube_search_query": "Grieg Piano Concerto 1st movement Allegro molto moderato full performance official orchestra",
     "youtube_video_id": "yI4Cpo29dao",
-    "highlight_start_sec": 816,
+    "highlight_start_sec": 812,
     "highlight_end_sec": 842
   },
   {
@@ -1778,8 +1778,8 @@
     ],
     "youtube_search_query": "Liszt Piano Concerto No. 1 1st movement Allegro maestoso full performance official orchestra",
     "youtube_video_id": "xm_m4pBxxk8",
-    "highlight_start_sec": 322,
-    "highlight_end_sec": 327
+    "highlight_start_sec": 295,
+    "highlight_end_sec": 325
   },
   {
     "slug": "brahms-piano-concerto-1",
@@ -1836,7 +1836,7 @@
     ],
     "youtube_search_query": "Brahms Piano Concerto No. 2 1st movement Allegro non troppo full performance official orchestra",
     "youtube_video_id": "BszBccYHuAk",
-    "highlight_start_sec": 1067,
+    "highlight_start_sec": 1054,
     "highlight_end_sec": 1084
   },
   {
@@ -2012,8 +2012,8 @@
     ],
     "youtube_search_query": "Ravel Piano Concerto in G 2nd movement Adagio assai full performance official orchestra",
     "youtube_video_id": "cJOW5mlhH_Y",
-    "highlight_start_sec": 1121,
-    "highlight_end_sec": 1126
+    "highlight_start_sec": 1094,
+    "highlight_end_sec": 1124
   },
   {
     "slug": "prokofiev-piano-concerto-3",
@@ -2445,8 +2445,8 @@
     ],
     "youtube_search_query": "Bach Double Violin Concerto 2nd movement Largo ma non tanto full performance official orchestra",
     "youtube_video_id": "kGCYrbNe90o",
-    "highlight_start_sec": 607,
-    "highlight_end_sec": 612
+    "highlight_start_sec": 578,
+    "highlight_end_sec": 608
   },
   {
     "slug": "brahms-double-concerto",
@@ -2615,9 +2615,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Haydn Cello Concerto No. 1 3rd movement Allegro molto full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "2w5KuOC7o7s",
+    "highlight_start_sec": 324,
+    "highlight_end_sec": 354
   },
   {
     "slug": "schumann-cello-concerto",
@@ -2643,9 +2643,9 @@
       "차분·위로"
     ],
     "youtube_search_query": "Schumann Cello Concerto 1st movement Nicht zu schnell full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Hj0qWPn5tuk",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "shostakovich-cello-concerto-1",
@@ -2670,9 +2670,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Shostakovich Cello Concerto No. 1 1st movement Allegretto full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "7vPtj8n4YYY",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "tchaikovsky-rococo-variations",
@@ -2699,9 +2699,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Tchaikovsky Rococo Variations Theme Moderato quasi andante full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "wTh19I8y57s",
+    "highlight_start_sec": 1011,
+    "highlight_end_sec": 1041
   },
   {
     "slug": "mozart-clarinet-concerto",
@@ -2727,9 +2727,9 @@
       "차분·위로"
     ],
     "youtube_search_query": "Mozart Clarinet Concerto 2nd movement Adagio full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "7dK0CWmE_oU",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "rodrigo-concierto-de-aranjuez",
@@ -2756,9 +2756,9 @@
       "차분·위로"
     ],
     "youtube_search_query": "Rodrigo Concierto de Aranjuez 2nd movement Adagio guitar full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Et6cmagw_t4",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "haydn-trumpet-concerto",
@@ -2783,9 +2783,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Haydn Trumpet Concerto 3rd movement Finale Allegro full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "hb5MSJcBb9o",
+    "highlight_start_sec": 50,
+    "highlight_end_sec": 80
   },
   {
     "slug": "beethoven-egmont-overture",
@@ -2812,9 +2812,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Beethoven Egmont Overture overture victory coda full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "ZVYqXJeYNKA",
+    "highlight_start_sec": 108,
+    "highlight_end_sec": 138
   },
   {
     "slug": "beethoven-coriolan-overture",
@@ -2840,9 +2840,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Beethoven Coriolan Overture overture opening full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "9i47roTXnOM",
+    "highlight_start_sec": 359,
+    "highlight_end_sec": 389
   },
   {
     "slug": "mozart-marriage-of-figaro-overture",
@@ -2868,9 +2868,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Mozart Marriage of Figaro Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Mp6UAGN_Ir4",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "mozart-magic-flute-overture",
@@ -2896,9 +2896,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Mozart Magic Flute Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "99VWYcapgq4",
+    "highlight_start_sec": 425,
+    "highlight_end_sec": 455
   },
   {
     "slug": "mozart-eine-kleine-nachtmusik",
@@ -2925,9 +2925,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Mozart Eine kleine Nachtmusik 1st movement Allegro full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "UzEX0-nwN4Y",
+    "highlight_start_sec": 10,
+    "highlight_end_sec": 40
   },
   {
     "slug": "rossini-william-tell-overture",
@@ -2954,9 +2954,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Rossini William Tell Overture Finale March of the Swiss Soldiers full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "9YwezE63iOY",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "rossini-barber-of-seville-overture",
@@ -2982,9 +2982,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Rossini Barber of Seville Overture overture crescendo full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "OloXRhesab0",
+    "highlight_start_sec": 131,
+    "highlight_end_sec": 161
   },
   {
     "slug": "weber-der-freischutz-overture",
@@ -3011,9 +3011,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Weber Der Freischutz Overture overture horns full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "WfJbj1WSu3E",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "mendelssohn-midsummer-nights-dream-overture",
@@ -3040,9 +3040,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Mendelssohn Midsummer Night's Dream Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "wIcImOYivDA",
+    "highlight_start_sec": 573,
+    "highlight_end_sec": 603
   },
   {
     "slug": "mendelssohn-hebrides-overture",
@@ -3070,9 +3070,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Mendelssohn Hebrides Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "LU0AadKGVL4",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "wagner-tannhauser-overture",
@@ -3099,9 +3099,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Wagner Tannhauser Overture overture Pilgrims Chorus full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "OQpBQSOOups",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "wagner-die-meistersinger-prelude",
@@ -3128,9 +3128,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Wagner Meistersinger Prelude Act 1 prelude full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "jPI420hngqw",
+    "highlight_start_sec": 404,
+    "highlight_end_sec": 434
   },
   {
     "slug": "wagner-tristan-prelude-liebestod",
@@ -3158,9 +3158,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Wagner Tristan Prelude and Liebestod Prelude and Liebestod full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Lw2mPqr58hc",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "wagner-ride-of-the-valkyries",
@@ -3188,9 +3188,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Wagner Ride of the Valkyries Die Walküre Act 3 full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "s2RiOhYpRFc",
+    "highlight_start_sec": 240,
+    "highlight_end_sec": 270
   },
   {
     "slug": "verdi-la-forza-del-destino-overture",
@@ -3216,9 +3216,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Verdi La forza del destino Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "EnkhQ2t-QZw",
+    "highlight_start_sec": 258,
+    "highlight_end_sec": 288
   },
   {
     "slug": "smetana-vltava",
@@ -3245,9 +3245,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Smetana Vltava symphonic poem full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "s1iTOkU7sgw",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "dvorak-carnival-overture",
@@ -3274,9 +3274,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Dvorak Carnival Overture overture full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "oEMcqyc1oWU",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "dvorak-slavonic-dances-op46",
@@ -3303,9 +3303,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Dvorak Slavonic Dances Op. 46 No. 1 Presto Furiant full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "u8dIK2gn6wE",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "brahms-academic-festival-overture",
@@ -3332,9 +3332,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Brahms Academic Festival Overture overture Gaudeamus igitur ending full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "TiwCWbkI4io",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "brahms-haydn-variations",
@@ -3361,9 +3361,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Brahms Haydn Variations theme St Anthony Chorale full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "FaD8X4Pvdmc",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "tchaikovsky-1812-overture",
@@ -3391,9 +3391,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Tchaikovsky 1812 Overture finale cannons full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "LGPqtXv72Wg",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "tchaikovsky-romeo-and-juliet",
@@ -3419,9 +3419,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Tchaikovsky Romeo and Juliet fantasy overture love theme full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "f6qZUCi7ToQ",
+    "highlight_start_sec": 644,
+    "highlight_end_sec": 674
   },
   {
     "slug": "tchaikovsky-nutcracker-suite",
@@ -3449,9 +3449,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Tchaikovsky Nutcracker Suite Waltz of the Flowers full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "XMh2JSG7Uas",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "tchaikovsky-swan-lake-suite",
@@ -3479,9 +3479,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Tchaikovsky Swan Lake Suite Scene Moderato oboe full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "WQjIKkZEK7I",
+    "highlight_start_sec": 53,
+    "highlight_end_sec": 83
   },
   {
     "slug": "tchaikovsky-capriccio-italien",
@@ -3506,9 +3506,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Tchaikovsky Capriccio Italien full full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "qZFum1tUUhk",
+    "highlight_start_sec": 607,
+    "highlight_end_sec": 637
   },
   {
     "slug": "mussorgsky-pictures-at-an-exhibition",
@@ -3534,9 +3534,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Mussorgsky Pictures at an Exhibition Promenade Great Gate of Kiev full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "TU-w2eIyVyA",
+    "highlight_start_sec": 171,
+    "highlight_end_sec": 201
   },
   {
     "slug": "mussorgsky-night-on-bald-mountain",
@@ -3563,9 +3563,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Mussorgsky Night on Bald Mountain Rimsky-Korsakov version full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "LYuqdas-0PM",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "rimsky-korsakov-scheherazade",
@@ -3591,9 +3591,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Rimsky-Korsakov Scheherazade 1st movement The Sea and Sinbad's Ship full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "_5REOSSRalc",
+    "highlight_start_sec": 214,
+    "highlight_end_sec": 244
   },
   {
     "slug": "rimsky-korsakov-capriccio-espagnol",
@@ -3618,9 +3618,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Rimsky-Korsakov Capriccio espagnol Alborada full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "-HiWdZIX39Y",
+    "highlight_start_sec": 45,
+    "highlight_end_sec": 75
   },
   {
     "slug": "borodin-polovtsian-dances",
@@ -3645,9 +3645,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Borodin Polovtsian Dances Prince Igor orchestral full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "sAMIimzqvW4",
+    "highlight_start_sec": 106,
+    "highlight_end_sec": 136
   },
   {
     "slug": "grieg-peer-gynt-suite-1",
@@ -3675,9 +3675,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Grieg Peer Gynt Suite No. 1 Morning Mood full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "bbuhxx9MhuU",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "sibelius-finlandia",
@@ -3702,9 +3702,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Sibelius Finlandia tone poem hymn full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "FA6M5Kt5bVc",
+    "highlight_start_sec": 201,
+    "highlight_end_sec": 231
   },
   {
     "slug": "liszt-les-preludes",
@@ -3730,9 +3730,9 @@
       "드라마틱·비장한"
     ],
     "youtube_search_query": "Liszt Les Preludes symphonic poem full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "YiIxsvBoom8",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "strauss-don-juan",
@@ -3759,9 +3759,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Richard Strauss Don Juan tone poem horns full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "YE1L9ohseUU",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "strauss-till-eulenspiegel",
@@ -3787,9 +3787,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Richard Strauss Till Eulenspiegel tone poem horn theme full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "XxO6Rz4ADKI",
+    "highlight_start_sec": 38,
+    "highlight_end_sec": 68
   },
   {
     "slug": "strauss-also-sprach-zarathustra",
@@ -3817,9 +3817,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Richard Strauss Also sprach Zarathustra Sunrise Introduction full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "vR8Vh3QZOK0",
+    "highlight_start_sec": 1245,
+    "highlight_end_sec": 1275
   },
   {
     "slug": "strauss-ein-heldenleben",
@@ -3845,9 +3845,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Richard Strauss Ein Heldenleben tone poem Der Held full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "6kaq_5HOV1g",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "debussy-prelude-to-the-afternoon-of-a-faun",
@@ -3875,9 +3875,9 @@
       "차분·위로"
     ],
     "youtube_search_query": "Debussy Prelude to the Afternoon of a Faun flute solo opening full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "m8Sxyg5-0Vc",
+    "highlight_start_sec": 218,
+    "highlight_end_sec": 248
   },
   {
     "slug": "debussy-la-mer",
@@ -3902,9 +3902,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Debussy La mer 1st movement From Dawn to Noon on the Sea full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "ssktkUPKxOE",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "ravel-bolero",
@@ -3929,9 +3929,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Ravel Bolero full full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "igWt_WnqmUw",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "ravel-daphnis-et-chloe-suite-2",
@@ -3958,9 +3958,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Ravel Daphnis et Chloe Suite No. 2 Lever du jour Daybreak full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "pUUS9uW0UaI",
+    "highlight_start_sec": 742,
+    "highlight_end_sec": 772
   },
   {
     "slug": "ravel-la-valse",
@@ -3985,9 +3985,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Ravel La valse ending full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "nGRyERI8sJU",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "stravinsky-firebird-suite-1919",
@@ -4014,9 +4014,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Stravinsky Firebird Suite 1919 suite Finale full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "pHxstiIybz4",
+    "highlight_start_sec": 594,
+    "highlight_end_sec": 624
   },
   {
     "slug": "stravinsky-rite-of-spring",
@@ -4041,9 +4041,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Stravinsky Rite of Spring Part 1 Augurs of Spring full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "MdonSMdXys8",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "holst-the-planets",
@@ -4072,9 +4072,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Holst The Planets Mars the Bringer of War full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "DfbIjVJSzTM",
+    "highlight_start_sec": 261,
+    "highlight_end_sec": 291
   },
   {
     "slug": "elgar-enigma-variations",
@@ -4102,9 +4102,9 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Elgar Enigma Variations Variation IX Nimrod full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "_8NOVGHJmRs",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "saint-saens-danse-macabre",
@@ -4130,9 +4130,9 @@
       "몽환·신비"
     ],
     "youtube_search_query": "Saint-Saens Danse macabre tone poem midnight full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "OrXDenGCSlk",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "dukas-the-sorcerers-apprentice",
@@ -4158,9 +4158,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Dukas The Sorcerer's Apprentice scherzo full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "J4vs0TFrGDU",
+    "highlight_start_sec": 487,
+    "highlight_end_sec": 517
   },
   {
     "slug": "barber-adagio-for-strings",
@@ -4188,9 +4188,9 @@
       "차분·위로"
     ],
     "youtube_search_query": "Barber Adagio for Strings climax full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "mhFzKivPaac",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "gershwin-an-american-in-paris",
@@ -4215,9 +4215,9 @@
       "영화 OST 같은"
     ],
     "youtube_search_query": "Gershwin An American in Paris tone poem full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "_xtyQ4Iv7jA",
+    "highlight_start_sec": 853,
+    "highlight_end_sec": 883
   },
   {
     "slug": "bartok-concerto-for-orchestra",
@@ -4242,9 +4242,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Bartok Concerto for Orchestra 2nd movement Giuoco delle coppie full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "_9tO1uUbkqM",
+    "highlight_start_sec": 0,
+    "highlight_end_sec": 30
   },
   {
     "slug": "respighi-pines-of-rome",
@@ -4268,9 +4268,9 @@
       "웅장한"
     ],
     "youtube_search_query": "Respighi Pines of Rome Pines of the Appian Way full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Bhc_NXIpwFo",
+    "highlight_start_sec": 570,
+    "highlight_end_sec": 600
   },
   {
     "slug": "britten-young-persons-guide",
@@ -4296,9 +4296,9 @@
       "경쾌·화려한"
     ],
     "youtube_search_query": "Britten Young Person's Guide to the Orchestra Variations and Fugue on a Theme of Purcell full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "dD4-DRHwIQE",
+    "highlight_start_sec": 8,
+    "highlight_end_sec": 38
   },
   {
     "slug": "elgar-pomp-and-circumstance-1",
@@ -4326,8 +4326,8 @@
       "서정적·감동"
     ],
     "youtube_search_query": "Elgar Pomp and Circumstance No. 1 March No. 1 Land of Hope and Glory full performance official orchestra",
-    "youtube_video_id": null,
-    "highlight_start_sec": null,
-    "highlight_end_sec": null
+    "youtube_video_id": "Spx4kmY67Wc",
+    "highlight_start_sec": 307,
+    "highlight_end_sec": 337
   }
 ]

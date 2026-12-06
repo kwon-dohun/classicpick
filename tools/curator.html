@@ -702,8 +702,9 @@
       const near = (h, m) => m.sec >= h.start - 30 && m.sec <= h.end + 30;
       const push = (k, strength, sec, label, note) => {
         const out = !inR(sec);
-        const end = rg && sec < rg[1] ? Math.max(sec + 5, Math.min(sec + 30, rg[1])) : sec + 30;
-        opts.push({ ci, c, k: k + (out ? 10 : 0), strength, sec, end, out, label, note });
+        const st = rg && sec < rg[1] && rg[1] - rg[0] >= 30 ? Math.max(rg[0], Math.min(sec, rg[1] - 30)) : sec; // 악장 끝에 가까우면 시작을 당겨 30초 확보
+        const end = rg && st < rg[1] ? Math.min(st + 30, rg[1]) : st + 30;
+        opts.push({ ci, c, k: k + (out ? 10 : 0), strength, sec: st, end, out, label, note });
       };
       heats.forEach((h, j) => { const m = cms.filter((x) => near(h, x)).sort((a, b) => b.likes - a.likes)[0]; push(m ? 0 : 1, h.value, h.start, `${m ? '★ ' : ''}히트맵 ${j + 1}`, m ? `댓글(♥${m.likes}): ${m.text}` : `🔥 재시청 ${h.value}`); });
       (c.range_heatmap || []).forEach((h, j) => { const m = cms.filter((x) => near(h, x)).sort((a, b) => b.likes - a.likes)[0]; push(m ? 0 : 1, h.value, h.start, `${m ? '★ ' : ''}악장 구간 히트맵 ${j + 1}`, m ? `댓글(♥${m.likes}): ${m.text}` : `🔥 이 악장 안에서 가장 많이 다시 본 곳 ${h.value}`); });

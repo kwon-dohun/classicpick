@@ -24,7 +24,9 @@ def options(cands):
 
         def push(k, strength, sec):
             out = bool(rg) and not (rg[0] - 2 <= sec < rg[1])
-            end = max(sec + 5, min(sec + 30, rg[1])) if rg and sec < rg[1] else sec + 30
+            if rg and sec < rg[1] and rg[1] - rg[0] >= 30:  # 악장 끝에 가까우면 시작을 앞으로 당겨 30초를 채운다
+                sec = max(rg[0], min(sec, rg[1] - 30))
+            end = min(sec + 30, rg[1]) if rg and sec < rg[1] else sec + 30
             opts.append(dict(c=c, k=k + (10 if out else 0), strength=strength, sec=sec, end=end))
 
         for h in heats + c.get("range_heatmap", []):

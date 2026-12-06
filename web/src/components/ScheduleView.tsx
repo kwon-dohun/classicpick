@@ -66,7 +66,7 @@ export function ScheduleView() {
       {catalog && <DataSourceNote catalog={catalog} />}
       </div>
       {selected && (
-        <aside className="sticky top-8 hidden max-h-[calc(100dvh-4rem)] self-start overflow-y-auto rounded-[32px] bg-[#EAE4FF] p-8 lg:block" aria-label="선택한 공연">
+        <aside className="no-scrollbar sticky top-8 mt-4 hidden max-h-[calc(100dvh-4rem)] self-start overflow-y-auto rounded-[32px] bg-[#EAE4FF] p-8 lg:block" aria-label="선택한 공연">
           <Detail key={selected.id} concert={selected} embedded />
         </aside>
       )}

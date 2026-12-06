@@ -106,9 +106,9 @@ def segment(v):
     hm = heatmap_highlights(v["id"], top=1)
     if hm:
         h = hm[0]
-        st = max(0, h["start"])
+        st = max(0, min(h["start"], (v["dur"] or 0) - 30))
         return st, st + 30, "heatmap"
-    return 0, 30, "start"
+    return 0, min(30, v["dur"] or 30), "start"
 
 
 def unmatched_titles():
