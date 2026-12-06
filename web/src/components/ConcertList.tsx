@@ -28,7 +28,7 @@ function Row({ concert }: { concert: Concert }) {
   return (
     <li className="relative flex gap-3.5 px-4 py-4">
       <Link href={href} className="press block w-[76px] shrink-0" aria-label={`${concert.title} 상세 보기`}>
-        <ConcertPoster concert={concert} className="!rounded-xl ring-1 ring-black/5" />
+        <ConcertPoster concert={concert} className="!rounded-[3px]" />
       </Link>
       <div className="min-w-0 flex-1">
         <p className="flex items-center gap-1.5 text-[12.5px] text-mute">
@@ -37,7 +37,7 @@ function Row({ concert }: { concert: Concert }) {
           <span className="shrink-0">{KIND_LABEL[kindOf(concert)]}</span>
         </p>
         <Link href={href} className="block">
-          <h3 className="mt-1 line-clamp-2 break-keep text-[16.5px] font-bold leading-[1.4] tracking-tight text-ink [text-wrap:balance]">{concert.title}</h3>
+          <h3 className="mt-1 line-clamp-2 break-keep font-display text-[16.5px] font-semibold leading-[1.4] text-ink [text-wrap:balance]">{concert.title}</h3>
         </Link>
         <p className="mt-1.5 text-[13.5px] tabular-nums text-ink/80">
           {ongoing ? `~${concert.run_end_date!.slice(5, 10).replace("-", ".")}까지` : formatTime(concert.concert_date)}
@@ -50,7 +50,7 @@ function Row({ concert }: { concert: Concert }) {
               href={bookingHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="press inline-flex h-9 items-center rounded-full bg-rose px-4 text-[13.5px] font-bold text-velvet"
+              className="press inline-flex h-9 items-center rounded-full bg-ink px-4 text-[13.5px] font-bold text-ivory"
             >
               예매하기
             </a>
@@ -77,8 +77,8 @@ export function ConcertList({ concerts }: { concerts: Concert[] }) {
     <div className="space-y-7">
       {groups.map((g) => (
         <section key={g.label} aria-label={g.label}>
-          <h2 className="px-1 pb-2.5 text-[19px] font-extrabold tracking-tight text-ink">{g.label}</h2>
-          <ul className="divide-y divide-line overflow-hidden rounded-[24px] bg-paper shadow-[0_2px_14px_-6px_rgba(25,31,40,0.1)]">
+          <h2 className="px-1 pb-2.5 font-display text-[21px] font-medium tracking-tight text-ink">{g.label}</h2>
+          <ul className="divide-y divide-line overflow-hidden rounded-[6px] border border-line bg-paper">
             {g.items.map((c) => (
               <Row key={c.id} concert={c} />
             ))}

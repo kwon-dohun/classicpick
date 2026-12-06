@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Logo, Wordmark } from "@/components/Logo";
+import { Wordmark } from "@/components/Logo";
 import { useFavorites } from "@/lib/favorites";
 
 const NAV = [
@@ -17,11 +17,10 @@ export function AppHeader() {
   const isActive = (href: string) => (href === "/" ? pathname === "/" || pathname.startsWith("/concerts") : pathname.startsWith(href));
 
   return (
-    <header className="app-header sticky top-0 z-40 bg-ivory/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-14 max-w-5xl items-center justify-between px-4">
+    <header className="app-header sticky top-0 z-40 border-b border-line/70 bg-ivory/85 backdrop-blur-xl">
+      <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
         <Link href="/" className="press flex items-center gap-2" aria-label="classicpick 홈">
-          <Logo size={28} />
-          <Wordmark className="h-[22px] w-auto" />
+          <Wordmark className="h-[34px] w-auto text-ink" />
         </Link>
         <nav className="hidden items-center gap-1 md:flex" aria-label="주요 메뉴">
           {NAV.map(({ href, label }) => (

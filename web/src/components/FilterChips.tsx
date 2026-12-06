@@ -40,8 +40,8 @@ function Chip({ active, tone, onClick, children, label }: { active: boolean; ton
         ? "bg-white text-ink"
         : "bg-white/15 text-white backdrop-blur-md"
       : active
-        ? "bg-rose text-velvet"
-        : "bg-paper text-ink ring-1 ring-line";
+        ? "bg-ink text-ivory"
+        : "bg-transparent text-ink ring-1 ring-line";
   return (
     <button type="button" onClick={onClick} aria-label={label} className={`${base} ${look}`}>
       {children}

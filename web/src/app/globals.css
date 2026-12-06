@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #f2f4f6;
-  --color-paper: #ffffff;
-  --color-sand: #e9ecef;
-  --color-line: #e5e8eb;
-  --color-ink: #191f28;
-  --color-mute: #6b7684;
-  --color-faint: #8b95a1;
-  --color-velvet: #3b5bff;
-  --color-velvet-deep: #2745e0;
-  --color-rose: #eaefff;
-  --color-brass: #ff7a59;
-  --color-brass-deep: #4e5968;
-  --color-stage: #0f1115;
-  --color-stage-2: #171a21;
+  --color-ivory: #f4f0e8;
+  --color-paper: #fbf9f4;
+  --color-sand: #e9e3d6;
+  --color-line: #ddd6c7;
+  --color-ink: #121110;
+  --color-mute: #6b665c;
+  --color-faint: #8d877b;
+  --color-velvet: #e2421f;
+  --color-velvet-deep: #bf3213;
+  --color-rose: #f6e0d6;
+  --color-brass: #e2421f;
+  --color-brass-deep: #4a463f;
+  --color-stage: #121110;
+  --color-stage-2: #1c1a18;
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR",
     "Malgun Gothic", system-ui, sans-serif;
-  --font-display: var(--font-sans);
-  --font-numeric: var(--font-sans);
+  --font-display: "Bodoni Moda", "Noto Serif KR", "Nanum Myeongjo", serif;
+  --font-numeric: "Bodoni Moda", "Noto Serif KR", serif;
 }
 
 :root {
@@ -35,7 +35,7 @@ html {
 body {
   caret-color: var(--color-velvet);
   accent-color: var(--color-velvet);
-  scrollbar-color: #cfd4da transparent;
+  scrollbar-color: #cfc8b8 transparent;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -46,12 +46,14 @@ body {
 
 /* 날짜 숫자: 라이닝 숫자 + 같은 폭 */
 .num-display {
-  font-variant-numeric: tabular-nums;
-  font-weight: 800;
-  letter-spacing: -0.04em;
+  font-family: var(--font-display);
+  font-variant-numeric: lining-nums;
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 .font-display {
-  letter-spacing: -0.025em;
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
 }
 
 /* 스프링 이징 (CSS linear()): 살짝 넘쳤다가 안착 */
@@ -158,7 +160,7 @@ details > summary::-webkit-details-marker {
 }
 
 .skeleton {
-  background: linear-gradient(100deg, #efe6d4 30%, #f8f2e5 50%, #efe6d4 70%);
+  background: linear-gradient(100deg, #ebe4d4 30%, #f6f1e6 50%, #ebe4d4 70%);
   background-size: 200% 100%;
   animation: shimmer 1.4s linear infinite;
 }
@@ -199,7 +201,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(59, 91, 255, 0.22);
+  box-shadow: 0 0 0 4px rgba(226, 66, 31, 0.22);
 }
 .cp-range::-moz-range-thumb {
   width: 14px;
@@ -207,7 +209,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(59, 91, 255, 0.22);
+  box-shadow: 0 0 0 4px rgba(226, 66, 31, 0.22);
 }
 
 @media (prefers-reduced-motion: reduce) {

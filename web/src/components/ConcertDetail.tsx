@@ -40,7 +40,7 @@ function Detail({ concert }: { concert: Concert }) {
         <ArrowLeft className="h-4 w-4" aria-hidden /> 일정으로
       </Link>
 
-      <section className="animate-rise relative mt-2 overflow-hidden rounded-[28px] bg-gradient-to-br from-velvet to-stage p-5 text-ivory sm:p-7">
+      <section className="animate-rise relative mt-2 overflow-hidden rounded-[28px] bg-stage p-5 text-ivory sm:p-7">
         <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brass/20 blur-3xl" aria-hidden />
         <div className="relative flex gap-4 sm:gap-6">
           <div className="w-[38%] max-w-[200px] shrink-0">
@@ -51,7 +51,7 @@ function Detail({ concert }: { concert: Concert }) {
               <DdayChip info={dday} />
               <span className="text-xs text-ivory/70">{concert.venue}</span>
             </div>
-            <h1 className="mt-2 font-display text-[22px] font-bold leading-snug sm:text-[28px]">{concert.title}</h1>
+            <h1 className="mt-2 font-display text-[22px] font-semibold leading-snug sm:text-[28px]">{concert.title}</h1>
             <p className="mt-2 text-sm font-medium tabular-nums text-brass">{formatDateTime(concert.concert_date)}</p>
           </div>
         </div>

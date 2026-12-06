@@ -8,8 +8,8 @@
   "display": "standalone",
   "orientation": "portrait",
   "lang": "ko",
-  "background_color": "#f2f4f6",
-  "theme_color": "#3b5bff",
+  "background_color": "#f4f0e8",
+  "theme_color": "#f4f0e8",
   "categories": ["music", "entertainment"],
   "icons": [
     { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
