@@ -28,14 +28,14 @@ export function ComposerHome() {
   const tracks = tracksOfConcert(next);
 
   return (
-    <div className="mx-auto max-w-5xl px-5 pb-16 pt-8 md:pt-14">
+    <div className="relative mx-auto max-w-6xl px-5 pb-16 pt-8 lg:px-12 lg:pt-14">
       <Label>Today&apos;s composer</Label>
       <Link href={`/composers/${composer.slug}`} className="block">
-        <h1 className="mt-2 font-display text-[clamp(56px,19vw,94px)] italic leading-[0.95] tracking-[-0.045em] text-ink md:text-[clamp(94px,15vw,190px)]">{composer.name_en}</h1>
+        <h1 className="mt-2 font-display text-[clamp(56px,19vw,94px)] italic leading-[0.95] tracking-[-0.045em] text-ink lg:relative lg:z-10 lg:text-[clamp(110px,14vw,190px)]">{composer.name_en}</h1>
       </Link>
       <p className="mt-2 font-mono text-[11px] text-mute">{composer.born} — {composer.died}</p>
 
-      <div className="mt-8 flex items-end justify-between gap-4">
+      <div className="mt-8 flex items-end justify-between gap-4 lg:mt-24 lg:block">
         <div>
           <p className="font-display text-[88px] leading-[0.9] tracking-[-0.04em] tabular-nums text-ink">{concerts.length}</p>
           <p className="mt-2 text-[13px] leading-snug text-mute">
@@ -46,7 +46,7 @@ export function ComposerHome() {
             {venueShort(next.venue)}
           </p>
         </div>
-        <Link href={`/concerts/${encodeURIComponent(next.id)}`} className="block h-[176px] w-[128px] shrink-0 overflow-hidden rounded-[64px_64px_6px_6px] md:h-[330px] md:w-[240px] md:rounded-[120px_120px_8px_8px]" aria-label={`${next.title} 상세`}>
+        <Link href={`/concerts/${encodeURIComponent(next.id)}`} className="block h-[176px] w-[128px] shrink-0 overflow-hidden rounded-[64px_64px_6px_6px] lg:absolute lg:right-12 lg:top-24 lg:h-[330px] lg:w-[240px] lg:rounded-[120px_120px_8px_8px]" aria-label={`${next.title} 상세`}>
           <ConcertPoster concert={next} className="!h-full !rounded-none" />
         </Link>
       </div>
@@ -55,18 +55,18 @@ export function ComposerHome() {
         type="button"
         disabled={!tracks.length}
         onClick={() => playQueue(tracks, 0)}
-        className="press mt-8 flex h-[52px] w-full items-center gap-3 rounded-full bg-lime pl-2 pr-6 text-[14px] font-bold text-ink disabled:opacity-40 md:w-[320px]"
+        className="press mt-8 flex h-[52px] w-full items-center gap-3 rounded-full bg-lime pl-2 pr-6 text-[14px] font-bold text-ink disabled:opacity-40 lg:w-[320px]"
       >
         <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink text-lime"><Play className="h-4 w-4 fill-current" aria-hidden /></span>
         {tracks.length ? "30초 먼저 듣기" : "하이라이트 준비 중"}
       </button>
 
       {entries.length > 1 && (
-        <div className="mt-12">
+        <div className="mt-12 lg:mt-24">
           <Label>Next</Label>
-          <div className="mt-2 flex gap-x-6 gap-y-1 overflow-x-auto pb-2 md:flex-wrap md:overflow-visible">
+          <div className="mt-2 flex gap-x-6 gap-y-1 overflow-x-auto pb-2 lg:flex-wrap lg:overflow-visible">
             {entries.slice(1, 12).map(({ composer: c }) => (
-              <Link key={c.slug} href={`/composers/${c.slug}`} className="shrink-0 font-display text-[34px] italic tracking-[-0.03em] text-ink/55 hover:text-ink">
+              <Link key={c.slug} href={`/composers/${c.slug}`} className="shrink-0 font-display text-[34px] italic tracking-[-0.03em] text-ink/55 hover:text-ink lg:text-[40px]">
                 {c.name_en}
               </Link>
             ))}
