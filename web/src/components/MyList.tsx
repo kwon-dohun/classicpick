@@ -40,7 +40,7 @@ function MyCard({ item }: { item: Item }) {
           }`}
         >
           <span className="font-display text-[26px] font-bold leading-none tabular-nums">{dday.label}</span>
-          <span className={`mt-1 text-[11px] tabular-nums ${past ? "text-mute" : "text-brass"}`}>
+          <span className={`mt-1 text-[11px] tabular-nums ${past ? "text-mute" : "text-ivory/80"}`}>
             {p.month}.{p.day} ({p.weekday})
           </span>
         </div>
