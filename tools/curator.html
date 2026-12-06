@@ -722,7 +722,7 @@
     delete S.flags[w.slug];
   }
   function autoFill() {
-    const targets = S.works.filter((w) => statusOf(w) === 'empty' && optionsOf(w.slug).length);
+    const targets = S.works.filter((w) => (statusOf(w) === 'empty' || S.auto[w.slug]) && optionsOf(w.slug).length);
     if (!targets.length) { toast('자동으로 채울 빈 곡이 없어요 (후보가 없는 곡은 직접 찾아야 해요)'); return; }
     if (!confirm(`비어 있는 ${targets.length}곡에 1순위 후보를 자동으로 채울까요?\n\n· 확정 전까지는 '자동(미검수)'로 표시돼요.\n· 이미 입력한 곡은 건드리지 않아요.`)) return;
     for (const w of targets) { assignOption(w, optionsOf(w.slug)[0]); S.auto[w.slug] = { i: 0 }; }
