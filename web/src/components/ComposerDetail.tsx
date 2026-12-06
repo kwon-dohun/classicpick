@@ -19,6 +19,7 @@ export function ComposerDetail({ slug }: { slug: string }) {
       <Link href="/composers" aria-label="작곡가 목록으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" /></Link>
       <h1 className="mt-4 font-display text-[clamp(52px,17vw,94px)] italic leading-[0.95] tracking-[-0.045em]">{c.name_en}</h1>
       <p className="mt-2 font-mono text-[11px] text-mute">{c.born} — {c.died} · {c.country_ko}</p>
+      <p className="mt-6 max-w-[34em] text-[21px] font-light leading-[1.5] tracking-[-0.03em] text-ink">{c.intro_ko}</p>
       <div className="mt-10 flex items-baseline justify-between">
         <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-mute">Upcoming {concerts.length}</p>
         <Link href="/schedule" className="text-[13px] font-bold text-velvet">전체 일정 →</Link>

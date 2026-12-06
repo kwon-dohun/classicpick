@@ -1,1025 +1,1090 @@
 {
- "composers": [
-  {
-   "slug": "beethoven",
-   "name_full_en": "Ludwig van Beethoven",
-   "name_en": "Beethoven",
-   "name_ko": "베토벤",
-   "born": 1770,
-   "died": 1827,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "베토벤",
-    "베토픈"
-   ],
-   "aliases_en": [
-    "Beethoven"
-   ]
-  },
-  {
-   "slug": "mozart",
-   "name_full_en": "Wolfgang Amadeus Mozart",
-   "name_en": "Mozart",
-   "name_ko": "모차르트",
-   "born": 1756,
-   "died": 1791,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "모차르트"
-   ],
-   "aliases_en": [
-    "Mozart"
-   ]
-  },
-  {
-   "slug": "haydn",
-   "name_full_en": "Joseph Haydn",
-   "name_en": "Haydn",
-   "name_ko": "하이든",
-   "born": 1732,
-   "died": 1809,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "하이든"
-   ],
-   "aliases_en": [
-    "Haydn"
-   ]
-  },
-  {
-   "slug": "schubert",
-   "name_full_en": "Franz Schubert",
-   "name_en": "Schubert",
-   "name_ko": "슈베르트",
-   "born": 1797,
-   "died": 1828,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "슈베르트"
-   ],
-   "aliases_en": [
-    "Schubert"
-   ]
-  },
-  {
-   "slug": "mendelssohn",
-   "name_full_en": "Felix Mendelssohn",
-   "name_en": "Mendelssohn",
-   "name_ko": "멘델스존",
-   "born": 1809,
-   "died": 1847,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "멘델스존",
-    "멘델스죤"
-   ],
-   "aliases_en": [
-    "Mendelssohn"
-   ]
-  },
-  {
-   "slug": "schumann",
-   "name_full_en": "Robert Schumann",
-   "name_en": "Schumann",
-   "name_ko": "슈만",
-   "born": 1810,
-   "died": 1856,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "슈만"
-   ],
-   "aliases_en": [
-    "Schumann"
-   ]
-  },
-  {
-   "slug": "brahms",
-   "name_full_en": "Johannes Brahms",
-   "name_en": "Brahms",
-   "name_ko": "브람스",
-   "born": 1833,
-   "died": 1897,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "브람스"
-   ],
-   "aliases_en": [
-    "Brahms"
-   ]
-  },
-  {
-   "slug": "dvorak",
-   "name_full_en": "Antonín Dvořák",
-   "name_en": "Dvořák",
-   "name_ko": "드보르자크",
-   "born": 1841,
-   "died": 1904,
-   "country_ko": "체코",
-   "aliases_ko": [
-    "드보르자크",
-    "드보르작",
-    "드보르쟈크"
-   ],
-   "aliases_en": [
-    "Dvorak",
-    "Dvořák"
-   ]
-  },
-  {
-   "slug": "tchaikovsky",
-   "name_full_en": "Pyotr Ilyich Tchaikovsky",
-   "name_en": "Tchaikovsky",
-   "name_ko": "차이콥스키",
-   "born": 1840,
-   "died": 1893,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "차이코프스키",
-    "차이콥스키"
-   ],
-   "aliases_en": [
-    "Tchaikovsky",
-    "Tchaikowsky",
-    "Chaikovsky"
-   ]
-  },
-  {
-   "slug": "bruckner",
-   "name_full_en": "Anton Bruckner",
-   "name_en": "Bruckner",
-   "name_ko": "브루크너",
-   "born": 1824,
-   "died": 1896,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "브루크너",
-    "브루크네르"
-   ],
-   "aliases_en": [
-    "Bruckner"
-   ]
-  },
-  {
-   "slug": "mahler",
-   "name_full_en": "Gustav Mahler",
-   "name_en": "Mahler",
-   "name_ko": "말러",
-   "born": 1860,
-   "died": 1911,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "말러",
-    "말레르"
-   ],
-   "aliases_en": [
-    "Mahler"
-   ]
-  },
-  {
-   "slug": "franck",
-   "name_full_en": "César Franck",
-   "name_en": "Franck",
-   "name_ko": "프랑크",
-   "born": 1822,
-   "died": 1890,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "세자르 프랑크",
-    "프랑크"
-   ],
-   "aliases_en": [
-    "Franck"
-   ]
-  },
-  {
-   "slug": "saint-saens",
-   "name_full_en": "Camille Saint-Saëns",
-   "name_en": "Saint-Saëns",
-   "name_ko": "생상스",
-   "born": 1835,
-   "died": 1921,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "생상",
-    "생상스"
-   ],
-   "aliases_en": [
-    "Saint-Saens",
-    "Saint-Saëns",
-    "Saint Saens"
-   ]
-  },
-  {
-   "slug": "berlioz",
-   "name_full_en": "Hector Berlioz",
-   "name_en": "Berlioz",
-   "name_ko": "베를리오즈",
-   "born": 1803,
-   "died": 1869,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "베를리오즈"
-   ],
-   "aliases_en": [
-    "Berlioz"
-   ]
-  },
-  {
-   "slug": "sibelius",
-   "name_full_en": "Jean Sibelius",
-   "name_en": "Sibelius",
-   "name_ko": "시벨리우스",
-   "born": 1865,
-   "died": 1957,
-   "country_ko": "핀란드",
-   "aliases_ko": [
-    "시벨리우스"
-   ],
-   "aliases_en": [
-    "Sibelius"
-   ]
-  },
-  {
-   "slug": "rachmaninoff",
-   "name_full_en": "Sergei Rachmaninoff",
-   "name_en": "Rachmaninoff",
-   "name_ko": "라흐마니노프",
-   "born": 1873,
-   "died": 1943,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "라흐마니노브",
-    "라흐마니노프"
-   ],
-   "aliases_en": [
-    "Rachmaninoff",
-    "Rachmaninov",
-    "Rakhmaninov"
-   ]
-  },
-  {
-   "slug": "shostakovich",
-   "name_full_en": "Dmitri Shostakovich",
-   "name_en": "Shostakovich",
-   "name_ko": "쇼스타코비치",
-   "born": 1906,
-   "died": 1975,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "쇼스타코비치"
-   ],
-   "aliases_en": [
-    "Shostakovich"
-   ]
-  },
-  {
-   "slug": "prokofiev",
-   "name_full_en": "Sergei Prokofiev",
-   "name_en": "Prokofiev",
-   "name_ko": "프로코피예프",
-   "born": 1891,
-   "died": 1953,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "프로코피에프",
-    "프로코피예프"
-   ],
-   "aliases_en": [
-    "Prokofiev"
-   ]
-  },
-  {
-   "slug": "chopin",
-   "name_full_en": "Frédéric Chopin",
-   "name_en": "Chopin",
-   "name_ko": "쇼팽",
-   "born": 1810,
-   "died": 1849,
-   "country_ko": "폴란드",
-   "aliases_ko": [
-    "쇼팽"
-   ],
-   "aliases_en": [
-    "Chopin"
-   ]
-  },
-  {
-   "slug": "grieg",
-   "name_full_en": "Edvard Grieg",
-   "name_en": "Grieg",
-   "name_ko": "그리그",
-   "born": 1843,
-   "died": 1907,
-   "country_ko": "노르웨이",
-   "aliases_ko": [
-    "그리그"
-   ],
-   "aliases_en": [
-    "Grieg"
-   ]
-  },
-  {
-   "slug": "liszt",
-   "name_full_en": "Franz Liszt",
-   "name_en": "Liszt",
-   "name_ko": "리스트",
-   "born": 1811,
-   "died": 1886,
-   "country_ko": "헝가리",
-   "aliases_ko": [
-    "리스트",
-    "프란츠 리스트"
-   ],
-   "aliases_en": [
-    "Liszt"
-   ]
-  },
-  {
-   "slug": "ravel",
-   "name_full_en": "Maurice Ravel",
-   "name_en": "Ravel",
-   "name_ko": "라벨",
-   "born": 1875,
-   "died": 1937,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "라벨"
-   ],
-   "aliases_en": [
-    "Ravel"
-   ]
-  },
-  {
-   "slug": "gershwin",
-   "name_full_en": "George Gershwin",
-   "name_en": "Gershwin",
-   "name_ko": "거슈윈",
-   "born": 1898,
-   "died": 1937,
-   "country_ko": "미국",
-   "aliases_ko": [
-    "거쉬인",
-    "거쉰",
-    "거슈윈"
-   ],
-   "aliases_en": [
-    "Gershwin"
-   ]
-  },
-  {
-   "slug": "bruch",
-   "name_full_en": "Max Bruch",
-   "name_en": "Bruch",
-   "name_ko": "브루흐",
-   "born": 1838,
-   "died": 1920,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "브루흐"
-   ],
-   "aliases_en": [
-    "Bruch"
-   ]
-  },
-  {
-   "slug": "lalo",
-   "name_full_en": "Édouard Lalo",
-   "name_en": "Lalo",
-   "name_ko": "랄로",
-   "born": 1823,
-   "died": 1892,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "에두아르 랄로"
-   ],
-   "aliases_en": [
-    "Lalo"
-   ]
-  },
-  {
-   "slug": "vivaldi",
-   "name_full_en": "Antonio Vivaldi",
-   "name_en": "Vivaldi",
-   "name_ko": "비발디",
-   "born": 1678,
-   "died": 1741,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "비발디"
-   ],
-   "aliases_en": [
-    "Vivaldi"
-   ]
-  },
-  {
-   "slug": "bach",
-   "name_full_en": "Johann Sebastian Bach",
-   "name_en": "Bach",
-   "name_ko": "바흐",
-   "born": 1685,
-   "died": 1750,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "바흐"
-   ],
-   "aliases_en": [
-    "Bach"
-   ]
-  },
-  {
-   "slug": "paganini",
-   "name_full_en": "Niccolò Paganini",
-   "name_en": "Paganini",
-   "name_ko": "파가니니",
-   "born": 1782,
-   "died": 1840,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "파가니니"
-   ],
-   "aliases_en": [
-    "Paganini"
-   ]
-  },
-  {
-   "slug": "elgar",
-   "name_full_en": "Edward Elgar",
-   "name_en": "Elgar",
-   "name_ko": "엘가",
-   "born": 1857,
-   "died": 1934,
-   "country_ko": "영국",
-   "aliases_ko": [
-    "엘가"
-   ],
-   "aliases_en": [
-    "Elgar"
-   ]
-  },
-  {
-   "slug": "rodrigo",
-   "name_full_en": "Joaquín Rodrigo",
-   "name_en": "Rodrigo",
-   "name_ko": "로드리고",
-   "born": 1901,
-   "died": 1999,
-   "country_ko": "스페인",
-   "aliases_ko": [
-    "로드리고",
-    "호아킨 로드리고"
-   ],
-   "aliases_en": [
-    "Rodrigo"
-   ]
-  },
-  {
-   "slug": "rossini",
-   "name_full_en": "Gioachino Rossini",
-   "name_en": "Rossini",
-   "name_ko": "로시니",
-   "born": 1792,
-   "died": 1868,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "로시니"
-   ],
-   "aliases_en": [
-    "Rossini"
-   ]
-  },
-  {
-   "slug": "weber",
-   "name_full_en": "Carl Maria von Weber",
-   "name_en": "Weber",
-   "name_ko": "베버",
-   "born": 1786,
-   "died": 1826,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "카를 마리아 폰 베버"
-   ],
-   "aliases_en": [
-    "Carl Maria von Weber"
-   ]
-  },
-  {
-   "slug": "wagner",
-   "name_full_en": "Richard Wagner",
-   "name_en": "Wagner",
-   "name_ko": "바그너",
-   "born": 1813,
-   "died": 1883,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "바그너",
-    "바그네르"
-   ],
-   "aliases_en": [
-    "Wagner"
-   ]
-  },
-  {
-   "slug": "verdi",
-   "name_full_en": "Giuseppe Verdi",
-   "name_en": "Verdi",
-   "name_ko": "베르디",
-   "born": 1813,
-   "died": 1901,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "베르디"
-   ],
-   "aliases_en": [
-    "Verdi"
-   ]
-  },
-  {
-   "slug": "smetana",
-   "name_full_en": "Bedřich Smetana",
-   "name_en": "Smetana",
-   "name_ko": "스메타나",
-   "born": 1824,
-   "died": 1884,
-   "country_ko": "체코",
-   "aliases_ko": [
-    "스메타나"
-   ],
-   "aliases_en": [
-    "Smetana"
-   ]
-  },
-  {
-   "slug": "mussorgsky",
-   "name_full_en": "Modest Mussorgsky",
-   "name_en": "Mussorgsky",
-   "name_ko": "무소륵스키",
-   "born": 1839,
-   "died": 1881,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "무소르그스키",
-    "무소르크스키",
-    "무소륵스키"
-   ],
-   "aliases_en": [
-    "Mussorgsky",
-    "Moussorgsky"
-   ]
-  },
-  {
-   "slug": "rimsky-korsakov",
-   "name_full_en": "Nikolai Rimsky-Korsakov",
-   "name_en": "Rimsky-Korsakov",
-   "name_ko": "림스키코르사코프",
-   "born": 1844,
-   "died": 1908,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "림스키 코르사코프",
-    "림스키-코르사코프",
-    "림스키코르사코프"
-   ],
-   "aliases_en": [
-    "Rimsky-Korsakov",
-    "Rimsky Korsakov"
-   ]
-  },
-  {
-   "slug": "borodin",
-   "name_full_en": "Alexander Borodin",
-   "name_en": "Borodin",
-   "name_ko": "보로딘",
-   "born": 1833,
-   "died": 1887,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "보로딘"
-   ],
-   "aliases_en": [
-    "Borodin"
-   ]
-  },
-  {
-   "slug": "r-strauss",
-   "name_full_en": "Richard Strauss",
-   "name_en": "R. Strauss",
-   "name_ko": "R. 슈트라우스",
-   "born": 1864,
-   "died": 1949,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "R. 슈트라우스",
-    "리하르트 슈트라우스",
-    "리햐르트 슈트라우스"
-   ],
-   "aliases_en": [
-    "Richard Strauss",
-    "R. Strauss"
-   ]
-  },
-  {
-   "slug": "debussy",
-   "name_full_en": "Claude Debussy",
-   "name_en": "Debussy",
-   "name_ko": "드뷔시",
-   "born": 1862,
-   "died": 1918,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "드뷔시",
-    "드뷔씨",
-    "드뷰시"
-   ],
-   "aliases_en": [
-    "Debussy"
-   ]
-  },
-  {
-   "slug": "stravinsky",
-   "name_full_en": "Igor Stravinsky",
-   "name_en": "Stravinsky",
-   "name_ko": "스트라빈스키",
-   "born": 1882,
-   "died": 1971,
-   "country_ko": "러시아",
-   "aliases_ko": [
-    "스트라빈스키"
-   ],
-   "aliases_en": [
-    "Stravinsky"
-   ]
-  },
-  {
-   "slug": "holst",
-   "name_full_en": "Gustav Holst",
-   "name_en": "Holst",
-   "name_ko": "홀스트",
-   "born": 1874,
-   "died": 1934,
-   "country_ko": "영국",
-   "aliases_ko": [
-    "홀스트"
-   ],
-   "aliases_en": [
-    "Holst"
-   ]
-  },
-  {
-   "slug": "dukas",
-   "name_full_en": "Paul Dukas",
-   "name_en": "Dukas",
-   "name_ko": "뒤카",
-   "born": 1865,
-   "died": 1935,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "폴 뒤카"
-   ],
-   "aliases_en": [
-    "Dukas"
-   ]
-  },
-  {
-   "slug": "barber",
-   "name_full_en": "Samuel Barber",
-   "name_en": "Barber",
-   "name_ko": "바버",
-   "born": 1910,
-   "died": 1981,
-   "country_ko": "미국",
-   "aliases_ko": [
-    "사무엘 바버",
-    "새뮤얼 바버"
-   ],
-   "aliases_en": [
-    "Samuel Barber"
-   ]
-  },
-  {
-   "slug": "bartok",
-   "name_full_en": "Béla Bartók",
-   "name_en": "Bartók",
-   "name_ko": "버르토크",
-   "born": 1881,
-   "died": 1945,
-   "country_ko": "헝가리",
-   "aliases_ko": [
-    "바르톡",
-    "버르토크"
-   ],
-   "aliases_en": [
-    "Bartok",
-    "Bartók"
-   ]
-  },
-  {
-   "slug": "respighi",
-   "name_full_en": "Ottorino Respighi",
-   "name_en": "Respighi",
-   "name_ko": "레스피기",
-   "born": 1879,
-   "died": 1936,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "레스피기"
-   ],
-   "aliases_en": [
-    "Respighi"
-   ]
-  },
-  {
-   "slug": "britten",
-   "name_full_en": "Benjamin Britten",
-   "name_en": "Britten",
-   "name_ko": "브리튼",
-   "born": 1913,
-   "died": 1976,
-   "country_ko": "영국",
-   "aliases_ko": [
-    "브리튼"
-   ],
-   "aliases_en": [
-    "Britten"
-   ]
-  },
-  {
-   "slug": "handel",
-   "name_full_en": "George Frideric Handel",
-   "name_en": "Handel",
-   "name_ko": "헨델",
-   "born": 1685,
-   "died": 1759,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "헨델"
-   ],
-   "aliases_en": [
-    "Handel",
-    "Händel"
-   ]
-  },
-  {
-   "slug": "puccini",
-   "name_full_en": "Giacomo Puccini",
-   "name_en": "Puccini",
-   "name_ko": "푸치니",
-   "born": 1858,
-   "died": 1924,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "푸치니"
-   ],
-   "aliases_en": [
-    "Puccini"
-   ]
-  },
-  {
-   "slug": "faure",
-   "name_full_en": "Gabriel Fauré",
-   "name_en": "Fauré",
-   "name_ko": "포레",
-   "born": 1845,
-   "died": 1924,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "가브리엘 포레",
-    "포레"
-   ],
-   "aliases_en": [
-    "Fauré",
-    "Faure"
-   ]
-  },
-  {
-   "slug": "satie",
-   "name_full_en": "Erik Satie",
-   "name_en": "Satie",
-   "name_ko": "사티",
-   "born": 1866,
-   "died": 1925,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "사티",
-    "에릭 사티"
-   ],
-   "aliases_en": [
-    "Satie"
-   ]
-  },
-  {
-   "slug": "bizet",
-   "name_full_en": "Georges Bizet",
-   "name_en": "Bizet",
-   "name_ko": "비제",
-   "born": 1838,
-   "died": 1875,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "비제"
-   ],
-   "aliases_en": [
-    "Bizet"
-   ]
-  },
-  {
-   "slug": "j-strauss",
-   "name_full_en": "Johann Strauss II",
-   "name_en": "J. Strauss II",
-   "name_ko": "J. 슈트라우스",
-   "born": 1825,
-   "died": 1899,
-   "country_ko": "오스트리아",
-   "aliases_ko": [
-    "요한 슈트라우스",
-    "요한슈트라우스"
-   ],
-   "aliases_en": [
-    "Johann Strauss",
-    "J. Strauss"
-   ]
-  },
-  {
-   "slug": "piazzolla",
-   "name_full_en": "Astor Piazzolla",
-   "name_en": "Piazzolla",
-   "name_ko": "피아졸라",
-   "born": 1921,
-   "died": 1992,
-   "country_ko": "아르헨티나",
-   "aliases_ko": [
-    "피아졸라"
-   ],
-   "aliases_en": [
-    "Piazzolla"
-   ]
-  },
-  {
-   "slug": "bernstein",
-   "name_full_en": "Leonard Bernstein",
-   "name_en": "Bernstein",
-   "name_ko": "번스타인",
-   "born": 1918,
-   "died": 1990,
-   "country_ko": "미국",
-   "aliases_ko": [
-    "번스타인"
-   ],
-   "aliases_en": [
-    "Bernstein"
-   ]
-  },
-  {
-   "slug": "scarlatti",
-   "name_full_en": "Domenico Scarlatti",
-   "name_en": "Scarlatti",
-   "name_ko": "스카를라티",
-   "born": 1685,
-   "died": 1757,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "스카를라티"
-   ],
-   "aliases_en": [
-    "Scarlatti"
-   ]
-  },
-  {
-   "slug": "telemann",
-   "name_full_en": "Georg Philipp Telemann",
-   "name_en": "Telemann",
-   "name_ko": "텔레만",
-   "born": 1681,
-   "died": 1767,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "텔레만"
-   ],
-   "aliases_en": [
-    "Telemann"
-   ]
-  },
-  {
-   "slug": "offenbach",
-   "name_full_en": "Jacques Offenbach",
-   "name_en": "Offenbach",
-   "name_ko": "오펜바흐",
-   "born": 1819,
-   "died": 1880,
-   "country_ko": "프랑스",
-   "aliases_ko": [
-    "오펜바흐"
-   ],
-   "aliases_en": [
-    "Offenbach"
-   ]
-  },
-  {
-   "slug": "albeniz",
-   "name_full_en": "Isaac Albéniz",
-   "name_en": "Albéniz",
-   "name_ko": "알베니스",
-   "born": 1860,
-   "died": 1909,
-   "country_ko": "스페인",
-   "aliases_ko": [
-    "알베니스",
-    "알베니즈"
-   ],
-   "aliases_en": [
-    "Albeniz",
-    "Albéniz"
-   ]
-  },
-  {
-   "slug": "granados",
-   "name_full_en": "Enrique Granados",
-   "name_en": "Granados",
-   "name_ko": "그라나도스",
-   "born": 1867,
-   "died": 1916,
-   "country_ko": "스페인",
-   "aliases_ko": [
-    "그라나도스"
-   ],
-   "aliases_en": [
-    "Granados"
-   ]
-  },
-  {
-   "slug": "janacek",
-   "name_full_en": "Leoš Janáček",
-   "name_en": "Janáček",
-   "name_ko": "야나체크",
-   "born": 1854,
-   "died": 1928,
-   "country_ko": "체코",
-   "aliases_ko": [
-    "야나체크"
-   ],
-   "aliases_en": [
-    "Janacek",
-    "Janáček"
-   ]
-  },
-  {
-   "slug": "clara-schumann",
-   "name_full_en": "Clara Schumann",
-   "name_en": "C. Schumann",
-   "name_ko": "클라라 슈만",
-   "born": 1819,
-   "died": 1896,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "클라라 슈만"
-   ],
-   "aliases_en": [
-    "Clara Schumann"
-   ]
-  },
-  {
-   "slug": "pachelbel",
-   "name_full_en": "Johann Pachelbel",
-   "name_en": "Pachelbel",
-   "name_ko": "파헬벨",
-   "born": 1653,
-   "died": 1706,
-   "country_ko": "독일",
-   "aliases_ko": [
-    "파헬벨"
-   ],
-   "aliases_en": [
-    "Pachelbel"
-   ]
-  },
-  {
-   "slug": "monteverdi",
-   "name_full_en": "Claudio Monteverdi",
-   "name_en": "Monteverdi",
-   "name_ko": "몬테베르디",
-   "born": 1567,
-   "died": 1643,
-   "country_ko": "이탈리아",
-   "aliases_ko": [
-    "몬테베르디"
-   ],
-   "aliases_en": [
-    "Monteverdi"
-   ]
-  },
-  {
-   "slug": "sarasate",
-   "name_full_en": "Pablo de Sarasate",
-   "name_en": "Sarasate",
-   "name_ko": "사라사테",
-   "born": 1844,
-   "died": 1908,
-   "country_ko": "스페인",
-   "aliases_ko": [
-    "사라사테"
-   ],
-   "aliases_en": [
-    "Sarasate"
-   ]
-  }
- ]
+  "composers": [
+    {
+      "slug": "beethoven",
+      "name_full_en": "Ludwig van Beethoven",
+      "name_en": "Beethoven",
+      "name_ko": "베토벤",
+      "born": 1770,
+      "died": 1827,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "베토벤",
+        "베토픈"
+      ],
+      "aliases_en": [
+        "Beethoven"
+      ],
+      "intro_ko": "귀가 멀어 가는 중에도 교향곡 9곡을 완성하며 클래식의 방향을 바꾼 독일 작곡가예요. 처음이라면 교향곡 5번 '운명' 1악장의 네 음 동기부터 들어 보세요."
+    },
+    {
+      "slug": "mozart",
+      "name_full_en": "Wolfgang Amadeus Mozart",
+      "name_en": "Mozart",
+      "name_ko": "모차르트",
+      "born": 1756,
+      "died": 1791,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "모차르트"
+      ],
+      "aliases_en": [
+        "Mozart"
+      ],
+      "intro_ko": "35년의 짧은 생에 교향곡·협주곡·오페라 등 거의 모든 장르를 남긴 천재로, 선율이 맑고 균형이 좋아요. 교향곡 40번이나 '하프너' 교향곡처럼 친근한 곡부터 시작해 보세요."
+    },
+    {
+      "slug": "haydn",
+      "name_full_en": "Joseph Haydn",
+      "name_en": "Haydn",
+      "name_ko": "하이든",
+      "born": 1732,
+      "died": 1809,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "하이든"
+      ],
+      "aliases_en": [
+        "Haydn"
+      ],
+      "intro_ko": "'교향곡의 아버지'로 불리며 고전 시대 교향곡과 현악 사중주의 틀을 다진 오스트리아 작곡가예요. 유머가 담긴 교향곡 94번 '놀람'의 2악장이 입문하기 좋아요."
+    },
+    {
+      "slug": "schubert",
+      "name_full_en": "Franz Schubert",
+      "name_en": "Schubert",
+      "name_ko": "슈베르트",
+      "born": 1797,
+      "died": 1828,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "슈베르트"
+      ],
+      "aliases_en": [
+        "Schubert"
+      ],
+      "intro_ko": "31세에 세상을 떠났지만 600곡이 넘는 가곡과 서정적인 교향곡을 남긴 오스트리아 작곡가예요. 교향곡 8번 '미완성' 1악장의 어두운 첼로 선율부터 들어 보세요."
+    },
+    {
+      "slug": "mendelssohn",
+      "name_full_en": "Felix Mendelssohn",
+      "name_en": "Mendelssohn",
+      "name_ko": "멘델스존",
+      "born": 1809,
+      "died": 1847,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "멘델스존",
+        "멘델스죤"
+      ],
+      "aliases_en": [
+        "Mendelssohn"
+      ],
+      "intro_ko": "낭만파 초기의 독일 작곡가로, 투명하고 경쾌한 관현악이 매력이에요. 바이올린 협주곡 마단조나 '이탈리아' 교향곡처럼 밝은 곡부터 추천해요."
+    },
+    {
+      "slug": "schumann",
+      "name_full_en": "Robert Schumann",
+      "name_en": "Schumann",
+      "name_ko": "슈만",
+      "born": 1810,
+      "died": 1856,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "슈만"
+      ],
+      "aliases_en": [
+        "Schumann"
+      ],
+      "intro_ko": "시적인 피아노곡과 가곡, 감정이 출렁이는 교향곡을 쓴 독일 낭만파 작곡가예요. 피아노 협주곡 가단조 1악장이 가장 들어가기 쉬워요."
+    },
+    {
+      "slug": "brahms",
+      "name_full_en": "Johannes Brahms",
+      "name_en": "Brahms",
+      "name_ko": "브람스",
+      "born": 1833,
+      "died": 1897,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "브람스"
+      ],
+      "aliases_en": [
+        "Brahms"
+      ],
+      "intro_ko": "고전의 엄격한 형식에 낭만의 따뜻한 정서를 담은 독일 작곡가로, 깊고 묵직한 울림이 특징이에요. 교향곡 3번 3악장이나 교향곡 1번 마지막 악장의 주제부터 들어 보세요."
+    },
+    {
+      "slug": "dvorak",
+      "name_full_en": "Antonín Dvořák",
+      "name_en": "Dvořák",
+      "name_ko": "드보르자크",
+      "born": 1841,
+      "died": 1904,
+      "country_ko": "체코",
+      "aliases_ko": [
+        "드보르자크",
+        "드보르작",
+        "드보르쟈크"
+      ],
+      "aliases_en": [
+        "Dvorak",
+        "Dvořák"
+      ],
+      "intro_ko": "고향 보헤미아의 민속 선율을 관현악에 녹인 체코 작곡가예요. 교향곡 9번 '신세계로부터' 2악장의 잉글리시 호른 선율이 가장 유명해요."
+    },
+    {
+      "slug": "tchaikovsky",
+      "name_full_en": "Pyotr Ilyich Tchaikovsky",
+      "name_en": "Tchaikovsky",
+      "name_ko": "차이콥스키",
+      "born": 1840,
+      "died": 1893,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "차이코프스키",
+        "차이콥스키"
+      ],
+      "aliases_en": [
+        "Tchaikovsky",
+        "Tchaikowsky",
+        "Chaikovsky"
+      ],
+      "intro_ko": "발레 음악과 교향곡으로 러시아 낭만주의를 대표하는 작곡가로, 선율이 직관적이고 극적이에요. 바이올린 협주곡 1악장이나 교향곡 5번 2악장부터 들어 보세요."
+    },
+    {
+      "slug": "bruckner",
+      "name_full_en": "Anton Bruckner",
+      "name_en": "Bruckner",
+      "name_ko": "브루크너",
+      "born": 1824,
+      "died": 1896,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "브루크너",
+        "브루크네르"
+      ],
+      "aliases_en": [
+        "Bruckner"
+      ],
+      "intro_ko": "오르가니스트 출신으로 성당처럼 웅장하고 느린 호흡의 교향곡을 쓴 오스트리아 작곡가예요. 교향곡 4번 '로맨틱' 1악장의 호른 도입부로 시작해 보세요."
+    },
+    {
+      "slug": "mahler",
+      "name_full_en": "Gustav Mahler",
+      "name_en": "Mahler",
+      "name_ko": "말러",
+      "born": 1860,
+      "died": 1911,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "말러",
+        "말레르"
+      ],
+      "aliases_en": [
+        "Mahler"
+      ],
+      "intro_ko": "한 곡이 한 시간 안팎에 이르는 거대한 교향곡으로 삶과 죽음을 노래한 보헤미아 태생 작곡가예요. 교향곡 5번 4악장 '아다지에토'처럼 현악 위주의 곡부터 들어 보세요."
+    },
+    {
+      "slug": "franck",
+      "name_full_en": "César Franck",
+      "name_en": "Franck",
+      "name_ko": "프랑크",
+      "born": 1822,
+      "died": 1890,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "세자르 프랑크",
+        "프랑크"
+      ],
+      "aliases_en": [
+        "Franck"
+      ],
+      "intro_ko": "벨기에에서 태어나 프랑스에서 활동하며 오르간 음악과 교향곡을 남긴 작곡가예요. 교향곡 라단조 2악장의 잉글리시 호른 주제부터 들어 보세요."
+    },
+    {
+      "slug": "saint-saens",
+      "name_full_en": "Camille Saint-Saëns",
+      "name_en": "Saint-Saëns",
+      "name_ko": "생상스",
+      "born": 1835,
+      "died": 1921,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "생상",
+        "생상스"
+      ],
+      "aliases_en": [
+        "Saint-Saens",
+        "Saint-Saëns",
+        "Saint Saens"
+      ],
+      "intro_ko": "피아니스트이자 오르가니스트로, 화려하고 균형 잡힌 관현악을 쓴 프랑스 작곡가예요. 교향곡 3번 '오르간'의 피날레나 《동물의 사육제》 중 '백조'부터 들어 보세요."
+    },
+    {
+      "slug": "berlioz",
+      "name_full_en": "Hector Berlioz",
+      "name_en": "Berlioz",
+      "name_ko": "베를리오즈",
+      "born": 1803,
+      "died": 1869,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "베를리오즈"
+      ],
+      "aliases_en": [
+        "Berlioz"
+      ],
+      "intro_ko": "이야기를 음악으로 그리는 표제 음악의 길을 연 프랑스 작곡가예요. 《환상 교향곡》 2악장 '무도회'의 우아한 왈츠부터 들어 보세요."
+    },
+    {
+      "slug": "sibelius",
+      "name_full_en": "Jean Sibelius",
+      "name_en": "Sibelius",
+      "name_ko": "시벨리우스",
+      "born": 1865,
+      "died": 1957,
+      "country_ko": "핀란드",
+      "aliases_ko": [
+        "시벨리우스"
+      ],
+      "aliases_en": [
+        "Sibelius"
+      ],
+      "intro_ko": "핀란드의 자연과 민족 정서를 차갑고도 장대한 음색으로 그린 작곡가예요. 교향곡 2번 마지막 악장이나 교향시 《핀란디아》부터 들어 보세요."
+    },
+    {
+      "slug": "rachmaninoff",
+      "name_full_en": "Sergei Rachmaninoff",
+      "name_en": "Rachmaninoff",
+      "name_ko": "라흐마니노프",
+      "born": 1873,
+      "died": 1943,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "라흐마니노브",
+        "라흐마니노프"
+      ],
+      "aliases_en": [
+        "Rachmaninoff",
+        "Rachmaninov",
+        "Rakhmaninov"
+      ],
+      "intro_ko": "러시아 낭만주의의 마지막 거장으로, 손이 큰 피아니스트답게 풍성한 선율을 썼어요. 피아노 협주곡 2번 1악장의 종소리 같은 도입부부터 들어 보세요."
+    },
+    {
+      "slug": "shostakovich",
+      "name_full_en": "Dmitri Shostakovich",
+      "name_en": "Shostakovich",
+      "name_ko": "쇼스타코비치",
+      "born": 1906,
+      "died": 1975,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "쇼스타코비치"
+      ],
+      "aliases_en": [
+        "Shostakovich"
+      ],
+      "intro_ko": "소련 시대에 활동하며 아이러니와 긴장감이 깃든 교향곡과 현악 사중주를 쓴 작곡가예요. 교향곡 5번 마지막 악장부터 들어 보세요."
+    },
+    {
+      "slug": "prokofiev",
+      "name_full_en": "Sergei Prokofiev",
+      "name_en": "Prokofiev",
+      "name_ko": "프로코피예프",
+      "born": 1891,
+      "died": 1953,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "프로코피에프",
+        "프로코피예프"
+      ],
+      "aliases_en": [
+        "Prokofiev"
+      ],
+      "intro_ko": "날카로운 리듬과 재치 있는 선율이 특징인 러시아(소련) 작곡가예요. 교향곡 1번 '고전'이나 발레 《로미오와 줄리엣》 중 '기사들의 춤'부터 들어 보세요."
+    },
+    {
+      "slug": "chopin",
+      "name_full_en": "Frédéric Chopin",
+      "name_en": "Chopin",
+      "name_ko": "쇼팽",
+      "born": 1810,
+      "died": 1849,
+      "country_ko": "폴란드",
+      "aliases_ko": [
+        "쇼팽"
+      ],
+      "aliases_en": [
+        "Chopin"
+      ],
+      "intro_ko": "폴란드 출신으로 거의 피아노곡만 쓴 '피아노의 시인'이에요. 피아노 협주곡 1번 2악장의 서정적인 선율이나 녹턴부터 들어 보세요."
+    },
+    {
+      "slug": "grieg",
+      "name_full_en": "Edvard Grieg",
+      "name_en": "Grieg",
+      "name_ko": "그리그",
+      "born": 1843,
+      "died": 1907,
+      "country_ko": "노르웨이",
+      "aliases_ko": [
+        "그리그"
+      ],
+      "aliases_en": [
+        "Grieg"
+      ],
+      "intro_ko": "노르웨이의 민속 색채를 담은 서정적인 작품으로 알려진 작곡가예요. 피아노 협주곡 1악장의 시작 부분과 《페르 귄트》 중 '아침'부터 들어 보세요."
+    },
+    {
+      "slug": "liszt",
+      "name_full_en": "Franz Liszt",
+      "name_en": "Liszt",
+      "name_ko": "리스트",
+      "born": 1811,
+      "died": 1886,
+      "country_ko": "헝가리",
+      "aliases_ko": [
+        "리스트",
+        "프란츠 리스트"
+      ],
+      "aliases_en": [
+        "Liszt"
+      ],
+      "intro_ko": "19세기 최고의 피아노 거장이자 교향시를 만든 헝가리 출신 작곡가예요. 피아노 협주곡 1번이나 《라 캄파넬라》부터 들어 보세요."
+    },
+    {
+      "slug": "ravel",
+      "name_full_en": "Maurice Ravel",
+      "name_en": "Ravel",
+      "name_ko": "라벨",
+      "born": 1875,
+      "died": 1937,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "라벨"
+      ],
+      "aliases_en": [
+        "Ravel"
+      ],
+      "intro_ko": "정교하고 색채가 풍부한 관현악법으로 유명한 프랑스 작곡가예요. 《볼레로》의 점점 커지는 반복을 따라가 보세요."
+    },
+    {
+      "slug": "gershwin",
+      "name_full_en": "George Gershwin",
+      "name_en": "Gershwin",
+      "name_ko": "거슈윈",
+      "born": 1898,
+      "died": 1937,
+      "country_ko": "미국",
+      "aliases_ko": [
+        "거쉬인",
+        "거쉰",
+        "거슈윈"
+      ],
+      "aliases_en": [
+        "Gershwin"
+      ],
+      "intro_ko": "클래식과 재즈를 섞어 미국적인 소리를 만든 작곡가예요. 《랩소디 인 블루》의 클라리넷 글리산도로 시작해 보세요."
+    },
+    {
+      "slug": "bruch",
+      "name_full_en": "Max Bruch",
+      "name_en": "Bruch",
+      "name_ko": "브루흐",
+      "born": 1838,
+      "died": 1920,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "브루흐"
+      ],
+      "aliases_en": [
+        "Bruch"
+      ],
+      "intro_ko": "독일 낭만파 작곡가로, 바이올린 협주곡 1번 하나로 가장 널리 알려져 있어요. 그 곡의 1악장부터 들어 보세요."
+    },
+    {
+      "slug": "lalo",
+      "name_full_en": "Édouard Lalo",
+      "name_en": "Lalo",
+      "name_ko": "랄로",
+      "born": 1823,
+      "died": 1892,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "에두아르 랄로"
+      ],
+      "aliases_en": [
+        "Lalo"
+      ],
+      "intro_ko": "스페인풍 선율이 담긴 바이올린 곡으로 알려진 프랑스 작곡가예요. 《스페인 교향곡》 1악장부터 들어 보세요."
+    },
+    {
+      "slug": "vivaldi",
+      "name_full_en": "Antonio Vivaldi",
+      "name_en": "Vivaldi",
+      "name_ko": "비발디",
+      "born": 1678,
+      "died": 1741,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "비발디"
+      ],
+      "aliases_en": [
+        "Vivaldi"
+      ],
+      "intro_ko": "'붉은 머리 사제'로 불린 바로크 시대 베네치아의 작곡가로, 협주곡 형식을 널리 퍼뜨렸어요. 《사계》 중 '봄' 1악장이 가장 쉬워요."
+    },
+    {
+      "slug": "bach",
+      "name_full_en": "Johann Sebastian Bach",
+      "name_en": "Bach",
+      "name_ko": "바흐",
+      "born": 1685,
+      "died": 1750,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "바흐"
+      ],
+      "aliases_en": [
+        "Bach"
+      ],
+      "intro_ko": "바로크 음악을 완성한 독일 작곡가로, 대위법과 푸가의 대가예요. 《두 대의 바이올린을 위한 협주곡》 2악장이나 《G선상의 아리아》부터 들어 보세요."
+    },
+    {
+      "slug": "paganini",
+      "name_full_en": "Niccolò Paganini",
+      "name_en": "Paganini",
+      "name_ko": "파가니니",
+      "born": 1782,
+      "died": 1840,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "파가니니"
+      ],
+      "aliases_en": [
+        "Paganini"
+      ],
+      "intro_ko": "악마 같은 기교로 유명했던 이탈리아의 바이올린 거장이에요. 바이올린 협주곡 2번 마지막 악장 '라 캄파넬라'의 화려한 선율부터 들어 보세요."
+    },
+    {
+      "slug": "elgar",
+      "name_full_en": "Edward Elgar",
+      "name_en": "Elgar",
+      "name_ko": "엘가",
+      "born": 1857,
+      "died": 1934,
+      "country_ko": "영국",
+      "aliases_ko": [
+        "엘가"
+      ],
+      "aliases_en": [
+        "Elgar"
+      ],
+      "intro_ko": "영국을 대표하는 후기 낭만파 작곡가예요. 《수수께끼 변주곡》 중 '님로드'나 《위풍당당 행진곡》 1번부터 들어 보세요."
+    },
+    {
+      "slug": "rodrigo",
+      "name_full_en": "Joaquín Rodrigo",
+      "name_en": "Rodrigo",
+      "name_ko": "로드리고",
+      "born": 1901,
+      "died": 1999,
+      "country_ko": "스페인",
+      "aliases_ko": [
+        "로드리고",
+        "호아킨 로드리고"
+      ],
+      "aliases_en": [
+        "Rodrigo"
+      ],
+      "intro_ko": "스페인의 작곡가로, 어릴 때 시력을 잃고도 기타 음악을 크게 풍성하게 했어요. 《아란후에스 협주곡》 2악장의 애수 어린 선율부터 들어 보세요."
+    },
+    {
+      "slug": "rossini",
+      "name_full_en": "Gioachino Rossini",
+      "name_en": "Rossini",
+      "name_ko": "로시니",
+      "born": 1792,
+      "died": 1868,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "로시니"
+      ],
+      "aliases_en": [
+        "Rossini"
+      ],
+      "intro_ko": "경쾌한 희극 오페라로 19세기 이탈리아 무대를 휩쓴 작곡가예요. 《윌리엄 텔》 서곡의 마지막 행진과 《세비야의 이발사》 서곡부터 들어 보세요."
+    },
+    {
+      "slug": "weber",
+      "name_full_en": "Carl Maria von Weber",
+      "name_en": "Weber",
+      "name_ko": "베버",
+      "born": 1786,
+      "died": 1826,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "카를 마리아 폰 베버"
+      ],
+      "aliases_en": [
+        "Carl Maria von Weber"
+      ],
+      "intro_ko": "독일 낭만 오페라의 문을 연 작곡가로, 《마탄의 사수》로 이름을 남겼어요. 이 오페라의 서곡부터 들어 보세요."
+    },
+    {
+      "slug": "wagner",
+      "name_full_en": "Richard Wagner",
+      "name_en": "Wagner",
+      "name_ko": "바그너",
+      "born": 1813,
+      "died": 1883,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "바그너",
+        "바그네르"
+      ],
+      "aliases_en": [
+        "Wagner"
+      ],
+      "intro_ko": "오페라를 음악과 극이 하나 된 '악극'으로 바꾼 독일 작곡가예요. 《탄호이저》 서곡이나 《뉘른베르크의 명가수》 전주곡 같은 관현악 발췌부터 들어 보세요."
+    },
+    {
+      "slug": "verdi",
+      "name_full_en": "Giuseppe Verdi",
+      "name_en": "Verdi",
+      "name_ko": "베르디",
+      "born": 1813,
+      "died": 1901,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "베르디"
+      ],
+      "aliases_en": [
+        "Verdi"
+      ],
+      "intro_ko": "19세기 이탈리아 오페라를 대표하는 작곡가로, 드라마가 강한 선율이 특징이에요. 《운명의 힘》 서곡이나 《라 트라비아타》의 '축배의 노래'부터 들어 보세요."
+    },
+    {
+      "slug": "smetana",
+      "name_full_en": "Bedřich Smetana",
+      "name_en": "Smetana",
+      "name_ko": "스메타나",
+      "born": 1824,
+      "died": 1884,
+      "country_ko": "체코",
+      "aliases_ko": [
+        "스메타나"
+      ],
+      "aliases_en": [
+        "Smetana"
+      ],
+      "intro_ko": "체코 민족음악의 토대를 닦은 작곡가예요. 연작 교향시 《나의 조국》 중 '몰다우'부터 들어 보세요. 강물이 흐르는 풍경이 그려져요."
+    },
+    {
+      "slug": "mussorgsky",
+      "name_full_en": "Modest Mussorgsky",
+      "name_en": "Mussorgsky",
+      "name_ko": "무소륵스키",
+      "born": 1839,
+      "died": 1881,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "무소르그스키",
+        "무소르크스키",
+        "무소륵스키"
+      ],
+      "aliases_en": [
+        "Mussorgsky",
+        "Moussorgsky"
+      ],
+      "intro_ko": "러시아 5인조의 한 사람으로, 거칠고 날것 같은 러시아의 소리를 추구했어요. 《전람회의 그림》(라벨 편곡)부터 들어 보세요."
+    },
+    {
+      "slug": "rimsky-korsakov",
+      "name_full_en": "Nikolai Rimsky-Korsakov",
+      "name_en": "Rimsky-Korsakov",
+      "name_ko": "림스키코르사코프",
+      "born": 1844,
+      "died": 1908,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "림스키 코르사코프",
+        "림스키-코르사코프",
+        "림스키코르사코프"
+      ],
+      "aliases_en": [
+        "Rimsky-Korsakov",
+        "Rimsky Korsakov"
+      ],
+      "intro_ko": "러시아 5인조의 한 사람이자 관현악 색채의 대가예요. 《셰에라자드》의 바이올린 독주 주제부터 들어 보세요."
+    },
+    {
+      "slug": "borodin",
+      "name_full_en": "Alexander Borodin",
+      "name_en": "Borodin",
+      "name_ko": "보로딘",
+      "born": 1833,
+      "died": 1887,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "보로딘"
+      ],
+      "aliases_en": [
+        "Borodin"
+      ],
+      "intro_ko": "평생 화학자로 일하며 음악도 썼던 러시아 5인조 작곡가예요. 오페라 《이고르 공》 중 '폴로베츠인의 춤'부터 들어 보세요."
+    },
+    {
+      "slug": "r-strauss",
+      "name_full_en": "Richard Strauss",
+      "name_en": "R. Strauss",
+      "name_ko": "R. 슈트라우스",
+      "born": 1864,
+      "died": 1949,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "R. 슈트라우스",
+        "리하르트 슈트라우스",
+        "리햐르트 슈트라우스"
+      ],
+      "aliases_en": [
+        "Richard Strauss",
+        "R. Strauss"
+      ],
+      "intro_ko": "교향시와 오페라로 후기 낭만파의 화려한 관현악을 보여 준 독일 작곡가예요. 《차라투스트라는 이렇게 말했다》의 서두 '해돋이'부터 들어 보세요."
+    },
+    {
+      "slug": "debussy",
+      "name_full_en": "Claude Debussy",
+      "name_en": "Debussy",
+      "name_ko": "드뷔시",
+      "born": 1862,
+      "died": 1918,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "드뷔시",
+        "드뷔씨",
+        "드뷰시"
+      ],
+      "aliases_en": [
+        "Debussy"
+      ],
+      "intro_ko": "안개처럼 부드러운 색채의 음악으로 인상주의를 연 프랑스 작곡가예요. 《목신의 오후에의 전주곡》이나 피아노곡 '달빛'부터 들어 보세요."
+    },
+    {
+      "slug": "stravinsky",
+      "name_full_en": "Igor Stravinsky",
+      "name_en": "Stravinsky",
+      "name_ko": "스트라빈스키",
+      "born": 1882,
+      "died": 1971,
+      "country_ko": "러시아",
+      "aliases_ko": [
+        "스트라빈스키"
+      ],
+      "aliases_en": [
+        "Stravinsky"
+      ],
+      "intro_ko": "《불새》《봄의 제전》 같은 발레 음악으로 20세기 음악을 흔든 러시아 출신 작곡가예요. 《불새》 피날레부터 들어 보세요."
+    },
+    {
+      "slug": "holst",
+      "name_full_en": "Gustav Holst",
+      "name_en": "Holst",
+      "name_ko": "홀스트",
+      "born": 1874,
+      "died": 1934,
+      "country_ko": "영국",
+      "aliases_ko": [
+        "홀스트"
+      ],
+      "aliases_en": [
+        "Holst"
+      ],
+      "intro_ko": "관현악 모음곡 《행성》으로 가장 유명한 영국 작곡가예요. '목성'의 중간 선율부터 들어 보세요."
+    },
+    {
+      "slug": "dukas",
+      "name_full_en": "Paul Dukas",
+      "name_en": "Dukas",
+      "name_ko": "뒤카",
+      "born": 1865,
+      "died": 1935,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "폴 뒤카"
+      ],
+      "aliases_en": [
+        "Dukas"
+      ],
+      "intro_ko": "교향시 《마법사의 제자》가 대표작인 프랑스 작곡가예요. 이야기가 그림처럼 펼쳐지는 이 곡부터 들어 보세요."
+    },
+    {
+      "slug": "barber",
+      "name_full_en": "Samuel Barber",
+      "name_en": "Barber",
+      "name_ko": "바버",
+      "born": 1910,
+      "died": 1981,
+      "country_ko": "미국",
+      "aliases_ko": [
+        "사무엘 바버",
+        "새뮤얼 바버"
+      ],
+      "aliases_en": [
+        "Samuel Barber"
+      ],
+      "intro_ko": "《현을 위한 아다지오》로 가장 널리 알려진 미국 작곡가예요. 이 곡을 조용히 한 번 들어 보세요."
+    },
+    {
+      "slug": "bartok",
+      "name_full_en": "Béla Bartók",
+      "name_en": "Bartók",
+      "name_ko": "버르토크",
+      "born": 1881,
+      "died": 1945,
+      "country_ko": "헝가리",
+      "aliases_ko": [
+        "바르톡",
+        "버르토크"
+      ],
+      "aliases_en": [
+        "Bartok",
+        "Bartók"
+      ],
+      "intro_ko": "헝가리 민요를 수집하고 그 리듬을 현대 음악에 녹인 작곡가예요. 《관현악을 위한 협주곡》의 마지막 악장부터 들어 보세요."
+    },
+    {
+      "slug": "respighi",
+      "name_full_en": "Ottorino Respighi",
+      "name_en": "Respighi",
+      "name_ko": "레스피기",
+      "born": 1879,
+      "died": 1936,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "레스피기"
+      ],
+      "aliases_en": [
+        "Respighi"
+      ],
+      "intro_ko": "화려한 관현악 색채가 특기인 이탈리아 작곡가예요. 《로마의 소나무》 마지막 곡 '아피아 가도의 소나무'부터 들어 보세요."
+    },
+    {
+      "slug": "britten",
+      "name_full_en": "Benjamin Britten",
+      "name_en": "Britten",
+      "name_ko": "브리튼",
+      "born": 1913,
+      "died": 1976,
+      "country_ko": "영국",
+      "aliases_ko": [
+        "브리튼"
+      ],
+      "aliases_en": [
+        "Britten"
+      ],
+      "intro_ko": "20세기 영국을 대표하는 작곡가예요. 《청소년을 위한 관현악 입문》으로 악기별 소리를 하나씩 익혀 보세요."
+    },
+    {
+      "slug": "handel",
+      "name_full_en": "George Frideric Handel",
+      "name_en": "Handel",
+      "name_ko": "헨델",
+      "born": 1685,
+      "died": 1759,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "헨델"
+      ],
+      "aliases_en": [
+        "Handel",
+        "Händel"
+      ],
+      "intro_ko": "독일에서 태어나 영국에서 활동한 바로크 작곡가예요. 《메시아》의 '할렐루야'나 《수상 음악》부터 들어 보세요."
+    },
+    {
+      "slug": "puccini",
+      "name_full_en": "Giacomo Puccini",
+      "name_en": "Puccini",
+      "name_ko": "푸치니",
+      "born": 1858,
+      "died": 1924,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "푸치니"
+      ],
+      "aliases_en": [
+        "Puccini"
+      ],
+      "intro_ko": "《라 보엠》《토스카》《나비 부인》으로 유명한 이탈리아 오페라 작곡가예요. 아리아 '오 사랑하는 나의 아버지'부터 들어 보세요."
+    },
+    {
+      "slug": "faure",
+      "name_full_en": "Gabriel Fauré",
+      "name_en": "Fauré",
+      "name_ko": "포레",
+      "born": 1845,
+      "died": 1924,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "가브리엘 포레",
+        "포레"
+      ],
+      "aliases_en": [
+        "Fauré",
+        "Faure"
+      ],
+      "intro_ko": "부드럽고 절제된 화성이 특징인 프랑스 작곡가예요. 《레퀴엠》 중 '피에 예수'나 《파반느》부터 들어 보세요."
+    },
+    {
+      "slug": "satie",
+      "name_full_en": "Erik Satie",
+      "name_en": "Satie",
+      "name_ko": "사티",
+      "born": 1866,
+      "died": 1925,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "사티",
+        "에릭 사티"
+      ],
+      "aliases_en": [
+        "Satie"
+      ],
+      "intro_ko": "단순하고 몽환적인 피아노곡을 쓴 프랑스 작곡가예요. 《짐노페디 1번》을 배경 음악처럼 들어 보세요."
+    },
+    {
+      "slug": "bizet",
+      "name_full_en": "Georges Bizet",
+      "name_en": "Bizet",
+      "name_ko": "비제",
+      "born": 1838,
+      "died": 1875,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "비제"
+      ],
+      "aliases_en": [
+        "Bizet"
+      ],
+      "intro_ko": "오페라 《카르멘》으로 이름을 남긴 프랑스 작곡가예요. 《카르멘》 서곡과 '하바네라'부터 들어 보세요."
+    },
+    {
+      "slug": "j-strauss",
+      "name_full_en": "Johann Strauss II",
+      "name_en": "J. Strauss II",
+      "name_ko": "J. 슈트라우스",
+      "born": 1825,
+      "died": 1899,
+      "country_ko": "오스트리아",
+      "aliases_ko": [
+        "요한 슈트라우스",
+        "요한슈트라우스"
+      ],
+      "aliases_en": [
+        "Johann Strauss",
+        "J. Strauss"
+      ],
+      "intro_ko": "'왈츠의 왕'으로 불린 오스트리아 작곡가예요. 《아름답고 푸른 도나우》나 《박쥐》 서곡부터 들어 보세요."
+    },
+    {
+      "slug": "piazzolla",
+      "name_full_en": "Astor Piazzolla",
+      "name_en": "Piazzolla",
+      "name_ko": "피아졸라",
+      "born": 1921,
+      "died": 1992,
+      "country_ko": "아르헨티나",
+      "aliases_ko": [
+        "피아졸라"
+      ],
+      "aliases_en": [
+        "Piazzolla"
+      ],
+      "intro_ko": "탱고에 재즈와 클래식을 섞은 아르헨티나의 작곡가이자 반도네온 연주자예요. 《리베르탱고》부터 들어 보세요."
+    },
+    {
+      "slug": "bernstein",
+      "name_full_en": "Leonard Bernstein",
+      "name_en": "Bernstein",
+      "name_ko": "번스타인",
+      "born": 1918,
+      "died": 1990,
+      "country_ko": "미국",
+      "aliases_ko": [
+        "번스타인"
+      ],
+      "aliases_en": [
+        "Bernstein"
+      ],
+      "intro_ko": "지휘자이자 작곡가로 뮤지컬 《웨스트 사이드 스토리》로 유명한 미국 음악가예요. 이 작품의 '심포닉 댄스'나 《캔디드》 서곡부터 들어 보세요."
+    },
+    {
+      "slug": "scarlatti",
+      "name_full_en": "Domenico Scarlatti",
+      "name_en": "Scarlatti",
+      "name_ko": "스카를라티",
+      "born": 1685,
+      "died": 1757,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "스카를라티"
+      ],
+      "aliases_en": [
+        "Scarlatti"
+      ],
+      "intro_ko": "바로크 시대에 건반 소나타를 500곡 넘게 남긴 이탈리아 작곡가예요. 짧고 경쾌한 소나타 몇 곡부터 가볍게 들어 보세요."
+    },
+    {
+      "slug": "telemann",
+      "name_full_en": "Georg Philipp Telemann",
+      "name_en": "Telemann",
+      "name_ko": "텔레만",
+      "born": 1681,
+      "died": 1767,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "텔레만"
+      ],
+      "aliases_en": [
+        "Telemann"
+      ],
+      "intro_ko": "현존하는 작품 수가 역사상 가장 많은 작곡가로 꼽히는 독일 바로크 작곡가예요. 《식탁 음악》이나 트럼펫·플루트 협주곡부터 들어 보세요."
+    },
+    {
+      "slug": "offenbach",
+      "name_full_en": "Jacques Offenbach",
+      "name_en": "Offenbach",
+      "name_ko": "오펜바흐",
+      "born": 1819,
+      "died": 1880,
+      "country_ko": "프랑스",
+      "aliases_ko": [
+        "오펜바흐"
+      ],
+      "aliases_en": [
+        "Offenbach"
+      ],
+      "intro_ko": "독일에서 태어나 프랑스에서 활동한 경쾌한 희가극의 대가예요. 《천국과 지옥》 서곡의 '캉캉'부터 들어 보세요."
+    },
+    {
+      "slug": "albeniz",
+      "name_full_en": "Isaac Albéniz",
+      "name_en": "Albéniz",
+      "name_ko": "알베니스",
+      "born": 1860,
+      "died": 1909,
+      "country_ko": "스페인",
+      "aliases_ko": [
+        "알베니스",
+        "알베니즈"
+      ],
+      "aliases_en": [
+        "Albeniz",
+        "Albéniz"
+      ],
+      "intro_ko": "스페인 민속 색채를 피아노에 담은 작곡가예요. 모음곡 《이베리아》나 《아스투리아스》부터 들어 보세요."
+    },
+    {
+      "slug": "granados",
+      "name_full_en": "Enrique Granados",
+      "name_en": "Granados",
+      "name_ko": "그라나도스",
+      "born": 1867,
+      "died": 1916,
+      "country_ko": "스페인",
+      "aliases_ko": [
+        "그라나도스"
+      ],
+      "aliases_en": [
+        "Granados"
+      ],
+      "intro_ko": "스페인의 근대 피아노 음악을 대표하는 작곡가예요. 피아노 모음곡 《고예스카스》 중 '사랑의 대화'부터 들어 보세요."
+    },
+    {
+      "slug": "janacek",
+      "name_full_en": "Leoš Janáček",
+      "name_en": "Janáček",
+      "name_ko": "야나체크",
+      "born": 1854,
+      "died": 1928,
+      "country_ko": "체코",
+      "aliases_ko": [
+        "야나체크"
+      ],
+      "aliases_en": [
+        "Janacek",
+        "Janáček"
+      ],
+      "intro_ko": "체코 모라비아의 민속 음악에서 독창적인 현대적 스타일을 만든 작곡가예요. 《신포니에타》의 금관 팡파르부터 들어 보세요."
+    },
+    {
+      "slug": "clara-schumann",
+      "name_full_en": "Clara Schumann",
+      "name_en": "C. Schumann",
+      "name_ko": "클라라 슈만",
+      "born": 1819,
+      "died": 1896,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "클라라 슈만"
+      ],
+      "aliases_en": [
+        "Clara Schumann"
+      ],
+      "intro_ko": "19세기를 대표하는 피아니스트이자 작곡가로, 로베르트 슈만의 아내예요. 피아노 협주곡 가단조나 《세 개의 로망스》부터 들어 보세요."
+    },
+    {
+      "slug": "pachelbel",
+      "name_full_en": "Johann Pachelbel",
+      "name_en": "Pachelbel",
+      "name_ko": "파헬벨",
+      "born": 1653,
+      "died": 1706,
+      "country_ko": "독일",
+      "aliases_ko": [
+        "파헬벨"
+      ],
+      "aliases_en": [
+        "Pachelbel"
+      ],
+      "intro_ko": "독일 바로크 시대의 작곡가이자 오르가니스트예요. 《카논 D장조》가 가장 널리 알려져 있어요."
+    },
+    {
+      "slug": "monteverdi",
+      "name_full_en": "Claudio Monteverdi",
+      "name_en": "Monteverdi",
+      "name_ko": "몬테베르디",
+      "born": 1567,
+      "died": 1643,
+      "country_ko": "이탈리아",
+      "aliases_ko": [
+        "몬테베르디"
+      ],
+      "aliases_en": [
+        "Monteverdi"
+      ],
+      "intro_ko": "르네상스에서 바로크로 넘어가는 시기에 오페라의 초기 걸작을 남긴 이탈리아 작곡가예요. 오페라 《오르페오》의 도입 토카타부터 들어 보세요."
+    },
+    {
+      "slug": "sarasate",
+      "name_full_en": "Pablo de Sarasate",
+      "name_en": "Sarasate",
+      "name_ko": "사라사테",
+      "born": 1844,
+      "died": 1908,
+      "country_ko": "스페인",
+      "aliases_ko": [
+        "사라사테"
+      ],
+      "aliases_en": [
+        "Sarasate"
+      ],
+      "intro_ko": "19세기 가장 뛰어난 바이올리니스트로 꼽히는 스페인 음악가예요. 《지고이네르바이젠》이나 《카르멘 환상곡》부터 들어 보세요."
+    }
+  ]
 }

@@ -11,6 +11,8 @@ export interface Composer {
   born: number;
   died: number;
   country_ko: string;
+  /** 입문자용 소개 2문장 (두 번째 문장이 처음 들을 곡 추천) */
+  intro_ko: string;
 }
 
 export const COMPOSERS: Composer[] = composersJson.composers;
