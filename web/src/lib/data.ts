@@ -1,3 +1,4 @@
+import { dedupePrograms } from "@/lib/programs";
 import type {
   BookingLink,
   Catalog,
@@ -82,7 +83,8 @@ export function normalizeMajor(flag: unknown, venue: string): boolean {
 
 /** 곡 매핑으로 알게 된 작곡가 + 파이프라인이 제목·곡목에서 찾은 작곡가를 합친다 */
 function withComposers(c: Concert, declared?: string[]): Concert {
-  return { ...c, composers: composerSlugs(declared, c.programs) };
+  const programs = dedupePrograms(c.programs);
+  return { ...c, programs, composers: composerSlugs(declared, programs) };
 }
 
 const byDate = (a: Concert, b: Concert) => (a.concert_date < b.concert_date ? -1 : a.concert_date > b.concert_date ? 1 : 0);
