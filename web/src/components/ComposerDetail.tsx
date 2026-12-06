@@ -1,11 +1,22 @@
 "use client";
 
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Bookmark } from "lucide-react";
 import Link from "next/link";
 import { ConcertRow } from "@/components/ConcertRow";
 import { EmptyState, LoadError, LoadingCards } from "@/components/StateViews";
 import { composerEntry } from "@/lib/composerView";
+import { useFavoriteComposers } from "@/lib/favorites";
 import { useCatalog } from "@/lib/useCatalog";
+
+function ComposerSaveButton({ slug }: { slug: string }) {
+  const { isFavorite, toggle } = useFavoriteComposers();
+  const on = isFavorite(slug);
+  return (
+    <button type="button" onClick={() => toggle(slug)} aria-pressed={on} aria-label={on ? "작곡가 저장 해제" : "작곡가 저장하기"} className={`press flex h-11 w-11 items-center justify-center rounded-full ${on ? "text-velvet" : "text-mute"}`}>
+      <Bookmark className={`h-5 w-5 ${on ? "fill-current" : ""}`} aria-hidden />
+    </button>
+  );
+}
 
 export function ComposerDetail({ slug }: { slug: string }) {
   const { catalog, loading, error } = useCatalog();
@@ -16,7 +27,10 @@ export function ComposerDetail({ slug }: { slug: string }) {
   const { composer: c, concerts } = e;
   return (
     <div className="mx-auto max-w-3xl px-5 pb-16 pt-3">
-      <Link href="/composers" aria-label="작곡가 목록으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" /></Link>
+      <div className="flex items-center justify-between">
+        <Link href="/composers" aria-label="작곡가 목록으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" /></Link>
+        <ComposerSaveButton slug={c.slug} />
+      </div>
       <h1 className="mt-4 font-display text-[clamp(52px,17vw,94px)] italic leading-[0.95] tracking-[-0.045em]">{c.name_en}</h1>
       <p className="mt-2 font-mono text-[11px] text-mute">{c.born} — {c.died} · {c.country_ko}</p>
       <p className="mt-6 max-w-[34em] text-[21px] font-light leading-[1.5] tracking-[-0.03em] text-ink">{c.intro_ko}</p>
