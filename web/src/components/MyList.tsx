@@ -3,7 +3,7 @@
 import { Bookmark } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { Shelf } from "@/components/Shelf";
+import { Gallery } from "@/components/Gallery";
 import { ConcertRow } from "@/components/ConcertRow";
 import { LoadError, LoadingCards } from "@/components/StateViews";
 import { COMPOSERS } from "@/lib/composers";
@@ -72,14 +72,14 @@ export function MyList() {
   return (
     <div className="mx-auto max-w-3xl px-5 pb-[calc(var(--player-h,0px)+3rem)] pt-8">
       <div className="mb-6 flex gap-1.5" role="group" aria-label="저장 종류">
-        {([["shelf", "책장"], ["concerts", "저장한 공연"], ["composers", "작곡가"]] as const).map(([k, label]) => (
+        {([["shelf", "갤러리"], ["concerts", "저장한 공연"], ["composers", "작곡가"]] as const).map(([k, label]) => (
           <button key={k} type="button" onClick={() => setSeg(k)} aria-pressed={seg === k} className={`press h-11 rounded-full px-5 text-[13px] font-bold ${seg === k ? "bg-ink text-white" : "border border-line text-mute"}`}>{label}</button>
         ))}
       </div>
       <Label>{seg === "shelf" ? `${shows.length} shows` : seg === "concerts" ? `${total} concerts` : `${savedComposers.length} composers`}</Label>
-      <h1 className="mt-1 font-display text-[72px] leading-none tracking-[-0.03em]">{seg === "shelf" ? "My Shelf" : "Saved"}</h1>
+      <h1 className="mt-1 font-display text-[72px] leading-none tracking-[-0.03em]">{seg === "shelf" ? "Gallery" : "Saved"}</h1>
 
-      {seg === "shelf" && <Shelf liveIds={new Set(catalog?.concerts.map((c) => c.id))} />}
+      {seg === "shelf" && <Gallery liveIds={new Set(catalog?.concerts.map((c) => c.id))} />}
 
       {seg === "composers" && (
         savedComposers.length ? (

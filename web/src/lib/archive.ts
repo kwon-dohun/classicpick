@@ -4,7 +4,7 @@ import { useCallback, useSyncExternalStore } from "react";
 import { posterProps } from "@/lib/concert";
 import type { Concert } from "@/types/domain";
 
-/** "다녀왔어요"를 누른 순간의 공연 스냅샷. 공연이 끝나 목록에서 사라져도 책장에 남도록 포스터·제목을 그대로 저장한다 */
+/** "다녀왔어요"를 누른 순간의 공연 스냅샷. 공연이 끝나 목록에서 사라져도 갤러리에 남도록 포스터·제목을 그대로 저장한다 */
 export interface Show {
   id: string;
   title: string;
@@ -16,7 +16,7 @@ export interface Show {
   /** 작곡가 slug */
   composers: string[];
   poster: ReturnType<typeof posterProps>;
-  /** 책장에 꽂은 시각(ms) */
+  /** 벽에 건 시각(ms) */
   at: number;
 }
 

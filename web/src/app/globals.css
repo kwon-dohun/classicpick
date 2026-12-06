@@ -263,13 +263,15 @@ details > summary::-webkit-details-marker {
 }
 [data-immersive] .app-header .text-velvet { color: #9db0ff; }
 
-/* 내 책장: 책이 위에서 떨어져 꽂히는 모션 / 처음 들어올 때 차례로 올라오는 모션 */
-@keyframes book-in { from { opacity: 0; transform: translateY(24px); } }
-@keyframes shelve {
-  0% { opacity: 0; transform: translateY(-150px) rotate(-10deg); }
-  55% { opacity: 1; transform: translateY(8px) rotate(1.5deg); }
-  78% { transform: translateY(-4px) rotate(-0.5deg); }
+/* 갤러리 벽: 새 액자는 못에 걸려 흔들리다 멈추고, 처음 들어오면 차례로 떠오른다 */
+@keyframes frame-in { from { opacity: 0; transform: translateY(16px); } }
+@keyframes hang {
+  0% { opacity: 0; transform: translateY(-60px) rotate(0); }
+  30% { opacity: 1; transform: translateY(0) rotate(7deg); }
+  50% { transform: rotate(-4.5deg); }
+  68% { transform: rotate(2.5deg); }
+  84% { transform: rotate(-1deg); }
   100% { transform: none; }
 }
-.book-in { animation: book-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
-.book-shelve { animation: shelve 1s cubic-bezier(0.3, 0.7, 0.3, 1) 0.2s backwards; }
+.frame-in { animation: frame-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+.frame-hang { animation: hang 1.6s cubic-bezier(0.3, 0.6, 0.3, 1) 0.2s backwards; }
