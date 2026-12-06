@@ -1,0 +1,781 @@
+{
+  "_meta": {
+    "description": "ClassicPick 3단계 프론트 개발용 목업 공연 12개. 모든 공연/연주자/가격/예매 링크는 가상의 값입니다. region/is_major_hall 은 수집 데이터와 같은 형식입니다.",
+    "venues": [
+      "예술의전당 콘서트홀",
+      "롯데콘서트홀"
+    ],
+    "how_to_join": "programs[].work_slug 를 data/master_works_150.json 의 slug 와 조인하세요. work_slug 가 null 이면 마스터에 없는 곡이므로 raw_title 로 Fallback UI 를 그립니다.",
+    "work_id_note": "work_id 는 Supabase 적재 후에만 UUID 가 생기므로 목업에서는 항상 null 입니다."
+  },
+  "concerts": [
+    {
+      "kopis_id": "MOCK-0001",
+      "title": "한강 필하모닉 송년음악회 〈베토벤 ‘합창’〉",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-12T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "한도윤",
+          "role": "지휘"
+        },
+        {
+          "name": "윤서아",
+          "role": "소프라노"
+        },
+        {
+          "name": "임채원",
+          "role": "메조소프라노"
+        },
+        {
+          "name": "강민혁",
+          "role": "테너"
+        },
+        {
+          "name": "정우진",
+          "role": "바리톤"
+        },
+        {
+          "name": "한강 필하모닉",
+          "role": "오케스트라"
+        },
+        {
+          "name": "한강 오라토리오 합창단",
+          "role": "합창"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0001",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0001"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0001"
+        }
+      ],
+      "raw_program_text": "베토벤: 에그몬트 서곡 Op.84\n- 인터미션 -\n베토벤: 교향곡 9번 라단조 ‘합창’ Op.125",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "베토벤: 에그몬트 서곡 Op.84",
+          "work_slug": "beethoven-egmont-overture",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "베토벤: 교향곡 9번 라단조 ‘합창’ Op.125",
+          "work_slug": "beethoven-symphony-9",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0002",
+      "title": "서울아라 심포니 브람스 사이클 II",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-15T20:00:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "마르코 벨로니",
+          "role": "지휘"
+        },
+        {
+          "name": "서하람",
+          "role": "피아노"
+        },
+        {
+          "name": "서울아라 심포니",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0002",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0002"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0002"
+        }
+      ],
+      "raw_program_text": "브람스: 하이든 주제에 의한 변주곡 Op.56a\nJ. Brahms — Piano Concerto No. 2 in B-flat major, Op. 83\n- Intermission -\n브람스 / 교향곡 4번 e단조 작품 98",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "브람스: 하이든 주제에 의한 변주곡 Op.56a",
+          "work_slug": "brahms-haydn-variations",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "J. Brahms — Piano Concerto No. 2 in B-flat major, Op. 83",
+          "work_slug": "brahms-piano-concerto-2",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "브람스 / 교향곡 4번 e단조 작품 98",
+          "work_slug": "brahms-symphony-4",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0003",
+      "title": "차이콥스키 갈라 — 신세계 오케스트라 클래식스",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-18T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "이안 포터필드",
+          "role": "지휘"
+        },
+        {
+          "name": "류하윤",
+          "role": "바이올린"
+        },
+        {
+          "name": "신세계 오케스트라 클래식스",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0003",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0003"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0003"
+        }
+      ],
+      "raw_program_text": "Tchaikovsky: Romeo and Juliet, Fantasy Overture\n차이콥스키: 바이올린 협주곡 D장조 Op.35\n- 휴식 -\n차이콥스키: 교향곡 5번 마단조 Op.64",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "Tchaikovsky: Romeo and Juliet, Fantasy Overture",
+          "work_slug": "tchaikovsky-romeo-and-juliet",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "차이콥스키: 바이올린 협주곡 D장조 Op.35",
+          "work_slug": "tchaikovsky-violin-concerto",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "차이콥스키: 교향곡 5번 마단조 Op.64",
+          "work_slug": "tchaikovsky-symphony-5",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0004",
+      "title": "크리스마스 클래식 페스티벌 〈호두까기 인형과 사계〉",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-20T17:00:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "박세린",
+          "role": "지휘"
+        },
+        {
+          "name": "조은채",
+          "role": "바이올린"
+        },
+        {
+          "name": "아라 챔버 오케스트라",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0004",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0004"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0004"
+        }
+      ],
+      "raw_program_text": "차이콥스키: 호두까기 인형 모음곡 Op.71a\n모차르트: 아이네 클라이네 나흐트무지크 K.525\n르로이 앤더슨: 썰매 타기 (Sleigh Ride)\n- 인터미션 -\n비발디: 사계 중 ‘겨울’ Op.8",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "차이콥스키: 호두까기 인형 모음곡 Op.71a",
+          "work_slug": "tchaikovsky-nutcracker-suite",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "모차르트: 아이네 클라이네 나흐트무지크 K.525",
+          "work_slug": "mozart-eine-kleine-nachtmusik",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "르로이 앤더슨: 썰매 타기 (Sleigh Ride)",
+          "work_slug": null,
+          "work_id": null,
+          "match_confidence": null,
+          "match_method": null
+        },
+        {
+          "order_index": 4,
+          "raw_title": "비발디: 사계 중 ‘겨울’ Op.8",
+          "work_slug": "vivaldi-four-seasons",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0005",
+      "title": "말러 교향곡 5번 — 한강 필하모닉",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-26T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "한도윤",
+          "role": "지휘"
+        },
+        {
+          "name": "한강 필하모닉",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0005",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0005"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0005"
+        }
+      ],
+      "raw_program_text": "Wagner: Prelude and Liebestod from Tristan und Isolde\n- Intermission -\n말러: 교향곡 5번 올림다단조",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "Wagner: Prelude and Liebestod from Tristan und Isolde",
+          "work_slug": "wagner-tristan-prelude-liebestod",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "말러: 교향곡 5번 올림다단조",
+          "work_slug": "mahler-symphony-5",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0006",
+      "title": "송년 카운트다운 콘서트 〈볼레로〉",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2026-12-31T22:00:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "에밀리오 사르토리",
+          "role": "지휘"
+        },
+        {
+          "name": "서울아라 심포니",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0006",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0006"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0006"
+        }
+      ],
+      "raw_program_text": "로시니: 윌리엄 텔 서곡\n드보르자크: 슬라브 무곡 Op.46 중 1번\nJ. 슈트라우스 2세: 왈츠 ‘봄의 소리’ Op.410\n- 인터미션 -\n라벨: 볼레로",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "로시니: 윌리엄 텔 서곡",
+          "work_slug": "rossini-william-tell-overture",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "드보르자크: 슬라브 무곡 Op.46 중 1번",
+          "work_slug": "dvorak-slavonic-dances-op46",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "J. 슈트라우스 2세: 왈츠 ‘봄의 소리’ Op.410",
+          "work_slug": null,
+          "work_id": null,
+          "match_confidence": null,
+          "match_method": null
+        },
+        {
+          "order_index": 4,
+          "raw_title": "라벨: 볼레로",
+          "work_slug": "ravel-bolero",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0007",
+      "title": "신년 음악회 〈라흐마니노프의 밤〉",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-01-08T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "니콜라이 베리코프",
+          "role": "지휘"
+        },
+        {
+          "name": "강이준",
+          "role": "피아노"
+        },
+        {
+          "name": "신세계 오케스트라 클래식스",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0007",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0007"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0007"
+        }
+      ],
+      "raw_program_text": "라흐마니노프: 보칼리제 Op.34 No.14\nRachmaninoff — Piano Concerto No. 2 in C minor, Op. 18\n- 휴식 -\n라흐마니노프: 교향곡 2번 e단조 Op.27",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "라흐마니노프: 보칼리제 Op.34 No.14",
+          "work_slug": null,
+          "work_id": null,
+          "match_confidence": null,
+          "match_method": null
+        },
+        {
+          "order_index": 2,
+          "raw_title": "Rachmaninoff — Piano Concerto No. 2 in C minor, Op. 18",
+          "work_slug": "rachmaninoff-piano-concerto-2",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "라흐마니노프: 교향곡 2번 e단조 Op.27",
+          "work_slug": "rachmaninoff-symphony-2",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0008",
+      "title": "보헤미안 랩소디 — 드보르자크의 밤",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-01-15T20:00:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "야나 코바르시코바",
+          "role": "지휘"
+        },
+        {
+          "name": "문지안",
+          "role": "첼로"
+        },
+        {
+          "name": "한강 필하모닉",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0008",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0008"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0008"
+        }
+      ],
+      "raw_program_text": "스메타나: 몰다우 (나의 조국 중)\nDvořák: Cello Concerto in B minor, Op. 104\n- 인터미션 -\n드보르작: 교향곡 9번 ‘신세계로부터’",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "스메타나: 몰다우 (나의 조국 중)",
+          "work_slug": "smetana-vltava",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "Dvořák: Cello Concerto in B minor, Op. 104",
+          "work_slug": "dvorak-cello-concerto",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "드보르작: 교향곡 9번 ‘신세계로부터’",
+          "work_slug": "dvorak-symphony-9",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0009",
+      "title": "러시아 모던 — 프로코피예프와 쇼스타코비치",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-01-22T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "알렉세이 모로조프",
+          "role": "지휘"
+        },
+        {
+          "name": "백서율",
+          "role": "피아노"
+        },
+        {
+          "name": "서울아라 심포니",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0009",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0009"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0009"
+        }
+      ],
+      "raw_program_text": "프로코피예프: 교향곡 1번 ‘고전’ Op.25\n쇼스타코비치: 피아노 협주곡 2번 F장조 Op.102\n- 인터미션 -\n쇼스타코비치: 교향곡 5번 d단조 Op.47",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "프로코피예프: 교향곡 1번 ‘고전’ Op.25",
+          "work_slug": "prokofiev-symphony-1",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "쇼스타코비치: 피아노 협주곡 2번 F장조 Op.102",
+          "work_slug": "shostakovich-piano-concerto-2",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "쇼스타코비치: 교향곡 5번 d단조 Op.47",
+          "work_slug": "shostakovich-symphony-5",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0010",
+      "title": "프렌치 컬러스 — 드뷔시, 라벨, 생상스",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-01-29T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "클레르 뒤부아",
+          "role": "지휘"
+        },
+        {
+          "name": "오하린",
+          "role": "피아노"
+        },
+        {
+          "name": "신세계 오케스트라 클래식스",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0010",
+      "price_info": "R석 150,000원 / S석 110,000원 / A석 70,000원 / B석 40,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0010"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0010"
+        }
+      ],
+      "raw_program_text": "드뷔시: 목신의 오후에의 전주곡\n라벨: 피아노 협주곡 G장조\n- 인터미션 -\n생상스: 교향곡 3번 c단조 ‘오르간’ Op.78",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "드뷔시: 목신의 오후에의 전주곡",
+          "work_slug": "debussy-prelude-to-the-afternoon-of-a-faun",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "라벨: 피아노 협주곡 G장조",
+          "work_slug": "ravel-piano-concerto-g",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "생상스: 교향곡 3번 c단조 ‘오르간’ Op.78",
+          "work_slug": "saint-saens-symphony-3",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0011",
+      "title": "북유럽의 겨울 — 그리그 & 시벨리우스",
+      "venue": "롯데콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-02-05T19:30:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "요나스 린드그렌",
+          "role": "지휘"
+        },
+        {
+          "name": "진도하",
+          "role": "피아노"
+        },
+        {
+          "name": "한강 필하모닉",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0011",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0011"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0011"
+        }
+      ],
+      "raw_program_text": "그리그: 피아노 협주곡 a단조 Op.16\n시벨리우스: 슬픈 왈츠 Op.44 No.1\n시벨리우스: 핀란디아 Op.26\n- 인터미션 -\n시벨리우스: 교향곡 2번 D장조 Op.43",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "그리그: 피아노 협주곡 a단조 Op.16",
+          "work_slug": "grieg-piano-concerto",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 2,
+          "raw_title": "시벨리우스: 슬픈 왈츠 Op.44 No.1",
+          "work_slug": null,
+          "work_id": null,
+          "match_confidence": null,
+          "match_method": null
+        },
+        {
+          "order_index": 3,
+          "raw_title": "시벨리우스: 핀란디아 Op.26",
+          "work_slug": "sibelius-finlandia",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 4,
+          "raw_title": "시벨리우스: 교향곡 2번 D장조 Op.43",
+          "work_slug": "sibelius-symphony-2",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    },
+    {
+      "kopis_id": "MOCK-0012",
+      "title": "모차르트 & 하이든 — 서울아라 심포니 신진 작곡가 시리즈",
+      "venue": "예술의전당 콘서트홀",
+      "region": "서울",
+      "is_major_hall": true,
+      "concert_date": "2027-02-12T20:00:00+09:00",
+      "run_end_date": null,
+      "performers": [
+        {
+          "name": "마르코 벨로니",
+          "role": "지휘"
+        },
+        {
+          "name": "노아린",
+          "role": "클라리넷"
+        },
+        {
+          "name": "서울아라 심포니",
+          "role": "오케스트라"
+        }
+      ],
+      "poster_url": "https://placehold.co/600x800/png?text=MOCK-0012",
+      "price_info": "R석 120,000원 / S석 90,000원 / A석 60,000원 / B석 30,000원",
+      "booking_links": [
+        {
+          "provider": "MOCK 예매처 A",
+          "url": "https://example.com/mock-ticket/a/MOCK-0012"
+        },
+        {
+          "provider": "MOCK 예매처 B",
+          "url": "https://example.com/mock-ticket/b/MOCK-0012"
+        }
+      ],
+      "raw_program_text": "안서진 (b.1990): 관현악을 위한 서곡 ‘새벽’ (세계 초연)\n모차르트: 클라리넷 협주곡 A장조 K.622\n하이든: 교향곡 104번 D장조 ‘런던’ Hob.I:104\n- 인터미션 -\n모차르트: 교향곡 40번 g단조 K.550",
+      "programs": [
+        {
+          "order_index": 1,
+          "raw_title": "안서진 (b.1990): 관현악을 위한 서곡 ‘새벽’ (세계 초연)",
+          "work_slug": null,
+          "work_id": null,
+          "match_confidence": null,
+          "match_method": null
+        },
+        {
+          "order_index": 2,
+          "raw_title": "모차르트: 클라리넷 협주곡 A장조 K.622",
+          "work_slug": "mozart-clarinet-concerto",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 3,
+          "raw_title": "하이든: 교향곡 104번 D장조 ‘런던’ Hob.I:104",
+          "work_slug": "haydn-symphony-104",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        },
+        {
+          "order_index": 4,
+          "raw_title": "모차르트: 교향곡 40번 g단조 K.550",
+          "work_slug": "mozart-symphony-40",
+          "work_id": null,
+          "match_confidence": 1.0,
+          "match_method": "exact"
+        }
+      ]
+    }
+  ]
+}

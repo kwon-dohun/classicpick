@@ -1,0 +1,563 @@
+{
+  "beethoven-symphony-1": [
+    "경쾌·화려한"
+  ],
+  "beethoven-symphony-2": [
+    "경쾌·화려한"
+  ],
+  "beethoven-symphony-3": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "beethoven-symphony-4": [
+    "경쾌·화려한"
+  ],
+  "beethoven-symphony-5": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "beethoven-symphony-6": [
+    "드라마틱·비장한"
+  ],
+  "beethoven-symphony-7": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "beethoven-symphony-8": [
+    "경쾌·화려한"
+  ],
+  "beethoven-symphony-9": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "mozart-symphony-25": [
+    "드라마틱·비장한",
+    "영화 OST 같은"
+  ],
+  "mozart-symphony-29": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "mozart-symphony-35": [
+    "경쾌·화려한",
+    "웅장한"
+  ],
+  "mozart-symphony-38": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "mozart-symphony-40": [
+    "서정적·감동",
+    "드라마틱·비장한"
+  ],
+  "mozart-symphony-41": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "haydn-symphony-94": [
+    "경쾌·화려한"
+  ],
+  "haydn-symphony-104": [
+    "경쾌·화려한"
+  ],
+  "schubert-symphony-5": [
+    "경쾌·화려한",
+    "차분·위로"
+  ],
+  "schubert-symphony-8": [
+    "드라마틱·비장한",
+    "서정적·감동"
+  ],
+  "schubert-symphony-9": [
+    "웅장한"
+  ],
+  "mendelssohn-symphony-3": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "mendelssohn-symphony-4": [
+    "경쾌·화려한"
+  ],
+  "schumann-symphony-3": [
+    "웅장한"
+  ],
+  "schumann-symphony-4": [
+    "드라마틱·비장한",
+    "경쾌·화려한"
+  ],
+  "brahms-symphony-1": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "brahms-symphony-2": [
+    "경쾌·화려한",
+    "서정적·감동"
+  ],
+  "brahms-symphony-3": [
+    "서정적·감동",
+    "영화 OST 같은"
+  ],
+  "brahms-symphony-4": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "dvorak-symphony-7": [
+    "드라마틱·비장한"
+  ],
+  "dvorak-symphony-8": [
+    "경쾌·화려한"
+  ],
+  "dvorak-symphony-9": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "tchaikovsky-symphony-4": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "tchaikovsky-symphony-5": [
+    "서정적·감동"
+  ],
+  "tchaikovsky-symphony-6": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "bruckner-symphony-4": [
+    "몽환·신비",
+    "웅장한"
+  ],
+  "bruckner-symphony-7": [
+    "몽환·신비",
+    "웅장한"
+  ],
+  "bruckner-symphony-8": [
+    "웅장한"
+  ],
+  "mahler-symphony-1": [
+    "웅장한"
+  ],
+  "mahler-symphony-2": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "mahler-symphony-5": [
+    "서정적·감동",
+    "영화 OST 같은",
+    "차분·위로"
+  ],
+  "mahler-symphony-9": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "franck-symphony-d-minor": [
+    "드라마틱·비장한"
+  ],
+  "saint-saens-symphony-3": [
+    "웅장한"
+  ],
+  "berlioz-symphonie-fantastique": [
+    "드라마틱·비장한",
+    "몽환·신비"
+  ],
+  "sibelius-symphony-2": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "sibelius-symphony-5": [
+    "웅장한",
+    "몽환·신비"
+  ],
+  "rachmaninoff-symphony-2": [
+    "영화 OST 같은",
+    "서정적·감동"
+  ],
+  "shostakovich-symphony-5": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "shostakovich-symphony-10": [
+    "드라마틱·비장한"
+  ],
+  "prokofiev-symphony-1": [
+    "경쾌·화려한"
+  ],
+  "beethoven-piano-concerto-3": [
+    "드라마틱·비장한"
+  ],
+  "beethoven-piano-concerto-4": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "beethoven-piano-concerto-5": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "mozart-piano-concerto-20": [
+    "드라마틱·비장한"
+  ],
+  "mozart-piano-concerto-21": [
+    "영화 OST 같은",
+    "차분·위로"
+  ],
+  "mozart-piano-concerto-23": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "chopin-piano-concerto-1": [
+    "서정적·감동",
+    "몽환·신비"
+  ],
+  "chopin-piano-concerto-2": [
+    "서정적·감동"
+  ],
+  "schumann-piano-concerto": [
+    "드라마틱·비장한",
+    "서정적·감동"
+  ],
+  "grieg-piano-concerto": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "liszt-piano-concerto-1": [
+    "경쾌·화려한",
+    "웅장한"
+  ],
+  "brahms-piano-concerto-1": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "brahms-piano-concerto-2": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "tchaikovsky-piano-concerto-1": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "rachmaninoff-piano-concerto-2": [
+    "서정적·감동",
+    "영화 OST 같은"
+  ],
+  "rachmaninoff-piano-concerto-3": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "rachmaninoff-paganini-rhapsody": [
+    "영화 OST 같은",
+    "서정적·감동"
+  ],
+  "saint-saens-piano-concerto-2": [
+    "경쾌·화려한",
+    "웅장한"
+  ],
+  "ravel-piano-concerto-g": [
+    "몽환·신비",
+    "차분·위로"
+  ],
+  "prokofiev-piano-concerto-3": [
+    "경쾌·화려한",
+    "드라마틱·비장한"
+  ],
+  "shostakovich-piano-concerto-2": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "gershwin-rhapsody-in-blue": [
+    "경쾌·화려한",
+    "영화 OST 같은"
+  ],
+  "beethoven-violin-concerto": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "mendelssohn-violin-concerto": [
+    "서정적·감동",
+    "드라마틱·비장한"
+  ],
+  "brahms-violin-concerto": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "tchaikovsky-violin-concerto": [
+    "경쾌·화려한",
+    "서정적·감동"
+  ],
+  "bruch-violin-concerto-1": [
+    "경쾌·화려한"
+  ],
+  "sibelius-violin-concerto": [
+    "몽환·신비",
+    "서정적·감동"
+  ],
+  "mozart-violin-concerto-5": [
+    "경쾌·화려한"
+  ],
+  "saint-saens-violin-concerto-3": [
+    "드라마틱·비장한",
+    "서정적·감동"
+  ],
+  "lalo-symphonie-espagnole": [
+    "경쾌·화려한",
+    "드라마틱·비장한"
+  ],
+  "dvorak-violin-concerto": [
+    "경쾌·화려한"
+  ],
+  "vivaldi-four-seasons": [
+    "드라마틱·비장한",
+    "경쾌·화려한"
+  ],
+  "bach-double-violin-concerto": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "brahms-double-concerto": [
+    "서정적·감동",
+    "웅장한"
+  ],
+  "paganini-violin-concerto-2": [
+    "경쾌·화려한"
+  ],
+  "dvorak-cello-concerto": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "elgar-cello-concerto": [
+    "드라마틱·비장한",
+    "서정적·감동"
+  ],
+  "saint-saens-cello-concerto-1": [
+    "드라마틱·비장한"
+  ],
+  "haydn-cello-concerto-1": [
+    "경쾌·화려한"
+  ],
+  "schumann-cello-concerto": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "shostakovich-cello-concerto-1": [
+    "드라마틱·비장한"
+  ],
+  "tchaikovsky-rococo-variations": [
+    "경쾌·화려한",
+    "서정적·감동"
+  ],
+  "mozart-clarinet-concerto": [
+    "영화 OST 같은",
+    "차분·위로"
+  ],
+  "rodrigo-concierto-de-aranjuez": [
+    "서정적·감동",
+    "차분·위로"
+  ],
+  "haydn-trumpet-concerto": [
+    "경쾌·화려한"
+  ],
+  "beethoven-egmont-overture": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "beethoven-coriolan-overture": [
+    "드라마틱·비장한"
+  ],
+  "mozart-marriage-of-figaro-overture": [
+    "경쾌·화려한"
+  ],
+  "mozart-magic-flute-overture": [
+    "경쾌·화려한",
+    "몽환·신비"
+  ],
+  "mozart-eine-kleine-nachtmusik": [
+    "경쾌·화려한"
+  ],
+  "rossini-william-tell-overture": [
+    "경쾌·화려한",
+    "영화 OST 같은"
+  ],
+  "rossini-barber-of-seville-overture": [
+    "경쾌·화려한"
+  ],
+  "weber-der-freischutz-overture": [
+    "몽환·신비",
+    "드라마틱·비장한"
+  ],
+  "mendelssohn-midsummer-nights-dream-overture": [
+    "몽환·신비",
+    "경쾌·화려한"
+  ],
+  "mendelssohn-hebrides-overture": [
+    "몽환·신비",
+    "서정적·감동"
+  ],
+  "wagner-tannhauser-overture": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "wagner-die-meistersinger-prelude": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "wagner-tristan-prelude-liebestod": [
+    "서정적·감동",
+    "몽환·신비"
+  ],
+  "wagner-ride-of-the-valkyries": [
+    "웅장한",
+    "드라마틱·비장한",
+    "영화 OST 같은"
+  ],
+  "verdi-la-forza-del-destino-overture": [
+    "드라마틱·비장한"
+  ],
+  "smetana-vltava": [
+    "서정적·감동",
+    "웅장한"
+  ],
+  "dvorak-carnival-overture": [
+    "경쾌·화려한"
+  ],
+  "dvorak-slavonic-dances-op46": [
+    "경쾌·화려한"
+  ],
+  "brahms-academic-festival-overture": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "brahms-haydn-variations": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "tchaikovsky-1812-overture": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "tchaikovsky-romeo-and-juliet": [
+    "영화 OST 같은",
+    "서정적·감동",
+    "드라마틱·비장한"
+  ],
+  "tchaikovsky-nutcracker-suite": [
+    "경쾌·화려한",
+    "몽환·신비"
+  ],
+  "tchaikovsky-swan-lake-suite": [
+    "서정적·감동",
+    "몽환·신비"
+  ],
+  "tchaikovsky-capriccio-italien": [
+    "경쾌·화려한"
+  ],
+  "mussorgsky-pictures-at-an-exhibition": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "mussorgsky-night-on-bald-mountain": [
+    "드라마틱·비장한",
+    "몽환·신비"
+  ],
+  "rimsky-korsakov-scheherazade": [
+    "몽환·신비",
+    "드라마틱·비장한"
+  ],
+  "rimsky-korsakov-capriccio-espagnol": [
+    "경쾌·화려한"
+  ],
+  "borodin-polovtsian-dances": [
+    "몽환·신비",
+    "서정적·감동"
+  ],
+  "grieg-peer-gynt-suite-1": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "sibelius-finlandia": [
+    "웅장한",
+    "서정적·감동"
+  ],
+  "liszt-les-preludes": [
+    "웅장한",
+    "드라마틱·비장한"
+  ],
+  "strauss-don-juan": [
+    "웅장한",
+    "경쾌·화려한"
+  ],
+  "strauss-till-eulenspiegel": [
+    "경쾌·화려한"
+  ],
+  "strauss-also-sprach-zarathustra": [
+    "웅장한",
+    "영화 OST 같은"
+  ],
+  "strauss-ein-heldenleben": [
+    "웅장한"
+  ],
+  "debussy-prelude-to-the-afternoon-of-a-faun": [
+    "몽환·신비",
+    "차분·위로"
+  ],
+  "debussy-la-mer": [
+    "몽환·신비",
+    "웅장한"
+  ],
+  "ravel-bolero": [
+    "웅장한",
+    "몽환·신비"
+  ],
+  "ravel-daphnis-et-chloe-suite-2": [
+    "몽환·신비",
+    "서정적·감동"
+  ],
+  "ravel-la-valse": [
+    "드라마틱·비장한",
+    "몽환·신비"
+  ],
+  "stravinsky-firebird-suite-1919": [
+    "웅장한",
+    "몽환·신비"
+  ],
+  "stravinsky-rite-of-spring": [
+    "드라마틱·비장한",
+    "웅장한"
+  ],
+  "holst-the-planets": [
+    "드라마틱·비장한",
+    "웅장한",
+    "영화 OST 같은"
+  ],
+  "elgar-enigma-variations": [
+    "차분·위로",
+    "서정적·감동"
+  ],
+  "saint-saens-danse-macabre": [
+    "드라마틱·비장한",
+    "몽환·신비"
+  ],
+  "dukas-the-sorcerers-apprentice": [
+    "경쾌·화려한",
+    "영화 OST 같은"
+  ],
+  "barber-adagio-for-strings": [
+    "서정적·감동",
+    "영화 OST 같은",
+    "차분·위로"
+  ],
+  "gershwin-an-american-in-paris": [
+    "경쾌·화려한",
+    "영화 OST 같은"
+  ],
+  "bartok-concerto-for-orchestra": [
+    "경쾌·화려한"
+  ],
+  "respighi-pines-of-rome": [
+    "웅장한"
+  ],
+  "britten-young-persons-guide": [
+    "경쾌·화려한"
+  ],
+  "elgar-pomp-and-circumstance-1": [
+    "웅장한",
+    "서정적·감동"
+  ]
+}

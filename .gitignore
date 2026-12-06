@@ -1,0 +1,40 @@
+# ── 환경변수 / 비밀 ─────────────────────────
+.env
+.env.*
+!.env.example
+!.env.local.example
+**/.env
+**/.env.local
+**/.env.*.local
+
+# ── Node / Next.js ──────────────────────────
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vercel/
+
+# ── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ── 파이프라인 실행 산출물 (재생성 가능) ────
+data/raw/
+data/processed/
+
+# ── OS / 에디터 ─────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ── 압축본 ──────────────────────────────────
+*.zip

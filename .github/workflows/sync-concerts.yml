@@ -1,0 +1,138 @@
+name: Sync concerts (KOPIS → Supabase)
+
+on:
+  schedule:
+    # UTC 기준 일·수 20:00 = KST 월·목 05:00
+    - cron: "0 20 * * 0,3"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "오늘부터 몇 일 뒤까지 수집할지 (1~365)"
+        required: false
+        default: "90"
+      dry_run:
+        description: "Supabase 에 쓰지 않고 검증만 (upload --dry-run)"
+        type: boolean
+        default: false
+      no_llm:
+        description: "LLM 2차 매핑을 건너뛰고 규칙 매핑만"
+        type: boolean
+        default: false
+
+# 수집이 겹쳐 돌지 않도록 직렬화
+concurrency:
+  group: sync-concerts
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    name: KOPIS 수집 → 곡목 매핑 → Supabase 적재
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      KOPIS_API_KEY: ${{ secrets.KOPIS_API_KEY }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      # 수집 범위(major|metro|all, 기본 metro)와 상세 이미지 Vision 폴백(기본 꺼짐) — Settings > Variables 에서 지정
+      KOPIS_SCOPE: ${{ vars.KOPIS_SCOPE }}
+      ENABLE_VISION_OCR: ${{ vars.ENABLE_VISION_OCR }}
+      VISION_PROVIDER: ${{ vars.VISION_PROVIDER }}
+      # 수동 실행 입력은 환경변수로만 전달 (셸 인젝션 방지)
+      IN_DAYS: ${{ github.event.inputs.days }}
+      IN_DRY_RUN: ${{ github.event.inputs.dry_run }}
+      IN_NO_LLM: ${{ github.event.inputs.no_llm }}
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: 의존성 설치
+        run: pip install -r pipeline/requirements.txt
+
+      - name: 필수 Secrets 점검 · 실행 옵션 계산
+        id: cfg
+        run: |
+          missing=""
+          for v in KOPIS_API_KEY SUPABASE_URL SUPABASE_SERVICE_ROLE_KEY; do
+            [ -n "${!v}" ] || missing="$missing $v"
+          done
+          if [ -n "$missing" ]; then
+            echo "::error title=GitHub Secrets 누락::다음 값을 Settings → Secrets and variables → Actions 에 등록하세요:$missing"
+            exit 1
+          fi
+
+          # 수집 기간 (기본 90일, 1~365 범위로 보정)
+          days="${IN_DAYS:-90}"
+          case "$days" in ''|*[!0-9]*) days=90 ;; esac
+          [ "$days" -ge 1 ] || days=1
+          [ "$days" -le 365 ] || days=365
+          echo "from=$(TZ=Asia/Seoul date +%F)" >> "$GITHUB_OUTPUT"
+          echo "to=$(TZ=Asia/Seoul date -d "+${days} days" +%F)" >> "$GITHUB_OUTPUT"
+
+          # LLM: 키가 없으면 실패시키지 않고 규칙 매핑만 수행
+          provider="$(printf '%s' "${LLM_PROVIDER:-none}" | tr '[:upper:]' '[:lower:]')"
+          norm_flag=""
+          case "$provider" in
+            openai) [ -n "$OPENAI_API_KEY" ] || { echo "::warning title=OPENAI_API_KEY 없음::LLM 2차 매핑 없이 규칙 매핑만 수행합니다."; norm_flag="--no-llm"; } ;;
+            gemini) [ -n "$GEMINI_API_KEY" ] || { echo "::warning title=GEMINI_API_KEY 없음::LLM 2차 매핑 없이 규칙 매핑만 수행합니다."; norm_flag="--no-llm"; } ;;
+            none|"") norm_flag="--no-llm" ;;
+            *) echo "::warning title=알 수 없는 LLM_PROVIDER::'$provider' → 규칙 매핑만 수행합니다."; norm_flag="--no-llm" ;;
+          esac
+          [ "$IN_NO_LLM" = "true" ] && norm_flag="--no-llm"
+          echo "norm_flag=$norm_flag" >> "$GITHUB_OUTPUT"
+
+          up_flag=""
+          [ "$IN_DRY_RUN" = "true" ] && up_flag="--dry-run"
+          echo "up_flag=$up_flag" >> "$GITHUB_OUTPUT"
+
+      - name: ① KOPIS 수집
+        run: python pipeline/fetch_kopis.py --from "${{ steps.cfg.outputs.from }}" --to "${{ steps.cfg.outputs.to }}"
+
+      - name: ② 곡목 정규화 · 마스터 매핑
+        run: python pipeline/normalize_programs.py ${{ steps.cfg.outputs.norm_flag }}
+
+      - name: ③ Supabase 적재
+        run: python pipeline/upload_to_supabase.py ${{ steps.cfg.outputs.up_flag }}
+
+      - name: 미매핑 곡 요약
+        id: pending
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path("data/processed/pending_works.json")
+          items = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+          with open(os.environ["GITHUB_OUTPUT"], "a") as o:
+              o.write(f"count={len(items)}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
+              s.write("### 클픽 공연 동기화\n\n")
+              s.write(f"- 수집 기간: `${{ steps.cfg.outputs.from }}` ~ `${{ steps.cfg.outputs.to }}`\n")
+              s.write(f"- 미매핑(검수 대기) 곡: **{len(items)}건**\n")
+              if items:
+                  s.write("\n| kopis_id | # | 곡목 원문 |\n|---|---|---|\n")
+                  for it in items[:50]:
+                      raw = str(it.get("raw_title", "")).replace("|", "\\|").replace("\n", " ")
+                      s.write(f"| {it.get('kopis_id','')} | {it.get('order_index','')} | {raw} |\n")
+                  if len(items) > 50:
+                      s.write(f"\n…외 {len(items) - 50}건 (Artifact 의 pending_works.json 참고)\n")
+          PY
+
+      - name: 미매핑 곡 Artifact 업로드
+        if: always() && steps.pending.outputs.count != '' && steps.pending.outputs.count != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pending-works-${{ github.run_id }}
+          path: data/processed/pending_works.json
+          if-no-files-found: ignore
+          retention-days: 30
