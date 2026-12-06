@@ -532,7 +532,7 @@ def sniff_image_mime(data, header_ct=None):
 def download_image(url, timeout=30, max_bytes=MAX_IMAGE_BYTES):
     """이미지 URL -> (mime, bytes). 이미지가 아니거나 너무 크면 ValueError."""
     try:
-        r = requests.get(url, timeout=timeout, stream=True)
+        r = requests.get(url, timeout=timeout, stream=True, headers={"User-Agent": "classicpick-pipeline/1.0"})  # KOPIS 는 python-requests 기본 UA 를 400 으로 거절
         r.raise_for_status()
         buf = bytearray()
         for chunk in r.iter_content(65536):

@@ -88,6 +88,16 @@
   .tag { font-size: 10px; padding: 1px 6px; border-radius: 99px; background: var(--sand); color: var(--mute); font-weight: 700; }
   .empty { padding: 24px 12px; text-align: center; color: var(--mute); }
 
+  /* ---------- 자동 수집 후보 ---------- */
+  .cand { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-top: 8px; background: #fff; }
+  .cand.using { border-color: var(--velvet); }
+  .cand .top { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .cand .ttl { font-weight: 700; min-width: 0; flex: 1 1 240px; }
+  .cand .meta2 { color: var(--mute); font-size: 12px; }
+  .cmt { display: flex; gap: 8px; align-items: center; margin-top: 6px; }
+  .cmt .txt { color: var(--mute); font-size: 12px; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+  .cmt .lk { font-size: 11px; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
   /* ---------- 작업 패널 ---------- */
   .meta h2 { margin: 2px 0 2px; font-size: 20px; letter-spacing: -.01em; }
   .meta .sub { color: var(--mute); }
@@ -221,6 +231,11 @@
         <input class="field grow" id="qIn" type="text" autocomplete="off">
         <button class="btn primary" id="btnSearch" type="button">🔎 유튜브에서 검색</button>
       </div>
+    </section>
+
+    <section class="card" id="candCard" hidden>
+      <h3>자동 수집 후보 <span class="hint" id="candHint" style="text-transform:none;letter-spacing:0"></span></h3>
+      <div id="candList"></div>
     </section>
 
     <section class="card" id="workCard">
@@ -582,7 +597,7 @@
     $('endIn').value = w.highlight_end_sec ?? '';
     for (const id of ['urlIn', 'startIn', 'endIn']) $(id).classList.remove('bad');
     $('tParamRow').hidden = true;
-    loadVideoForSelection();
+    loadVideoForSelection(); renderCands();
     renderList(); renderPanelDerived();
     if (!silent) scheduleSave();
   }
@@ -610,6 +625,79 @@
 
   /** 데이터 변경의 단일 진입점 */
   function commit() { renderStats(); renderList.noScroll = true; renderList(); renderList.noScroll = false; renderPanelDerived(); scheduleSave(); }
+
+  /* ---- 자동 수집 후보 (pipeline/find_highlights.py → data/highlight_candidates.json) ---- */
+  let CANDS = {};
+  const mmss = (s) => fmtSec(s);
+  function renderCands() {
+    const w = cur(); const card = $('candCard');
+    const list = (w && CANDS[w.slug]) || [];
+    card.hidden = list.length === 0;
+    if (!list.length) return;
+    $('candHint').textContent = '— 영상은 API가 돌려준 실제 영상만, 구간은 근거 있는 것만. ★ = 히트맵과 댓글이 30초 안에서 겹침(가장 믿을 만함). 눌러서 들어보고 S/E 로 확정하세요.';
+    $('candList').innerHTML = list.map((c, i) => {
+      const using = w.youtube_video_id === c.video_id;
+      const chap = (c.timing === 'chapter' || c.timing === 'movement_video') && c.start != null
+        ? `<div class="cmt"><button class="btn xs" data-act="play" data-i="${i}" data-sec="${c.start}">▶ ${mmss(c.start)}</button><span class="txt">${c.timing === 'chapter' ? '챕터: ' + esc(c.chapter) : esc(c.reason || '')} <i>(악장 시작이라 도입부일 수 있어요)</i></span></div>` : '';
+      // 추천 순서: ① 히트맵∩댓글(30초 이내 겹침) → ② 히트맵 봉우리 → ③ 인기 댓글 → ④ 챕터/악장 영상(폴백)
+      const heats = c.heatmap_highlights || [];
+      const cms = (c.comment_highlights || []).filter((m) => (m.text.match(/\d{1,2}:\d{2}/g) || []).length < 3);   // 악장 목차 댓글 제외
+      const near = (h, m) => m.sec >= h.start - 30 && m.sec <= h.end + 30;
+      const mv = c.movement || {}, rg = mv.range || null;
+      const inR = (sec) => !rg || (sec >= rg[0] - 2 && sec < rg[1]);   // 구간을 모르면 필터하지 않음
+      const SRC = { description: '설명란 챕터', movement_video: '그 악장만 담긴 영상', comment_index: '악장 목차 댓글' };
+      const mvLine = mv.n == null ? '' : rg
+        ? `<div class="cmt"><span class="txt">🎼 목표 ${mv.n}악장 구간 <b>${mmss(rg[0])} ~ ${mmss(rg[1])}</b> (${SRC[mv.source] || ''}) — 이 구간 밖 신호는 아래로 내렸어요</span></div>`
+        : `<div class="cmt"><span class="txt">🎼 목표 ${mv.n}악장 — 구간 정보 없음(전곡 영상이면 다른 악장일 수 있어요)</span></div>`;
+      const rows = [];
+      heats.forEach((h, j) => {
+        const m = cms.filter((x) => near(h, x)).sort((a, b) => b.likes - a.likes)[0];
+        rows.push({ k: (m ? 0 : 1) + (inR(h.start) ? 0 : 10), out: !inR(h.start), rank: -h.value, sec: h.start, tag: `히트맵 ${j + 1}`, star: !!m,
+          lk: `🔥${h.value}` + (m ? ` ♥${m.likes}` : ''), txt: `${mmss(h.start)} ~ ${mmss(h.end)} · 가장 많이 다시 본 구간` + (m ? ` · 댓글: ${m.text}` : '') });
+      });
+      cms.forEach((m) => {
+        if (heats.some((h) => near(h, m))) return;   // 이미 ★ 겹침 행에 합쳐짐
+        rows.push({ k: 2 + (inR(m.sec) ? 0 : 10), out: !inR(m.sec), rank: -m.likes, sec: m.sec, tag: `댓글 ${mmss(m.sec)}`, star: false, lk: `♥${m.likes}${m.count > 1 ? ' ×' + m.count : ''}`, txt: m.text });
+      });
+      const heat = rows.sort((a, b) => a.k - b.k || a.rank - b.rank).map((r) =>
+        `<div class="cmt" style="${r.out ? 'opacity:.45' : ''}"><button class="btn xs ${r.star && !r.out ? 'primary' : 'gold'}" data-act="play" data-i="${i}" data-sec="${r.sec}">${r.star && !r.out ? '★ ' : ''}▶ ${esc(r.tag)}${r.out ? ' · 다른 악장?' : ''}</button>` +
+        `<button class="btn xs ghost" data-act="apply" data-i="${i}" data-sec="${r.sec}" title="시작=${mmss(r.sec)}, 종료=+30초로 입력">구간 적용</button>` +
+        `<span class="lk">${esc(r.lk)}</span><span class="txt" title="${esc(r.txt)}">${esc(r.txt)}</span></div>`).join('');
+      const cmts = '';
+      return `<div class="cand ${using ? 'using' : ''}"><div class="top"><span class="ttl">${esc(c.title)}</span>` +
+        `<span class="meta2">${esc(c.channel)} · ${mmss(c.duration_sec)} · ${c.score}점 ${esc((c.why || []).join('·'))}</span>` +
+        `<button class="btn xs ${using ? '' : 'primary'}" data-act="use" data-i="${i}" ${using ? 'disabled' : ''}>${using ? '사용 중' : '이 영상 사용'}</button>` +
+        `<a class="btn xs ghost" href="https://www.youtube.com/watch?v=${esc(c.video_id)}" target="_blank" rel="noopener">YouTube ↗</a></div>` +
+        mvLine + (heat || '<div class="cmt"><span class="txt">히트맵·댓글 신호 없음</span></div>') + chap + '</div>';
+    }).join('');
+  }
+  function candAction(el) {
+    const w = cur(); if (!w) return;
+    const c = (CANDS[w.slug] || [])[+el.dataset.i]; if (!c) return;
+    const act = el.dataset.act, sec = +el.dataset.sec;
+    if (act === 'use') { applyVideoId(c.video_id, { fromUrl: true }); renderCands(); return; }
+    const switching = w.youtube_video_id !== c.video_id;
+    if (switching) applyVideoId(c.video_id, { fromUrl: true });
+    if (cur().youtube_video_id !== c.video_id) return;   // 확인창에서 취소하면 중단
+    if (act === 'apply') {
+      const rg = c.movement && c.movement.range;
+      const end = rg && sec < rg[1] ? Math.max(sec + 5, Math.min(sec + 30, rg[1])) : sec + 30;   // 악장이 끝나면 거기서 자름
+      setTime('start', sec); setTime('end', end); toast(`구간 ${mmss(sec)} ~ ${mmss(end)} 적용 — 들어보고 S/E 로 다듬으세요`, 'ok');
+    }
+    // 영상이 바뀐 직후엔 applyVideoId 의 cueVideoById 와 겹치면 재생이 씹히므로 잠시 뒤에 점프한다
+    const go = () => withPlayer((p) => { loadedId = c.video_id; p.loadVideoById({ videoId: c.video_id, startSeconds: Math.max(0, sec - 1) }); });
+    if (switching) setTimeout(go, 600); else go();
+    renderCands();
+  }
+  $('candList').addEventListener('click', (e) => { const b = e.target.closest('button[data-act]'); if (b) candAction(b); });
+  async function loadCandidates() {
+    if (!location.protocol.startsWith('http')) return;
+    try {
+      const r = await fetch(new URL('../data/highlight_candidates.json', location.href), { cache: 'no-store' });
+      if (!r.ok) return;
+      CANDS = await r.json(); renderCands();
+    } catch { /* 후보 파일이 없으면 기존 방식 그대로 */ }
+  }
 
   function applyVideoId(id, { fromUrl } = {}) {
     const w = cur(); if (!w || w.youtube_video_id === id) return;
@@ -1003,6 +1091,7 @@
     b.innerHTML = '⚠ <b>file:// 로 열렸어요.</b> 최근 YouTube 는 임베드 플레이어에 올바른 Referer 가 필요해서 이 상태에서는 영상이 재생되지 않을 수 있어요(오류 153). ' +
       '프로젝트 폴더에서 <code>python3 -m http.server 8000</code> 실행 후 <code>http://localhost:8000/tools/curator.html</code> 로 여세요.';
   }
+  loadCandidates();
   const saved = readSave();
   if (saved) {
     // 저장본이 있으면 바로 복원 (원치 않으면 [JSON 불러오기]로 교체)

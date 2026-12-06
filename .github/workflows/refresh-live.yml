@@ -20,6 +20,11 @@ jobs:
     env:
       KOPIS_API_KEY: ${{ secrets.KOPIS_API_KEY }}
       PYTHONUTF8: "1"
+      # 이미지 곡목 인식(Vision): GEMINI_API_KEY 시크릿이 있을 때만 켜짐. 캐시가 커밋되므로 새 공연만 과금(실행당 최대 60건)
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      VISION_PROVIDER: gemini
+      ENABLE_VISION_OCR: ${{ secrets.GEMINI_API_KEY != '' && 'true' || 'false' }}
+      VISION_MAX_CONCERTS: "60"
     steps:
       - uses: actions/checkout@v5
 
@@ -36,15 +41,15 @@ jobs:
 
       - name: 수집 → 규칙 매핑 → 스냅샷
         run: |
-          python pipeline/fetch_kopis.py --from "$(TZ=Asia/Seoul date +%F)" --to "$(TZ=Asia/Seoul date -d '+90 days' +%F)"
+          python pipeline/fetch_kopis.py --scope all --from "$(TZ=Asia/Seoul date +%F)" --to "$(TZ=Asia/Seoul date -d '+365 days' +%F)"
           python pipeline/normalize_programs.py --no-llm
           python scripts/build_live_concerts.py   # 공연이 너무 적으면 실패해 기존 스냅샷을 지키지 않고 중단
 
       - name: 변경 있으면 커밋·푸시 (Vercel 이 푸시를 감지해 자동 배포)
         run: |
-          git diff --quiet -- web/data/live_concerts.json && { echo "변경 없음"; exit 0; }
+          git diff --quiet -- web/data/live_concerts.json data/processed/vision_cache.json && { echo "변경 없음"; exit 0; }
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data/live_concerts.json
+          git add web/data/live_concerts.json data/processed/vision_cache.json
           git commit -m "data: 공연 스냅샷 자동 갱신 $(TZ=Asia/Seoul date +%F)"
           git push

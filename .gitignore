@@ -27,7 +27,9 @@ venv/
 
 # ── 파이프라인 실행 산출물 (재생성 가능) ────
 data/raw/
-data/processed/
+data/processed/*
+# 이미지 곡목 인식 결과: 재과금 방지용으로 커밋
+!data/processed/vision_cache.json
 
 # ── OS / 에디터 ─────────────────────────────
 .DS_Store
