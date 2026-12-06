@@ -82,7 +82,7 @@ export function SearchView() {
         role="search"
         onSubmit={(e) => { e.preventDefault(); remember(q); }}
       >
-        <label className={`flex h-12 flex-1 items-center gap-2 rounded-full border-[1.5px] bg-paper px-4 ${term ? "border-ink" : "border-line"}`}>
+        <label className={`flex h-12 flex-1 items-center gap-2 rounded-full border-[1.5px] bg-paper px-4 focus-within:border-ink ${term ? "border-ink" : "border-line"}`}>
           <Search className="h-[18px] w-[18px] shrink-0 text-mute" aria-hidden />
           <input
             autoFocus
@@ -90,7 +90,7 @@ export function SearchView() {
             onChange={(e) => setQ(e.target.value)}
             placeholder="작곡가, 곡명, 공연명, 연주자"
             aria-label="검색어"
-            className="min-w-0 flex-1 bg-transparent text-[15px] outline-none placeholder:text-faint"
+            className="min-w-0 flex-1 bg-transparent text-[15px] outline-none focus-visible:!outline-none placeholder:text-faint"
           />
           {q && <button type="button" onClick={() => setQ("")} aria-label="지우기" className="flex h-6 w-6 items-center justify-center rounded-full bg-sand"><X className="h-3.5 w-3.5" aria-hidden /></button>}
         </label>

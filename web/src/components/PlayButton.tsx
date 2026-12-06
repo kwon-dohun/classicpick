@@ -18,10 +18,8 @@ export function PlayButton({ track, queue, size = "sm" }: Props) {
   const active = current?.key === track.key;
   const isPlaying = active && playing;
 
-  const base =
-    size === "md"
-      ? "h-11 gap-2 px-5 text-sm"
-      : "h-9 gap-1.5 px-3 text-xs";
+  const base = size === "md" ? "h-11 gap-2 px-5 text-sm" : "h-11 w-11";
+  const tone = active ? "bg-lime text-ink" : size === "md" ? "bg-lime text-ink" : "border border-line text-ink hover:bg-lime";
 
   return (
     <button
@@ -29,21 +27,17 @@ export function PlayButton({ track, queue, size = "sm" }: Props) {
       onClick={() => (active ? togglePlayPause() : playTrack(track, queue))}
       aria-label={`${track.work.title_ko} ${isPlaying ? "일시정지" : "하이라이트 재생"}`}
       aria-pressed={active}
-      className={`inline-flex shrink-0 items-center justify-center rounded-full font-semibold transition active:scale-95 ${base} ${
-        active
-          ? "bg-velvet text-ivory shadow-[0_6px_16px_-8px_rgba(110,27,56,0.9)]"
-          : "bg-rose text-velvet hover:bg-velvet hover:text-ivory"
-      }`}
+      className={`inline-flex shrink-0 items-center justify-center rounded-full font-bold transition active:scale-95 ${base} ${tone}`}
     >
       {isPlaying ? (
         <>
-          <Equalizer className="text-brass" />
+          <Equalizer className="text-ink" />
           <Pause className="h-3.5 w-3.5 fill-current" aria-hidden />
         </>
       ) : (
         <>
           <Play className="h-3.5 w-3.5 fill-current" aria-hidden />
-          하이라이트
+          {size === "md" && "하이라이트"}
         </>
       )}
     </button>
