@@ -2,6 +2,7 @@
 //  - 자식이 둘 이상인 요소는 반드시 display:flex
 //  - 문자열 말줄임은 직접(clip) 처리
 // 하는 규칙을 지킵니다.
+import { Logo } from "@/components/Logo";
 import { formatDateTime, venueShort } from "@/lib/format";
 import { asciiOnly } from "@/lib/og-font";
 import { clip, featuredPieces } from "@/lib/seo";
@@ -13,26 +14,17 @@ export const SERIF = "OgSerif";
 export const SANS = "OgSans";
 
 const C = {
-  stage: "#0f1115",
-  stage2: "#171a21",
-  ivory: "#f2f4f6",
-  velvet: "#3b5bff",
-  velvetDeep: "#2745e0",
-  brass: "#ff7a59",
-  brassLight: "#ffffff",
-  mute: "#8b95a1",
+  paper: "#f4f0e8",
+  ink: "#121110",
+  vermilion: "#e2421f",
+  mute: "#6b665c",
+  line: "#ddd6c7",
 };
 
-const BG = `radial-gradient(900px 520px at 100% 0%, rgba(255,122,89,0.18), rgba(255,122,89,0) 62%), radial-gradient(800px 560px at 0% 100%, rgba(59,91,255,0.45), rgba(59,91,255,0) 60%), linear-gradient(135deg, ${C.stage2}, ${C.stage})`;
 
+// 앱 로고(ink 라운드 사각 + 세리프 c + 버밀리언 점)를 그대로 재사용
 function Mark({ size }: { size: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-      <rect width="512" height="512" rx="116" fill={C.velvet} />
-      <path d="M360 190 A110 110 0 1 0 360 322" fill="none" stroke="#fff" strokeWidth="64" strokeLinecap="round" />
-      <circle cx="388" cy="372" r="30" fill={C.brass} />
-    </svg>
-  );
+  return Logo({ size });
 }
 
 function Brand({ fontOk, host }: { fontOk: boolean; host: string }) {
@@ -47,14 +39,14 @@ function Brand({ fontOk, host }: { fontOk: boolean; host: string }) {
             fontFamily: fontOk ? SERIF : SANS,
             fontSize: 36,
             fontWeight: 700,
-            color: C.ivory,
+            color: C.ink,
             letterSpacing: -0.5,
           }}
         >
           {fontOk ? SITE_NAME : "ClassicPick"}
         </div>
         {fontOk ? (
-          <div style={{ display: "flex", marginLeft: 14, fontFamily: SANS, fontSize: 20, color: C.brass, letterSpacing: 3 }}>
+          <div style={{ display: "flex", marginLeft: 14, fontFamily: SANS, fontSize: 20, color: C.vermilion, letterSpacing: 3 }}>
             CLASSICPICK
           </div>
         ) : null}
@@ -75,15 +67,15 @@ function titleSize(title: string): { size: number; text: string } {
 /** 메인 / 공통 카드 */
 export function BrandCard({ fontOk, host }: { fontOk: boolean; host: string }) {
   return (
-    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, backgroundImage: BG, backgroundColor: C.stage }}>
+    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, backgroundColor: C.paper }}>
       <Brand fontOk={fontOk} host={host} />
       <div style={{ display: "flex", flexDirection: "column" }}>
-        <div style={{ display: "flex", width: 96, height: 6, borderRadius: 3, backgroundColor: C.brass, marginBottom: 32 }} />
-        <div style={{ display: "flex", flexDirection: "column", fontFamily: fontOk ? SERIF : SANS, fontSize: fontOk ? 92 : 80, fontWeight: 700, color: C.ivory, lineHeight: 1.18, letterSpacing: -1 }}>
+        <div style={{ display: "flex", width: 96, height: 6, borderRadius: 3, backgroundColor: C.vermilion, marginBottom: 32 }} />
+        <div style={{ display: "flex", flexDirection: "column", fontFamily: fontOk ? SERIF : SANS, fontSize: fontOk ? 92 : 80, fontWeight: 700, color: C.ink, lineHeight: 1.18, letterSpacing: -1 }}>
           <div style={{ display: "flex" }}>{fontOk ? "듣고 나서 고르는" : "Listen first,"}</div>
           <div style={{ display: "flex" }}>{fontOk ? "클래식 공연" : "then choose."}</div>
         </div>
-        <div style={{ display: "flex", marginTop: 28, fontFamily: SANS, fontSize: 34, color: C.brassLight }}>
+        <div style={{ display: "flex", marginTop: 28, fontFamily: SANS, fontSize: 34, color: C.ink }}>
           {fontOk ? "곡마다 하이라이트를 먼저 듣고, 마음에 드는 클래식 공연만 골라요" : "Classical concerts in Seoul, previewed in highlights"}
         </div>
       </div>
@@ -122,11 +114,11 @@ export function ConcertCard({ data, fontOk, host }: { data: ConcertCardData; fon
     // 한글 폰트를 못 받았을 때: □ 대신 ASCII 만으로 구성한 카드
     const date = asciiOnly(data.dateText.replace(/\([^)]*\)/g, ""));
     return (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, backgroundImage: BG, backgroundColor: C.stage }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", padding: 64, backgroundColor: C.paper }}>
         <Brand fontOk={false} host={host} />
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ display: "flex", fontFamily: SANS, fontSize: 40, color: C.brassLight }}>Classical concert preview</div>
-          <div style={{ display: "flex", marginTop: 16, fontFamily: SANS, fontSize: 96, fontWeight: 700, color: C.ivory }}>{date}</div>
+          <div style={{ display: "flex", fontFamily: SANS, fontSize: 40, color: C.ink }}>Classical concert preview</div>
+          <div style={{ display: "flex", marginTop: 16, fontFamily: SANS, fontSize: 96, fontWeight: 700, color: C.ink }}>{date}</div>
         </div>
         <div style={{ display: "flex", fontFamily: SANS, fontSize: 28, color: C.mute }}>Listen to the highlights before you book.</div>
       </div>
@@ -134,23 +126,23 @@ export function ConcertCard({ data, fontOk, host }: { data: ConcertCardData; fon
   }
   const t = titleSize(data.title);
   return (
-    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: "52px 64px 48px", backgroundImage: BG, backgroundColor: C.stage }}>
+    <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: "52px 64px 48px", backgroundColor: C.paper }}>
       <Brand fontOk host={host} />
       <div style={{ display: "flex", flexDirection: "column", marginTop: 40 }}>
-        <div style={{ display: "flex", fontFamily: SERIF, fontSize: t.size, fontWeight: 700, color: C.ivory, lineHeight: 1.18, letterSpacing: -1, wordBreak: "keep-all" }}>{t.text}</div>
-        <div style={{ display: "flex", alignItems: "center", marginTop: 24, fontFamily: SANS, fontSize: 32, color: C.brassLight }}>
+        <div style={{ display: "flex", fontFamily: SERIF, fontSize: t.size, fontWeight: 700, color: C.ink, lineHeight: 1.18, letterSpacing: -1, wordBreak: "keep-all" }}>{t.text}</div>
+        <div style={{ display: "flex", alignItems: "center", marginTop: 24, fontFamily: SANS, fontSize: 32, color: C.ink }}>
           <div style={{ display: "flex" }}>{data.dateText}</div>
-          <div style={{ display: "flex", width: 8, height: 8, borderRadius: 4, backgroundColor: C.brass, margin: "0 18px" }} />
+          <div style={{ display: "flex", width: 8, height: 8, borderRadius: 4, backgroundColor: C.vermilion, margin: "0 18px" }} />
           <div style={{ display: "flex" }}>{data.venue}</div>
         </div>
       </div>
       <div style={{ display: "flex", flexDirection: "column", marginTop: "auto" }}>
         {data.pieces.length > 0 ? (
-          <div style={{ display: "flex", fontFamily: SANS, fontSize: 20, color: C.brass, letterSpacing: 4, marginBottom: 12 }}>PROGRAM</div>
+          <div style={{ display: "flex", fontFamily: SANS, fontSize: 20, color: C.vermilion, letterSpacing: 4, marginBottom: 12 }}>PROGRAM</div>
         ) : null}
         {data.pieces.map((p, i) => (
-          <div key={i} style={{ display: "flex", alignItems: "center", marginTop: i === 0 ? 0 : 10, fontFamily: SANS, fontSize: 30, color: C.ivory }}>
-            <div style={{ display: "flex", width: 12, height: 12, borderRadius: 6, backgroundColor: C.velvet, border: `2px solid ${C.brass}`, marginRight: 18 }} />
+          <div key={i} style={{ display: "flex", alignItems: "center", marginTop: i === 0 ? 0 : 10, fontFamily: SANS, fontSize: 30, color: C.ink }}>
+            <div style={{ display: "flex", width: 12, height: 12, borderRadius: 6, backgroundColor: C.vermilion, marginRight: 18 }} />
             <div style={{ display: "flex" }}>{p}</div>
           </div>
         ))}
