@@ -800,11 +800,7 @@ class MoodTagTests(unittest.TestCase):
         # JSON/CSV 가 build_master_works 의 표준 출력과 바이트 단위로 같다
         self.assertEqual((ROOT / "data" / "master_works_150.json").read_text(encoding="utf-8"), bmw.to_json_text(MASTER))
         # git 이 줄바꿈을 LF 로 정규화하므로 CRLF 차이는 무시
-        self.assertEqual((ROOT / "data" / "master_works_150.csv").read_bytes().replace(b"
-", b"
-"), bmw.to_csv_bytes(MASTER).replace(b"
-", b"
-"))
+        self.assertEqual((ROOT / "data" / "master_works_150.csv").read_bytes().replace(b"\r\n", b"\n"), bmw.to_csv_bytes(MASTER).replace(b"\r\n", b"\n"))
 
     def test_build_merges_tags_without_touching_youtube_values(self):
         d = Path(tempfile.mkdtemp())
