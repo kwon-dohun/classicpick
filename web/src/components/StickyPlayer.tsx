@@ -14,9 +14,9 @@ import {
   SkipForward,
   X,
 } from "lucide-react";
+import Link from "next/link";
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { usePlayer } from "@/components/PlayerProvider";
-import { shortComposer } from "@/lib/format";
 import { getSegment, loadYouTubeApi, youtubeSearchUrl, youtubeWatchUrl, type Segment } from "@/lib/youtube";
 
 // YT.PlayerState 값 (ambient const enum 은 isolatedModules 에서 쓸 수 없어 숫자로 사용)
@@ -280,38 +280,35 @@ export function StickyPlayer() {
 
   // 구조(특히 영상 프레임 호스트)는 항상 동일하게 유지해야 iframe 이 재마운트로 사라지지 않는다.
   // 재생 중인 곡이 없을 때는 aside 전체가 숨겨지지만 이때 영상은 이미 정지된 상태다.
+  const lastName = work ? work.composer_en.trim().split(/\s+/).pop() ?? "" : "";
+  const timeText = `${fmt(elapsed)} / ${fmt(totalSec)}`;
+
   return (
     <aside
       ref={asideRef}
       aria-label="하이라이트 미니 플레이어"
       aria-hidden={current ? undefined : true}
-      className={current ? "fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-50 px-0 pb-[env(safe-area-inset-bottom)] sm:px-3" : "hidden"}
+      className={current ? "fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-50 px-2 pb-[calc(env(safe-area-inset-bottom)+8px)] sm:px-3" : "hidden"}
     >
-      <div className="animate-sheet mx-auto max-h-[85dvh] max-w-[680px] overflow-y-auto overscroll-contain rounded-t-[22px] border border-white/10 bg-stage text-ivory shadow-[0_-12px_40px_-8px_rgba(20,8,24,0.55)] sm:rounded-[22px]">
-        {hasVideo && (
-          <div className="px-3 pt-1">
-            <input
-              type="range"
-              min={0}
-              max={1000}
-              step={1}
-              value={Math.round(progress * 1000)}
-              onChange={(e) => onSeek(Number(e.target.value))}
-              aria-label="하이라이트 구간 재생 위치"
-              className="cp-range"
-              style={sliderStyle}
-            />
+      <div className="animate-sheet relative mx-auto max-h-[88dvh] max-w-[680px] overflow-y-auto overscroll-contain rounded-[20px] bg-stage text-ivory shadow-[0_-12px_40px_-8px_rgba(26,18,51,0.5)]">
+        {expanded && current && (
+          <div className="flex items-center justify-between px-4 pt-3">
+            <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ivory/60">Now playing · 30 sec</p>
+            <div className="flex">
+              <IconBtn label="플레이어 접기" onClick={toggleExpanded}><ChevronDown className="h-5 w-5" /></IconBtn>
+              <IconBtn label="플레이어 닫기" onClick={close}><X className="h-4 w-4" /></IconBtn>
+            </div>
           </div>
         )}
 
-        <div className={expanded && hasVideo ? "flex flex-col gap-3 px-3 pb-3 pt-1" : "flex items-start gap-3 px-3 pb-2 pt-2"}>
-          {/* 영상 프레임: display:none 으로 숨기지 않고 접힘=썸네일 크기, 펼침=16:9 전체 폭으로 항상 노출 */}
+        <div className={expanded && hasVideo ? "flex flex-col gap-3 px-4 pb-4 pt-2" : "flex items-center gap-3 px-3 py-2"}>
+          {/* 영상 프레임: display:none 으로 숨기지 않고 접힘=작은 썸네일, 펼침=16:9 전체 폭으로 항상 노출 */}
           <div
             className={
               hasVideo
                 ? compactFrame
-                  ? "relative h-[72px] w-32 shrink-0 overflow-hidden rounded-xl bg-black"
-                  : "relative aspect-video w-full overflow-hidden rounded-2xl bg-black"
+                  ? "relative h-11 w-[78px] shrink-0 overflow-hidden rounded-lg bg-black"
+                  : "relative aspect-video w-full overflow-hidden rounded-[64px_64px_8px_8px] bg-black sm:rounded-2xl"
                 : "hidden"
             }
           >
@@ -323,135 +320,89 @@ export function StickyPlayer() {
             )}
           </div>
           {current && work && !hasVideo && (
-            <div
-              className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-velvet to-velvet-deep text-brass"
-              aria-hidden
-            >
-              <Music2 className="h-6 w-6" />
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-velvet text-lime" aria-hidden>
+              <Music2 className="h-5 w-5" />
             </div>
           )}
 
-          {current && work && (
-            <div className="min-w-0 flex-1">
-              <p className="truncate text-[11px] tracking-wide text-brass/90">
-                {p.index + 1}/{p.queue.length} · {current.concertTitle}
-              </p>
-              <p className="truncate font-display text-[15px] font-bold leading-snug">{work.title_ko}</p>
-              <p className="truncate text-xs text-ivory/65">{shortComposer(work.composer_ko)}</p>
+          {current && work && !expanded && (
+            <>
+              <div className="min-w-0 flex-1">
+                <p className="truncate text-[13.5px] font-bold">{lastName} · {work.title_ko}</p>
+                <p className="truncate font-mono text-[10.5px] text-ivory/60">{hasVideo ? `${timeText} · ` : ""}{current.concertTitle}</p>
+              </div>
+              {hasVideo ? (
+                <button type="button" onClick={togglePlayPause} aria-label={playing ? "일시정지" : "재생"} className="press flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-lime text-ink">
+                  {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="ml-0.5 h-5 w-5 fill-current" />}
+                </button>
+              ) : (
+                <a href={youtubeSearchUrl(work)} target="_blank" rel="noopener noreferrer" className="press flex h-11 shrink-0 items-center gap-1.5 rounded-full bg-lime px-4 text-[13px] font-bold text-ink">
+                  <Search className="h-4 w-4" aria-hidden /> 찾기
+                </a>
+              )}
+              {hasVideo && <IconBtn label="플레이어 펼치기" onClick={toggleExpanded}><ChevronUp className="h-5 w-5" /></IconBtn>}
+              <IconBtn label="플레이어 닫기" onClick={close}><X className="h-4 w-4" /></IconBtn>
+            </>
+          )}
 
+          {current && work && expanded && (
+            <div className="min-w-0">
+              <p className="font-display text-[clamp(44px,14vw,58px)] italic leading-none tracking-[-0.03em]">{lastName}</p>
+              <p className="mt-2 text-[15px] font-bold leading-snug">{work.title_ko}</p>
+              <p className="mt-0.5 text-[12px] text-ivory/60">{work.highlight_label}</p>
               {hasVideo ? (
                 <>
-                  <p className="mt-1 truncate text-xs text-ivory/90">
-                    <span className="mr-1.5 rounded bg-white/10 px-1.5 py-0.5 text-[10px] text-brass">하이라이트</span>
-                    {work.highlight_label}
-                  </p>
-                  {expanded && (
-                    <div className="mt-2 space-y-1.5 text-xs leading-relaxed text-ivory/80">
-                      <p>{work.one_line_note}</p>
-                      <p className="text-ivory/60">{work.highlight_cue_guide}</p>
-                      <p className="flex items-center gap-3 pt-0.5 tabular-nums text-ivory/55">
-                        <span>
-                          {fmt(elapsed)} / {fmt(totalSec)}
-                        </span>
-                        {segment && (
-                          <a
-                            href={youtubeWatchUrl(segment)}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 text-brass underline-offset-2 hover:underline"
-                          >
-                            YouTube에서 보기 <ExternalLink className="h-3 w-3" aria-hidden />
-                          </a>
-                        )}
-                      </p>
-                    </div>
-                  )}
-                  {videoError && !expanded && <p className="mt-1 text-[11px] text-rose">{videoError}</p>}
+                  <div className="mt-3">
+                    <input
+                      type="range" min={0} max={1000} step={1}
+                      value={Math.round(progress * 1000)}
+                      onChange={(e) => onSeek(Number(e.target.value))}
+                      aria-label="하이라이트 구간 재생 위치"
+                      className="cp-range" style={sliderStyle}
+                    />
+                    <p className="flex justify-between font-mono text-[10.5px] tabular-nums text-ivory/55"><span>{fmt(elapsed)}</span><span>{fmt(totalSec)}</span></p>
+                  </div>
+                  <div className="mt-2 flex items-center justify-center gap-3">
+                    <IconBtn label="처음부터" onClick={prev}><SkipBack className="h-[20px] w-[20px]" /></IconBtn>
+                    <button type="button" onClick={togglePlayPause} aria-label={playing ? "일시정지" : "재생"} className="press flex h-16 w-16 items-center justify-center rounded-full bg-lime text-ink">
+                      {playing ? <Pause className="h-7 w-7 fill-current" /> : <Play className="ml-1 h-7 w-7 fill-current" />}
+                    </button>
+                    <IconBtn label="다음 공연 곡" onClick={next} disabled={!hasNext}><SkipForward className="h-[20px] w-[20px]" /></IconBtn>
+                    <IconBtn label={repeat ? "구간 반복 끄기" : "구간 반복 켜기"} onClick={toggleRepeat} active={repeat}><Repeat className="h-[18px] w-[18px]" /></IconBtn>
+                  </div>
+                  <p className="mt-3 text-[12.5px] leading-relaxed text-ivory/70">{work.highlight_cue_guide}</p>
                 </>
               ) : (
-                <div className="mt-1 space-y-1">
-                  <p className="text-xs font-semibold text-brass">{work.highlight_label}</p>
+                <div className="mt-2 space-y-2">
                   <p className="text-xs text-ivory/90">{work.one_line_note}</p>
-                  <button
-                    type="button"
-                    onClick={() => setCueOpen((v) => !v)}
-                    className="text-left text-[11px] leading-relaxed text-ivory/60"
-                    aria-expanded={cueOpen}
-                  >
-                    <span className={cueOpen ? "" : "line-clamp-2"}>{work.highlight_cue_guide}</span>
-                  </button>
+                  <a href={youtubeSearchUrl(work)} target="_blank" rel="noopener noreferrer" className="press inline-flex h-11 items-center gap-2 rounded-full bg-lime px-5 text-[13px] font-bold text-ink">
+                    <Search className="h-4 w-4" aria-hidden /> 유튜브에서 이 구간 찾기
+                  </a>
                 </div>
               )}
+              <div className="mt-4 flex flex-col gap-2">
+                <Link href={`/concerts/${encodeURIComponent(current.concertId)}`} className="press flex h-11 items-center justify-center rounded-full border border-ivory/25 text-[13.5px] font-bold">
+                  공연 상세 · 예매 보기
+                </Link>
+                {segment && (
+                  <a href={youtubeWatchUrl(segment)} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1 text-[12px] text-ivory/60 hover:text-ivory">
+                    전체 곡은 YouTube에서 <ExternalLink className="h-3 w-3" aria-hidden />
+                  </a>
+                )}
+              </div>
             </div>
           )}
-
-          <button
-            type="button"
-            onClick={close}
-            aria-label="플레이어 닫기"
-            className="-mr-1 -mt-1 flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-ivory/60 transition hover:bg-white/10 hover:text-ivory"
-          >
-            <X className="h-4 w-4" />
-          </button>
         </div>
 
-        {current && work && (
-          <div className="flex items-center gap-1.5 border-t border-white/10 px-3 py-2">
-            <IconBtn label="이전 곡" onClick={prev} disabled={!hasPrev && !hasVideo}>
-              <SkipBack className="h-[18px] w-[18px]" />
-            </IconBtn>
-
-            {hasVideo ? (
-              <button
-                type="button"
-                onClick={togglePlayPause}
-                aria-label={playing ? "일시정지" : "재생"}
-                className="flex h-11 w-11 items-center justify-center rounded-full bg-brass text-stage shadow-[0_6px_18px_-6px_rgba(193,154,79,0.8)] transition active:scale-95"
-              >
-                {playing ? <Pause className="h-5 w-5 fill-current" /> : <Play className="ml-0.5 h-5 w-5 fill-current" />}
-              </button>
-            ) : (
-              <a
-                href={youtubeSearchUrl(work)}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex h-11 min-w-0 flex-1 items-center justify-center gap-2 rounded-full bg-brass px-4 text-sm font-semibold text-stage transition active:scale-[0.98]"
-              >
-                <Search className="h-4 w-4 shrink-0" aria-hidden />
-                <span className="truncate">유튜브에서 이 구간 찾기</span>
-              </a>
-            )}
-
-            <IconBtn label="다음 곡" onClick={next} disabled={!hasNext}>
-              <SkipForward className="h-[18px] w-[18px]" />
-            </IconBtn>
-
-            {hasVideo && (
-              <>
-                <IconBtn label={repeat ? "구간 반복 끄기" : "구간 반복 켜기"} onClick={toggleRepeat} active={repeat}>
-                  <Repeat className="h-[18px] w-[18px]" />
-                </IconBtn>
-                <div className="ml-auto" />
-                <IconBtn label={expanded ? "플레이어 접기" : "플레이어 펼치기"} onClick={toggleExpanded}>
-                  {expanded ? <ChevronDown className="h-5 w-5" /> : <ChevronUp className="h-5 w-5" />}
-                </IconBtn>
-              </>
-            )}
-          </div>
-        )}
-
         {current && work && hasVideo && videoError && (
-          <div className="border-t border-white/10 bg-stage-2 px-3 py-2">
-            <a
-              href={youtubeSearchUrl(work)}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 text-xs font-semibold text-brass"
-            >
+          <div className="bg-stage-2 px-3 py-2">
+            <a href={youtubeSearchUrl(work)} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 text-xs font-semibold text-lime">
               <Search className="h-3.5 w-3.5" aria-hidden /> 유튜브에서 이 구간 찾기
             </a>
           </div>
         )}
+
+        {!expanded && hasVideo && <div className="absolute inset-x-3 bottom-0 h-[3px] rounded-full bg-lime" style={{ width: `calc((100% - 24px) * ${progress})` }} aria-hidden />}
       </div>
     </aside>
   );
@@ -478,7 +429,7 @@ function IconBtn({
       aria-label={label}
       aria-pressed={active}
       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full transition active:scale-95 disabled:opacity-30 ${
-        active ? "bg-brass/20 text-brass" : "text-ivory/80 hover:bg-white/10"
+        active ? "bg-lime/20 text-lime" : "text-ivory/80 hover:bg-white/10"
       }`}
     >
       {children}

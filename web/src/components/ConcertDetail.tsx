@@ -8,7 +8,7 @@ import { ListenAllButton } from "@/components/ListenAllButton";
 import { ProgramRow } from "@/components/ProgramRow";
 import { DataSourceNote, EmptyState, LoadError } from "@/components/StateViews";
 import { tracksOfConcert } from "@/lib/filter";
-import { composerBySlug } from "@/lib/composers";
+import { COMPOSERS, composerBySlug } from "@/lib/composers";
 import { formatYmd, kstParts, safeUrl, shortComposer, splitPrice, venueShort } from "@/lib/format";
 import { useCatalog } from "@/lib/useCatalog";
 import type { Concert } from "@/types/domain";
@@ -26,8 +26,9 @@ function Detail({ concert }: { concert: Concert }) {
     .filter((b): b is typeof b & { href: string } => b.href !== null);
   const p = kstParts(concert.concert_date);
   const two = (n: number) => String(n).padStart(2, "0");
-  const composer = composerBySlug(concert.composers[0] ?? "");
   const firstWork = concert.programs.find((x) => x.work)?.work;
+  // 프로그램의 첫 곡 작곡가를 우선 (사전 순서인 composers[0] 은 연주 순서와 무관)
+  const composer = COMPOSERS.find((c) => c.name_full_en === firstWork?.composer_en) ?? composerBySlug(concert.composers[0] ?? "");
   const headName = composer?.name_en ?? (firstWork ? shortComposer(firstWork.composer_ko) : null);
   const who = concert.performers.map((x) => x.name).slice(0, 3).join(", ");
 
