@@ -7,7 +7,7 @@ import { FavButton } from "@/components/FavButton";
 import { ListenAllButton } from "@/components/ListenAllButton";
 import { ProgramRow } from "@/components/ProgramRow";
 import { DataSourceNote, EmptyState, LoadError } from "@/components/StateViews";
-import { tracksOfConcert } from "@/lib/filter";
+import { isOngoing, tracksOfConcert } from "@/lib/filter";
 import { COMPOSERS, composerBySlug } from "@/lib/composers";
 import { formatYmd, kstParts, safeUrl, shortComposer, splitPrice, venueShort } from "@/lib/format";
 import { useCatalog } from "@/lib/useCatalog";
@@ -18,7 +18,7 @@ const Label = ({ children }: { children: ReactNode }) => (
   <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-mute">{children}</p>
 );
 
-function Detail({ concert }: { concert: Concert }) {
+export function Detail({ concert, embedded = false }: { concert: Concert; embedded?: boolean }) {
   const queue = tracksOfConcert(concert);
   const prices = splitPrice(concert.price_info);
   const links = concert.booking_links
@@ -33,14 +33,14 @@ function Detail({ concert }: { concert: Concert }) {
   const who = concert.performers.map((x) => x.name).slice(0, 3).join(", ");
 
   return (
-    <div className="mx-auto max-w-3xl px-5 pb-[calc(var(--player-h,0px)+3rem)] pt-3">
+    <div className={embedded ? "" : "mx-auto max-w-3xl px-5 pb-[calc(var(--player-h,0px)+3rem)] pt-3"}>
       <div className="flex items-center justify-between">
-        <Link href="/schedule" aria-label="일정으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" aria-hidden /></Link>
+        {embedded ? <span /> : <Link href="/schedule" aria-label="일정으로" className="press -ml-3 flex h-11 w-11 items-center justify-center"><ArrowLeft className="h-5 w-5" aria-hidden /></Link>}
         <FavButton concertId={concert.id} />
       </div>
 
       <Label>{WEEK_EN[p.weekday] ?? p.weekday} · {two(p.hour)}:{two(p.minute)} · {venueShort(concert.venue)}</Label>
-      <p className="mt-1 font-display text-[clamp(88px,32vw,128px)] leading-[0.9] tracking-[-0.04em] tabular-nums text-velvet">{two(p.month)}.{two(p.day)}</p>
+      <p className="mt-1 font-display text-[clamp(88px,32vw,128px)] leading-[0.9] tracking-[-0.04em] tabular-nums text-velvet">{isOngoing(concert) && concert.run_end_date ? `~${concert.run_end_date.slice(5, 10).replace("-", ".")}` : `${two(p.month)}.${two(p.day)}`}</p>
       {headName && <p className="mt-3 font-display text-[40px] italic leading-none tracking-[-0.03em]">{headName}</p>}
       <h1 className="mt-4 text-[18px] font-light leading-snug break-keep">{concert.title}</h1>
       <p className="mt-2 text-[13px] text-mute">

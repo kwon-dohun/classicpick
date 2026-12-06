@@ -38,7 +38,7 @@ export function BottomTabs() {
     <nav
       ref={ref}
       aria-label="주요 메뉴"
-      className="tabbar fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl md:hidden"
+      className="tabbar fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden"
     >
       <ul className="mx-auto flex max-w-md">
         {TABS.map(({ href, label, Icon }) => {

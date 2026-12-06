@@ -288,7 +288,7 @@ export function StickyPlayer() {
       ref={asideRef}
       aria-label="하이라이트 미니 플레이어"
       aria-hidden={current ? undefined : true}
-      className={current ? "fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-50 px-2 pb-[calc(env(safe-area-inset-bottom)+8px)] sm:px-3" : "hidden"}
+      className={current ? "fixed inset-x-0 bottom-[var(--tabbar-h,0px)] z-50 lg:left-[256px] px-2 pb-[calc(env(safe-area-inset-bottom)+8px)] sm:px-3" : "hidden"}
     >
       <div className="animate-sheet relative mx-auto max-h-[88dvh] max-w-[680px] overflow-y-auto overscroll-contain rounded-[20px] bg-stage text-ivory shadow-[0_-12px_40px_-8px_rgba(26,18,51,0.5)]">
         {expanded && current && (

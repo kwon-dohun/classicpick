@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { AppHeader } from "@/components/AppHeader";
+import { SideRail } from "@/components/SideRail";
 import { BottomTabs } from "@/components/BottomTabs";
 import { Providers } from "@/components/Providers";
 import { SITE_NAME, SITE_TAGLINE, getSiteUrl } from "@/lib/site";
@@ -61,8 +62,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body className="min-h-dvh bg-ivory font-sans text-ink antialiased">
         <Providers>
-          <AppHeader />
-          <main className="pb-[var(--tabbar-h,0px)]">{children}</main>
+          <SideRail />
+          <div className="lg:pl-[256px]">
+            <AppHeader />
+            <main className="pb-[var(--tabbar-h,0px)]">{children}</main>
+          </div>
           <BottomTabs />
         </Providers>
       </body>
