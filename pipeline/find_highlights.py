@@ -142,7 +142,7 @@ def propose_timing(work, v, dur):
     return {"timing": "manual", "reason": "챕터 없음 — 직접 지정"}
 
 
-def heatmap_highlights(video_id, top=3, timeout=90):
+def heatmap_highlights(video_id, top=3, timeout=90, window=None):
     """YouTube '가장 많이 다시 본 구간'(Most Replayed) 히트맵의 상위 봉우리 → [{start, end, value}].
     yt-dlp 로 메타데이터(JSON)만 읽는다(영상 다운로드 없음). 히트맵이 없거나 실패하면 [].
     영상 맨 앞은 '다들 처음부터 본다'는 편향으로 항상 높아서 앞 3% 는 봉우리 후보에서 뺀다."""
@@ -160,6 +160,8 @@ def heatmap_highlights(video_id, top=3, timeout=90):
     val = [h["value"] for h in hm]
     lo = max(2, int(n * 0.03))
     peaks = [i for i in range(lo, n - 1) if val[i] >= val[i - 1] and val[i] >= val[i + 1]]
+    if window:  # 목표 악장 구간 안의 봉우리만 (전곡 영상에서 다른 악장 봉우리에 가려지는 문제 해결)
+        peaks = [i for i in peaks if window[0] <= hm[i]["start_time"] < window[1]]
     peaks.sort(key=lambda i: -val[i])
     gap = max(4, int(n * 0.06))  # 서로 6% 이상 떨어진 봉우리만 (같은 덩어리 중복 방지)
     chosen = []
@@ -277,6 +279,7 @@ def main(argv=None):
     ap.add_argument("--only", help="slug 하나만 처리")
     ap.add_argument("--comments-only", action="store_true", help="이미 만든 후보에 댓글 타임스탬프(comment_highlights)만 추가 (1유닛/영상)")
     ap.add_argument("--enrich-only", action="store_true", help="이미 만든 후보에 빠진 comment_highlights·heatmap_highlights 를 채움 (히트맵은 영상당 약 5초)")
+    ap.add_argument("--range-heat", action="store_true", help="목표 악장 구간이 있는 전곡 영상에 구간 안 히트맵 봉우리(range_heatmap)를 채움 (영상당 약 5초)")
     ap.add_argument("--movement-only", action="store_true", help="이미 만든 후보에 목표 악장 구간(movement)만 채움 (영상당 API 2유닛)")
     args = ap.parse_args(argv)
     key = env("YOUTUBE_API_KEY", required=True)
@@ -285,6 +288,19 @@ def main(argv=None):
     cache = read_json(CACHE) if CACHE.exists() else {}
     out = read_json(OUT) if OUT.exists() else {}
     searched = 0
+    if args.range_heat:
+        n = 0
+        for slug, cands in out.items():
+            for c in cands:
+                rg = (c.get("movement") or {}).get("range")
+                if rg and "range_heatmap" not in c:
+                    whole = (rg[1] - rg[0]) >= 0.9 * c["duration_sec"]
+                    c["range_heatmap"] = [] if whole else heatmap_highlights(c["video_id"], top=2, window=rg)
+                    n += 1
+            write_json(OUT, out)
+            print(f"  {slug}", flush=True)
+        print(f"[완료] 구간 히트맵 {n}건 -> {OUT}")
+        return
     if args.movement_only:
         by = {w["slug"]: w for w in works}
         n = 0
