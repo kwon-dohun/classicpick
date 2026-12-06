@@ -1,0 +1,50 @@
+name: Refresh live concerts (KOPIS → web/data)
+
+on:
+  schedule:
+    # UTC 20:00 = KST 05:00, 매일
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-live
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # live_concerts.json 커밋·푸시용
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      KOPIS_API_KEY: ${{ secrets.KOPIS_API_KEY }}
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: KOPIS 키 점검
+        run: '[ -n "$KOPIS_API_KEY" ] || { echo "::error::Secret KOPIS_API_KEY 가 없습니다 (Settings → Secrets → Actions)"; exit 1; }'
+
+      - name: 수집 → 규칙 매핑 → 스냅샷
+        run: |
+          python pipeline/fetch_kopis.py --from "$(TZ=Asia/Seoul date +%F)" --to "$(TZ=Asia/Seoul date -d '+90 days' +%F)"
+          python pipeline/normalize_programs.py --no-llm
+          python scripts/build_live_concerts.py   # 공연이 너무 적으면 실패해 기존 스냅샷을 지키지 않고 중단
+
+      - name: 변경 있으면 커밋·푸시 (Vercel 이 푸시를 감지해 자동 배포)
+        run: |
+          git diff --quiet -- web/data/live_concerts.json && { echo "변경 없음"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/data/live_concerts.json
+          git commit -m "data: 공연 스냅샷 자동 갱신 $(TZ=Asia/Seoul date +%F)"
+          git push

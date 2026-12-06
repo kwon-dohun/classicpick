@@ -4,6 +4,7 @@ Supabase 없이도 웹이 실제 일정·예매 링크를 보여주게 하는 �
   python3 pipeline/fetch_kopis.py && python3 pipeline/normalize_programs.py && python3 scripts/build_live_concerts.py
 """
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +24,9 @@ for c in raw:
         for p in programs.get(c["kopis_id"], [])
     ]
     out.append(c)
+
+if len(out) < 50:  # 수집 장애로 빈 스냅샷이 배포되는 것 방지
+    sys.exit(f"[중단] 공연이 {len(out)}건뿐입니다. 기존 스냅샷을 유지합니다.")
 
 dest = ROOT / "web" / "data" / "live_concerts.json"
 dest.write_text(json.dumps({"concerts": out}, ensure_ascii=False, indent=1), encoding="utf-8")

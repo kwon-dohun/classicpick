@@ -1,9 +1,7 @@
 name: Sync concerts (KOPIS → Supabase)
 
 on:
-  schedule:
-    # UTC 기준 일·수 20:00 = KST 월·목 05:00
-    - cron: "0 20 * * 0,3"
+  # Supabase 연결 전까지 예약 실행 중지 (수동 실행만). 실시간 갱신은 refresh-live.yml
   workflow_dispatch:
     inputs:
       days:
