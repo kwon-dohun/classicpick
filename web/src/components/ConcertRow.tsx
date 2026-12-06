@@ -9,7 +9,7 @@ import { kstParts, venueShort } from "@/lib/format";
 import type { Concert } from "@/types/domain";
 
 /** 공연 한 줄: 큰 날짜(Serif) · 공연명 · 공연장 · 우측 ▶ 30초 듣기. big=가장 가까운 첫 공연 */
-export function ConcertRow({ concert, big = false, sub, badge, trailing, titleNode, onSelect, selected }: { onSelect?: () => void; selected?: boolean; concert: Concert; big?: boolean; sub?: string; titleNode?: ReactNode; badge?: string; trailing?: ReactNode }) {
+export function ConcertRow({ concert, big = false, sameDay = false, sub, badge, trailing, titleNode, onSelect, selected }: { sameDay?: boolean; onSelect?: () => void; selected?: boolean; concert: Concert; big?: boolean; sub?: string; titleNode?: ReactNode; badge?: string; trailing?: ReactNode }) {
   const { current, playing, playQueue, togglePlayPause } = usePlayer();
   const tracks = tracksOfConcert(concert);
   const active = tracks.some((t) => t.key === current?.key);
@@ -17,6 +17,7 @@ export function ConcertRow({ concert, big = false, sub, badge, trailing, titleNo
   const ongoing = isOngoing(concert);
   const end = concert.run_end_date?.slice(5, 10).replace("-", ".");
   const date = ongoing && end ? `~${end}` : `${String(p.month).padStart(2, "0")}.${String(p.day).padStart(2, "0")}`;
+  const time = `${String(p.hour).padStart(2, "0")}:${String(p.minute).padStart(2, "0")}`;
   return (
     <li className={`relative flex items-center gap-3 border-t border-line ${big ? "py-5" : "py-4"} ${selected ? "lg:bg-sand/60 lg:-mx-3 lg:px-3 lg:rounded-xl" : ""}`}>
       <Link
@@ -31,7 +32,12 @@ export function ConcertRow({ concert, big = false, sub, badge, trailing, titleNo
           }
         }}
       >
-        <span className={`shrink-0 font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
+        {sameDay && !ongoing ? (
+          // 같은 날 두 번째 이후 공연: 날짜 대신 시각 (날짜가 반복되면 훑기 어렵다)
+          <span className="w-[88px] shrink-0 pl-1 font-mono text-[13px] tabular-nums text-mute">{time}</span>
+        ) : (
+          <span className={`shrink-0 font-display tabular-nums leading-none ${big ? "w-[108px] text-[46px] text-velvet" : "w-[88px] text-[34px] text-ink"}`}>{date}</span>
+        )}
         <span className="min-w-0">
           {badge && <span className="mb-0.5 block font-mono text-[11px] font-medium text-velvet">{badge}</span>}
           <span className="block truncate text-[15px] font-bold text-ink">{titleNode ?? concert.title}</span>
