@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { AppHeader } from "@/components/AppHeader";
+import { BottomTabs } from "@/components/BottomTabs";
 import { Providers } from "@/components/Providers";
 import { SITE_NAME, SITE_TAGLINE, getSiteUrl } from "@/lib/site";
 import "./globals.css";
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f7f1e6",
+  themeColor: "#f2f4f6",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
@@ -46,22 +47,17 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="ko">
       <head>
         <link rel="preconnect" href="https://cdn.jsdelivr.net" crossOrigin="" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         {/* 폰트는 점진적 향상: 로드에 실패해도 시스템 한글 폰트로 자연스럽게 대체됩니다 */}
         <link
           rel="stylesheet"
           href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
         />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
-        />
       </head>
       <body className="min-h-dvh bg-ivory font-sans text-ink antialiased">
         <Providers>
           <AppHeader />
-          <main>{children}</main>
+          <main className="pb-[var(--tabbar-h,0px)]">{children}</main>
+          <BottomTabs />
         </Providers>
       </body>
     </html>

@@ -9,7 +9,7 @@ import type {
   RawSupabaseConcert,
   RawSupabaseProgram,
 } from "@/types/domain";
-import { safeUrl } from "@/lib/format";
+import { safeUrl, secureUrl } from "@/lib/format";
 
 // ---------------------------------------------------------------------------
 // 하이브리드 데이터 로더
@@ -94,7 +94,7 @@ export function normalizeMock(masters: MasterWork[], mock: RawMockFile): Concert
       concert_date: c.concert_date,
       run_end_date: c.run_end_date ?? null,
       performers: normalizePerformers(c.performers),
-      poster_url: c.poster_url ?? null,
+      poster_url: secureUrl(c.poster_url ?? null),
       price_info: c.price_info ?? null,
       booking_links: normalizeBookingLinks(c.booking_links),
       programs: [...c.programs]
@@ -128,7 +128,7 @@ export function normalizeSupabase(rows: RawSupabaseConcert[]): Concert[] {
       concert_date: c.concert_date,
       run_end_date: c.run_end_date ?? null,
       performers: normalizePerformers(c.performers),
-      poster_url: c.poster_url ?? null,
+      poster_url: secureUrl(c.poster_url ?? null),
       price_info: c.price_info ?? null,
       booking_links: normalizeBookingLinks(c.booking_links),
       programs: asArray<RawSupabaseProgram>(c.concert_programs)

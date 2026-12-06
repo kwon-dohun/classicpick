@@ -21,7 +21,7 @@ function hash(s: string): number {
 }
 
 /** 실제 포스터가 아닌 자리표시자(placehold.co 등)는 생성 아트로 대체 */
-function isRealPoster(url: string | null): url is string {
+export function isRealPoster(url: string | null): url is string {
   if (!url) return false;
   try {
     const host = new URL(url).hostname;

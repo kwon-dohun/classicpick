@@ -19,7 +19,7 @@ export function isMoodTag(v: string): v is MoodTag {
 
 /** 카드 상단 빛번짐 색 (태그별 포인트 컬러) */
 export const MOOD_ACCENT: Record<MoodTag, string> = {
-  "웅장한": "#c19a4f",
+  "웅장한": "#ff7a59",
   "서정적·감동": "#d4738b",
   "드라마틱·비장한": "#a1294f",
   "경쾌·화려한": "#e8b73f",

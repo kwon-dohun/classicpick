@@ -1,24 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #f7f1e6;
-  --color-paper: #fffcf6;
-  --color-sand: #efe6d4;
-  --color-line: #e3d8c2;
-  --color-ink: #22181b;
-  --color-mute: #74665f;
-  --color-velvet: #6e1b38;
-  --color-velvet-deep: #4a1126;
-  --color-rose: #f4e1e5;
-  --color-brass: #c19a4f;
-  --color-brass-deep: #7d5a1a;
-  --color-stage: #130e18;
-  --color-stage-2: #1e1626;
+  --color-ivory: #f2f4f6;
+  --color-paper: #ffffff;
+  --color-sand: #e9ecef;
+  --color-line: #e5e8eb;
+  --color-ink: #191f28;
+  --color-mute: #6b7684;
+  --color-faint: #8b95a1;
+  --color-velvet: #3b5bff;
+  --color-velvet-deep: #2745e0;
+  --color-rose: #eaefff;
+  --color-brass: #ff7a59;
+  --color-brass-deep: #4e5968;
+  --color-stage: #0f1115;
+  --color-stage-2: #171a21;
 
   --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR",
     "Malgun Gothic", system-ui, sans-serif;
-  --font-numeric: "Cormorant Garamond", "Noto Serif KR", "Iowan Old Style", Georgia, serif;
-  --font-display: "Noto Serif KR", "Nanum Myeongjo", "Apple Myungjo", "Iowan Old Style", "Times New Roman", serif;
+  --font-display: var(--font-sans);
+  --font-numeric: var(--font-sans);
 }
 
 :root {
@@ -32,12 +33,10 @@ html {
 }
 
 body {
-  /* 인쇄물 같은 종이 결: 4% 정도의 아주 옅은 노이즈 */
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .15  0 0 0 .05 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  font-feature-settings: "ss01" 0;
   caret-color: var(--color-velvet);
   accent-color: var(--color-velvet);
-  scrollbar-color: #cdbfa6 transparent;
+  scrollbar-color: #cfd4da transparent;
+  -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
@@ -47,10 +46,25 @@ body {
 
 /* 날짜 숫자: 라이닝 숫자 + 같은 폭 */
 .num-display {
-  font-family: var(--font-numeric);
-  font-variant-numeric: lining-nums tabular-nums;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+.font-display {
+  letter-spacing: -0.025em;
+}
+
+/* 스프링 이징 (CSS linear()): 살짝 넘쳤다가 안착 */
+:root {
+  --spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163 27%, 1.154, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
+  --out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+.press {
+  transition: transform 0.45s var(--spring), background-color 0.2s, opacity 0.2s;
+}
+.press:active {
+  transform: scale(0.96);
+  transition-duration: 0.12s;
 }
 
 button,
@@ -185,7 +199,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(193, 154, 79, 0.25);
+  box-shadow: 0 0 0 4px rgba(59, 91, 255, 0.22);
 }
 .cp-range::-moz-range-thumb {
   width: 14px;
@@ -193,7 +207,7 @@ details > summary::-webkit-details-marker {
   border-radius: 50%;
   border: 0;
   background: var(--color-brass);
-  box-shadow: 0 0 0 4px rgba(193, 154, 79, 0.25);
+  box-shadow: 0 0 0 4px rgba(59, 91, 255, 0.22);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -206,3 +220,38 @@ details > summary::-webkit-details-marker {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- 포스터 피드 ---------- */
+@keyframes fade {
+  from { opacity: 0; }
+}
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+}
+.sheet-backdrop { animation: fade 0.25s ease-out both; }
+.sheet-panel { animation: sheet-up 0.7s var(--spring) both; }
+
+.slide .reveal {
+  opacity: 0;
+  transform: translateY(28px) scale(0.97);
+}
+.slide[data-active="true"] .reveal {
+  opacity: 1;
+  transform: none;
+  transition: transform 0.9s var(--spring), opacity 0.45s ease-out;
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+/* 피드 위에서는 헤더·탭바를 어두운 유리 질감으로 */
+[data-immersive] .app-header { background: transparent; backdrop-filter: none; }
+[data-immersive] .app-header .text-ink { color: #fff; }
+[data-immersive] .tabbar { background: rgba(15, 17, 21, 0.72); border-color: rgba(255, 255, 255, 0.08); }
+[data-immersive] .tabbar a span { color: rgba(255, 255, 255, 0.55); }
+[data-immersive] .tabbar a[aria-current="page"] span { color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  .slide .reveal, .slide[data-active="true"] .reveal { transition: none; opacity: 1; transform: none; }
+  .sheet-panel, .sheet-backdrop, .animate-rise { animation: none; }
+  .press { transition: none; }
+}
+[data-immersive] .app-header .text-velvet { color: #9db0ff; }

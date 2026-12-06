@@ -35,12 +35,12 @@ function Detail({ concert }: { concert: Concert }) {
     .filter((b): b is typeof b & { href: string } => b.href !== null);
 
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-[calc(var(--player-h,0px)+2.5rem)] pt-4">
+    <div className="mx-auto max-w-3xl px-4 pb-[calc(var(--player-h,0px)+6rem)] pt-4">
       <Link href="/" className="inline-flex h-9 items-center gap-1.5 rounded-full pr-3 text-sm font-semibold text-ink/70 hover:text-velvet">
         <ArrowLeft className="h-4 w-4" aria-hidden /> 일정으로
       </Link>
 
-      <section className="animate-rise relative mt-2 overflow-hidden rounded-[28px] bg-gradient-to-br from-velvet-deep via-[#2a0d1b] to-stage p-5 text-ivory sm:p-7">
+      <section className="animate-rise relative mt-2 overflow-hidden rounded-[28px] bg-gradient-to-br from-velvet to-stage p-5 text-ivory sm:p-7">
         <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brass/20 blur-3xl" aria-hidden />
         <div className="relative flex gap-4 sm:gap-6">
           <div className="w-[38%] max-w-[200px] shrink-0">
@@ -59,7 +59,6 @@ function Detail({ concert }: { concert: Concert }) {
 
       <div className="mt-4 flex flex-col gap-2.5 sm:flex-row">
         <ListenAllButton concert={concert} size="lg" className="sm:flex-1" />
-        <FavButton concertId={concert.id} variant="full" />
       </div>
 
       <section className="mt-5 divide-y divide-line/70 rounded-3xl border border-line bg-paper px-4" aria-label="공연 정보">
@@ -116,7 +115,7 @@ function Detail({ concert }: { concert: Concert }) {
                   aria-label={`${b.provider}에서 예매 (새 탭에서 열림)`}
                   className={`flex h-12 w-full items-center justify-between gap-2 rounded-full px-5 text-[15px] font-semibold transition active:scale-[0.98] ${
                     i === 0
-                      ? "bg-brass text-stage shadow-[0_10px_24px_-12px_rgba(125,90,26,0.9)] hover:brightness-105"
+                      ? "bg-velvet text-white hover:bg-velvet-deep"
                       : "border border-line bg-paper text-ink hover:border-velvet/40"
                   }`}
                 >
@@ -153,6 +152,23 @@ function Detail({ concert }: { concert: Concert }) {
           <p className="mt-3 rounded-2xl bg-sand/70 px-4 py-3 text-sm text-mute">연주 프로그램이 아직 공개되지 않았어요.</p>
         )}
       </section>
+
+      {links[0] && (
+        <div className="fixed inset-x-0 bottom-[var(--player-h,0px)] z-40 border-t border-line bg-paper/90 px-4 py-3 backdrop-blur-xl">
+          <div className="mx-auto flex max-w-3xl gap-2.5">
+            <a
+              href={links[0].href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${links[0].provider}에서 예매 (새 탭에서 열림)`}
+              className="press flex h-14 flex-1 items-center justify-center gap-2 rounded-2xl bg-velvet text-base font-bold text-white"
+            >
+              <Ticket className="h-5 w-5" aria-hidden /> {links[0].provider}에서 예매하기
+            </a>
+            <FavButton concertId={concert.id} variant="full" />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

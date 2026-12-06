@@ -1,6 +1,6 @@
 {
-  "name": "클픽 ClassicPick",
-  "short_name": "클픽",
+  "name": "classicpick 클래식 공연",
+  "short_name": "classicpick",
   "description": "듣고 나서 고르는 클래식 공연 — 예술의전당·롯데콘서트홀 일정과 하이라이트 미리듣기",
   "id": "/",
   "start_url": "/",
@@ -8,8 +8,8 @@
   "display": "standalone",
   "orientation": "portrait",
   "lang": "ko",
-  "background_color": "#f7f1e6",
-  "theme_color": "#4a1126",
+  "background_color": "#f2f4f6",
+  "theme_color": "#3b5bff",
   "categories": ["music", "entertainment"],
   "icons": [
     { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },

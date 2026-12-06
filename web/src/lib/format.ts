@@ -178,3 +178,6 @@ export function priceFrom(info: string | null): string | null {
 }
 
 export const MONTH_EN = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
+
+/** KOPIS 포스터 등 http 주소를 https 로 (https 페이지에서 혼합 콘텐츠로 막히지 않게) */
+export const secureUrl = (u: string | null): string | null => (u ? u.replace(/^http:\/\//i, "https://") : null);

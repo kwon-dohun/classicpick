@@ -13,29 +13,24 @@ export const SERIF = "OgSerif";
 export const SANS = "OgSans";
 
 const C = {
-  stage: "#130e18",
-  stage2: "#1e1626",
-  ivory: "#f7f1e6",
-  velvet: "#8a2347",
-  velvetDeep: "#3d0e20",
-  brass: "#c19a4f",
-  brassLight: "#e6c982",
-  mute: "#b9aebf",
+  stage: "#0f1115",
+  stage2: "#171a21",
+  ivory: "#f2f4f6",
+  velvet: "#3b5bff",
+  velvetDeep: "#2745e0",
+  brass: "#ff7a59",
+  brassLight: "#ffffff",
+  mute: "#8b95a1",
 };
 
-const BG = `radial-gradient(900px 520px at 100% 0%, rgba(193,154,79,0.22), rgba(193,154,79,0) 62%), radial-gradient(800px 560px at 0% 100%, rgba(138,35,71,0.45), rgba(138,35,71,0) 60%), linear-gradient(135deg, ${C.stage2}, ${C.stage})`;
+const BG = `radial-gradient(900px 520px at 100% 0%, rgba(255,122,89,0.18), rgba(255,122,89,0) 62%), radial-gradient(800px 560px at 0% 100%, rgba(59,91,255,0.45), rgba(59,91,255,0) 60%), linear-gradient(135deg, ${C.stage2}, ${C.stage})`;
 
 function Mark({ size }: { size: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
       <rect width="512" height="512" rx="116" fill={C.velvet} />
-      <g fill={C.brassLight}>
-        <ellipse cx="190" cy="352" rx="58" ry="42" transform="rotate(-22 190 352)" />
-        <ellipse cx="350" cy="318" rx="58" ry="42" transform="rotate(-22 350 318)" />
-        <rect x="226" y="142" width="22" height="206" rx="4" />
-        <rect x="386" y="108" width="22" height="206" rx="4" />
-        <path d="M226 138 L408 98 L408 150 L226 192 Z" />
-      </g>
+      <path d="M360 190 A110 110 0 1 0 360 322" fill="none" stroke="#fff" strokeWidth="64" strokeLinecap="round" />
+      <circle cx="388" cy="372" r="30" fill={C.brass} />
     </svg>
   );
 }
