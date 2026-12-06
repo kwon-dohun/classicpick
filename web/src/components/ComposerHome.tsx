@@ -75,7 +75,7 @@ export function ComposerHome() {
             {venueShort(next.venue)}
           </p>
         </div>
-        <Link href={`/concerts/${encodeURIComponent(next.id)}`} className="block h-[176px] w-[128px] shrink-0 overflow-hidden rounded-[64px_64px_6px_6px] lg:absolute lg:right-12 lg:top-24 lg:h-[330px] lg:w-[240px] lg:rounded-[120px_120px_8px_8px]" aria-label={`${next.title} 상세`}>
+        <Link href={`/concerts/${encodeURIComponent(next.id)}`} className="block h-[176px] w-[128px] shrink-0 overflow-hidden rounded-[64px_64px_6px_6px] lg:absolute lg:right-12 lg:top-[17rem] lg:h-[330px] lg:w-[240px] lg:rounded-[120px_120px_8px_8px]" aria-label={`${next.title} 상세`}>
           <ArchPoster concert={next} />
         </Link>
       </div>
@@ -102,7 +102,7 @@ export function ComposerHome() {
       )}
 
       {entries.length > 1 && (
-        <div className="mt-12 lg:mt-24">
+        <div className="mt-12 lg:mt-32">
           <Label>Next</Label>
           <div className="mt-2 flex gap-x-6 gap-y-1 overflow-x-auto pb-2 lg:flex-wrap lg:overflow-visible">
             {entries.filter((e) => e.composer.slug !== composer.slug).slice(0, 11).map(({ composer: c }) => (
