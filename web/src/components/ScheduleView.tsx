@@ -7,9 +7,10 @@ import { ConcertRow } from "@/components/ConcertRow";
 import { ScheduleFilterPanel } from "@/components/ScheduleFilterPanel";
 import { DataSourceNote, EmptyState, LoadError, LoadingCards } from "@/components/StateViews";
 import { upcoming } from "@/lib/composerView";
-import { buildHaystack, effectiveDay, effectiveMonthKey, inScope, isOngoing, kindOf, KIND_LABEL, SCOPE_LABEL, SCOPE_ORDER } from "@/lib/filter";
+import { buildHaystack, effectiveMonthKey, inScope, kindOf, KIND_LABEL, SCOPE_LABEL, SCOPE_ORDER } from "@/lib/filter";
 import { MONTH_EN, venueShort } from "@/lib/format";
-import { activeCount, EMPTY_SF, matches, PART_LABEL, presetRange, PRESET_LABEL, type Preset, type SF } from "@/lib/scheduleFilter";
+import { PRICE_LABEL } from "@/lib/price";
+import { activeCount, byPriceAsc, EMPTY_SF, matches, PART_LABEL, presetRange, PRESET_LABEL, SORT_LABEL, type Preset, type SF, type Sort } from "@/lib/scheduleFilter";
 import { useCatalog } from "@/lib/useCatalog";
 import type { Concert } from "@/types/domain";
 
@@ -28,6 +29,7 @@ const shortDate = (s: string) => s.slice(5).replace("-", ".");
 export function ScheduleView() {
   const { catalog, loading, error } = useCatalog();
   const [f, setF] = useState<SF>(EMPTY_SF);
+  const [sort, setSort] = useState<Sort>("date");
   const [panel, setPanel] = useState(false);
   const [limit, setLimit] = useState<Record<string, number>>({});
   const [open, setOpen] = useState<Record<string, boolean>>({});
@@ -51,13 +53,14 @@ export function ScheduleView() {
   const scoped = useMemo(() => all.filter((c) => inScope(c, f.scope)), [all, f.scope]);
   const months = useMemo(() => {
     const m = new Map<string, Concert[]>();
+    if (sort === "priceAsc") return [["price", all.filter((c) => matches(c, f, hay)).sort(byPriceAsc)] as [string, Concert[]]];
     for (const c of all) {
       if (!matches(c, f, hay)) continue;
       const k = effectiveMonthKey(c);
       (m.get(k) ?? m.set(k, []).get(k)!).push(c);
     }
     return [...m.entries()];
-  }, [all, f, hay]);
+  }, [all, f, hay, sort]);
   const flat = months.flatMap(([, l]) => l);
   const selected = flat.find((c) => c.id === sel) ?? flat[0] ?? null;
   const n = activeCount(f);
@@ -71,6 +74,7 @@ export function ScheduleView() {
     ...f.kinds.map((k) => ({ key: `k${k}`, label: KIND_LABEL[k], clear: () => setF({ ...f, kinds: f.kinds.filter((x) => x !== k) }) })),
     ...f.regions.map((r) => ({ key: `r${r}`, label: r, clear: () => setF({ ...f, regions: f.regions.filter((x) => x !== r) }) })),
     ...f.venues.map((v) => ({ key: `v${v}`, label: venueShort(v), clear: () => setF({ ...f, venues: f.venues.filter((x) => x !== v) }) })),
+    ...(f.price ? [{ key: "price", label: PRICE_LABEL[f.price], clear: () => setF({ ...f, price: null }) }] : []),
     ...(f.part ? [{ key: "part", label: PART_LABEL[f.part], clear: () => setF({ ...f, part: null }) }] : []),
   ];
 
@@ -115,6 +119,16 @@ export function ScheduleView() {
         )}
       </div>
 
+      <div className="mt-4 flex items-center justify-between">
+        <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-mute">공연 {flat.length}개</p>
+        <label className="flex items-center gap-1.5 text-[13px] text-mute">
+          정렬
+          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="h-9 rounded-full border border-line bg-white/70 px-3 text-[13px] font-semibold text-ink">
+            {(Object.keys(SORT_LABEL) as Sort[]).map((k) => <option key={k} value={k}>{SORT_LABEL[k]}</option>)}
+          </select>
+        </label>
+      </div>
+
       <div className="lg:grid lg:grid-cols-[456px_minmax(0,1fr)] lg:gap-12">
       <div>
       {loading && <div className="mt-8"><LoadingCards /></div>}
@@ -127,18 +141,19 @@ export function ScheduleView() {
         </div>
       )}
       {months.map(([key, list], mi) => {
+        const byPrice = key === "price";
         const month = Number(key.split(".")[1]);
-        const expanded = open[key] ?? mi === 0;
+        const expanded = byPrice || (open[key] ?? mi === 0);
         const shown = list.slice(0, limit[key] ?? PAGE);
         return (
           <section key={key} className="mt-9">
             {expanded ? (
               <>
-                <h2 className="font-display text-[72px] leading-none tracking-[-0.03em]">{MONTH_FULL[month - 1]}</h2>
+                <h2 className="font-display text-[72px] leading-none tracking-[-0.03em]">{byPrice ? "By price" : MONTH_FULL[month - 1]}</h2>
                 <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.16em] text-mute">{list.length} concerts</p>
                 <ul className="mt-4">
-                  {shown.map((c, i) => (
-                    <ConcertRow key={c.id} concert={c} big={mi === 0 && i === 0} sameDay={i > 0 && !isOngoing(shown[i - 1]) && effectiveDay(shown[i - 1]) === effectiveDay(c)} sub={rowSub(c)} onSelect={() => setSel(c.id)} selected={selected?.id === c.id} />
+                  {shown.map((c) => (
+                    <ConcertRow key={c.id} concert={c} poster sub={rowSub(c)} onSelect={() => setSel(c.id)} selected={selected?.id === c.id} />
                   ))}
                 </ul>
                 {shown.length < list.length && (

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Sheet } from "@/components/Sheet";
 import { KIND_LABEL, KIND_ORDER, kindOf } from "@/lib/filter";
 import { venueShort } from "@/lib/format";
+import { bandOf, PRICE_LABEL, PRICE_ORDER } from "@/lib/price";
 import { activeCount, EMPTY_SF, facetCounts, partsOf, PART_LABEL, presetRange, PRESET_LABEL, type Preset, type SF } from "@/lib/scheduleFilter";
 import type { Concert } from "@/types/domain";
 
@@ -47,6 +48,7 @@ export function ScheduleFilterPanel({ open, onClose, f, onChange, scoped, hay, r
   const venues = vTerm ? venueAll.filter((v) => v.toLowerCase().includes(vTerm)) : moreVenues ? venueAll : venueAll.slice(0, 10);
   const kindN = facetCounts(scoped, f, hay, "kinds", (c) => [kindOf(c)]);
   const partN = facetCounts(scoped, f, hay, "part", (c) => partsOf(c));
+  const priceN = facetCounts(scoped, f, hay, "price", (c) => { const b = bandOf(c.price_info); return b ? [b] : []; });
   const todayRange = (p: Preset) => presetRange(p);
 
   return (
@@ -62,6 +64,14 @@ export function ScheduleFilterPanel({ open, onClose, f, onChange, scoped, hay, r
           <input type="date" aria-label="시작일" value={f.from ?? ""} onChange={(e) => set({ from: e.target.value || null })} className="h-11 min-w-0 flex-1 rounded-xl bg-white/70 px-3 ring-1 ring-line" />
           <span aria-hidden>~</span>
           <input type="date" aria-label="종료일" value={f.to ?? ""} min={f.from ?? undefined} onChange={(e) => set({ to: e.target.value || null })} className="h-11 min-w-0 flex-1 rounded-xl bg-white/70 px-3 ring-1 ring-line" />
+        </div>
+      </Section>
+
+      <Section title="가격">
+        <div className="flex flex-wrap gap-2">
+          {PRICE_ORDER.map((b) => (
+            <Chip key={b} on={f.price === b} onClick={() => set({ price: f.price === b ? null : b })}>{PRICE_LABEL[b]} <Count n={priceN.get(b) ?? 0} /></Chip>
+          ))}
         </div>
       </Section>
 

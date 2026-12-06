@@ -1,5 +1,6 @@
 import { buildHaystack, effectiveDay, inScope, isOngoing, kindOf, matchesQuery, type Kind, type Scope } from "@/lib/filter";
 import { dayNumber, kstParts } from "@/lib/format";
+import { bandOf, priceRange, type PriceBand } from "@/lib/price";
 import type { Concert } from "@/types/domain";
 
 /** 일정 화면 필터 (여러 개 동시 선택). 값이 비어 있으면 그 조건은 없는 것 */
@@ -14,11 +15,14 @@ export interface SF {
   venues: string[];
   kinds: Kind[];
   part: DayPart | null;
+  price: PriceBand | null;
 }
-export const EMPTY_SF: SF = { scope: "major", query: "", from: null, to: null, regions: [], venues: [], kinds: [], part: null };
+export type Sort = "date" | "priceAsc";
+export const SORT_LABEL: Record<Sort, string> = { date: "날짜순", priceAsc: "가격 낮은순" };
+export const EMPTY_SF: SF = { scope: "major", query: "", from: null, to: null, regions: [], venues: [], kinds: [], part: null, price: null };
 export const PART_LABEL: Record<DayPart, string> = { day: "낮 (17시 전)", eve: "저녁 (17시 이후)" };
 
-export type Facet = "date" | "regions" | "venues" | "kinds" | "part";
+export type Facet = "date" | "regions" | "venues" | "kinds" | "part" | "price";
 
 const num = (s: string) => {
   const [y, m, d] = s.split("-").map(Number);
@@ -47,6 +51,7 @@ export function matches(c: Concert, f: SF, hay: Map<string, string>, skip?: Face
   if (skip !== "venues" && f.venues.length && !f.venues.includes(c.venue)) return false;
   if (skip !== "kinds" && f.kinds.length && !f.kinds.includes(kindOf(c))) return false;
   if (skip !== "part" && f.part && !partsOf(c).includes(f.part)) return false;
+  if (skip !== "price" && f.price && bandOf(c.price_info) !== f.price) return false;
   if (f.query.trim() && !matchesQuery(hay.get(c.id) ?? buildHaystack(c), f.query)) return false;
   return true;
 }
@@ -59,7 +64,7 @@ export function facetCounts(cs: Concert[], f: SF, hay: Map<string, string>, face
 }
 
 export const activeCount = (f: SF): number =>
-  (f.from || f.to ? 1 : 0) + f.regions.length + f.venues.length + f.kinds.length + (f.part ? 1 : 0);
+  (f.from || f.to ? 1 : 0) + f.regions.length + f.venues.length + f.kinds.length + (f.part ? 1 : 0) + (f.price ? 1 : 0);
 
 export function dateStr(offsetDays: number): string {
   const p = kstParts(new Date(Date.now() + offsetDays * 86_400_000));
@@ -77,3 +82,6 @@ export function presetRange(p: Preset): [string, string] {
   if (dow === 0) return [dateStr(6), dateStr(7)]; // 일요일엔 다음 주말
   return [dateStr(6 - dow), dateStr(7 - dow)];
 }
+
+/** 가격 낮은순 (가격을 모르는 공연은 맨 뒤) */
+export const byPriceAsc = (a: Concert, b: Concert): number => (priceRange(a.price_info)?.min ?? Infinity) - (priceRange(b.price_info)?.min ?? Infinity);
