@@ -50136,6 +50136,10 @@
     {
      "provider": "예스24",
      "url": "https://ticket.yes24.com/Perf/61367"
+    },
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1792359"
     }
    ],
    "composers": [
@@ -53033,6 +53037,10 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016238"
+    },
+    {
+     "provider": "금호아트홀(금호아시아나문화재단)",
+     "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25823"
     }
    ],
    "composers": [
@@ -54236,6 +54244,10 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016233"
+    },
+    {
+     "provider": "금호아트홀(금호아시아나문화재단)",
+     "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25669"
     }
    ],
    "composers": [
@@ -57008,139 +57020,6 @@
     {
      "order_index": 4,
      "raw_title": "루트비히 판 베토벤: 플루트와 피아노를 위한 6개의 민요에 의한 변주곡, Op.105",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306910",
-   "title": "아름다운 목요일 베토벤의 시간, 조성현 Flute & 손열음 Piano Ⅱ",
-   "venue": "금호아트홀 연세",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2027-09-02T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "조성현",
-     "role": null
-    },
-    {
-     "name": "손열음",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306910_261118_175349.gif",
-   "price_info": "전석 50,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67135"
-    },
-    {
-     "provider": "금호아트홀(금호아시아나문화재단)",
-     "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=26004"
-    },
-    {
-     "provider": "놀유니버스",
-     "url": "https://nol.yanolja.com/ticket/products/26016353"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "mozart",
-    "schubert"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "루트비히 판 베토벤: 두 대의 플루트를 위한 이중주 G장조, WoO 26",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "루트비히 판 베토벤: 플루트와 피아노를 위한 세레나데 D장조, Op.41",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "루트비히 판 베토벤: 피아노, 플루트와 바순을 위한 삼중주 G장조, WoO 37",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "루트비히 판 베토벤: 플루트와 피아노를 위한 6개의 민요에 의한 변주곡, Op.105",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "베토벤: 10개의 민요에 의한 변주곡, Op.107 중 1, 2악장",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "베토벤: 모차르트의 '연인이드 아내'에 의한 변주곡, Op.66",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "베토벤: 10개의 민요에 의한 변주곡, Op.107 중 3, 4, 5악장",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "베토벤: ‘내 마음엔 더 느껴지지 않네’에 의한 변주곡, Op.4",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "베토벤: 10개의 민요에 의한 변주곡, Op.107 중 6, 7악장",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "슈베르트: ‘시든 꽃’ 주제에 의한 변주곡 e단조, D.802",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "베토벤: 10개의 민요에 의한 변주곡, Op.107 중 8, 9악장",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 12,
-     "raw_title": "쿨라우: ‘여름의 마지막 장미’ 주제에 의한 변주곡, Op.105",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 13,
-     "raw_title": "베토벤: 10개의 민요에 의한 변주곡, Op.107 중 10악장",
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
