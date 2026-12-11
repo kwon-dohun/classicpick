@@ -1,55 +1,6 @@
 {
  "concerts": [
   {
-   "kopis_id": "PF248820",
-   "title": "우리가 사랑한 한국 영화 OST 콘서트 [대구]",
-   "venue": "스테이지엠 STAGE M",
-   "region": "대구",
-   "is_major_hall": false,
-   "concert_date": "2024-11-09T19:00:00+09:00",
-   "run_end_date": "2026-12-10",
-   "performers": [
-    {
-     "name": "이상준",
-     "role": null
-    },
-    {
-     "name": "권수진",
-     "role": null
-    },
-    {
-     "name": "김보경",
-     "role": null
-    },
-    {
-     "name": "박민혜",
-     "role": null
-    },
-    {
-     "name": "박현우",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF248820_241223_114124.jpg",
-   "price_info": "전석 33,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26000744"
-    },
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/51830"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1226966"
-    }
-   ],
-   "composers": [],
-   "programs": []
-  },
-  {
    "kopis_id": "PF256370",
    "title": "스테이지 M 신년 음악회: 캔들데이 콘서트 [대구]",
    "venue": "스테이지엠 STAGE M",
@@ -1152,2745 +1103,6 @@
      "match_method": null
     }
    ]
-  },
-  {
-   "kopis_id": "PF305955",
-   "title": "대전시립교향악단 디스커버리 시리즈 7, 크리스마스 in New York",
-   "venue": "대전예술의전당 앙상블홀",
-   "region": "대전",
-   "is_major_hall": true,
-   "concert_date": "2026-12-09T19:30:00+09:00",
-   "run_end_date": "2026-12-10",
-   "performers": [
-    {
-     "name": "박근태",
-     "role": null
-    },
-    {
-     "name": "손정범",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305955_261127_163610.gif",
-   "price_info": "전석 10,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016143"
-    },
-    {
-     "provider": "대전시립예술단",
-     "url": "https://dpo.artdj.kr/dpo/?a_idx=01_01_01&bo=perform&mo=v&d_no=3601"
-    }
-   ],
-   "composers": [
-    "gershwin",
-    "bach"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "거슈윈 _ 「걸 크레이지」 서곡",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "G. Gershwin _ Overture to 「Girl Crazy」",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "거슈윈 _ 프롬나드 워킹 더 도그",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "G. Gershwin _ Promenade (Walking the Dog)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "거슈윈 _ 오페라 「포기와 베스」 중 “서머타임”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "G. Gershwin _ “Summertime” from the Opera 「Porgy and Bess」",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "거슈윈 _ 랩소디 인 블루 / 피아노 _ 손정범",
-     "work_slug": "gershwin-rhapsody-in-blue",
-     "match_confidence": 0.99,
-     "match_method": "contains"
-    },
-    {
-     "order_index": 8,
-     "raw_title": "G. Gershwin _ Rhapsody in Blue",
-     "work_slug": "gershwin-rhapsody-in-blue",
-     "match_confidence": 0.99,
-     "match_method": "contains"
-    },
-    {
-     "order_index": 9,
-     "raw_title": "바버 _ 바흐 주제에 의한 변용",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "S. Barber _ Mutations from Bach",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "앤더슨 _ 왈츠 추는 고양이",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF300061",
-   "title": "한화생명과 함께하는 예술의전당 11시 콘서트 (12월)",
-   "venue": "예술의전당 [서울] 콘서트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T11:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "이해",
-     "role": null
-    },
-    {
-     "name": "임현재",
-     "role": null
-    },
-    {
-     "name": "김민지",
-     "role": null
-    },
-    {
-     "name": "강석우",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF300061_260903_134430.gif",
-   "price_info": "일반석 30,000원, 3층석 15,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011674"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/59995"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "tchaikovsky"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "차이콥스키: 환상 서곡 '로미오와 줄리엣' b단조 TH 42",
-     "work_slug": "tchaikovsky-romeo-and-juliet",
-     "match_confidence": 0.99,
-     "match_method": "contains"
-    },
-    {
-     "order_index": 2,
-     "raw_title": "코른골트: 바이올린 협주곡 D장조 Op.35",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "차이콥스키: 로코코 주제에 의한 변주곡 A장조 Op.33",
-     "work_slug": "tchaikovsky-rococo-variations",
-     "match_confidence": 0.99,
-     "match_method": "opus"
-    },
-    {
-     "order_index": 4,
-     "raw_title": "베토벤: 교향곡 제7번 A장조 Op.92 제2,4악장",
-     "work_slug": "beethoven-symphony-7",
-     "match_confidence": 0.99,
-     "match_method": "opus"
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308351",
-   "title": "김정옥 교수 영산 그랜드홀 개관 기념 콘서트",
-   "venue": "건국대학교 새천년관 영산 그랜드홀(구. 대공연장",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T16:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "윤지인",
-     "role": null
-    },
-    {
-     "name": "박상민",
-     "role": null
-    },
-    {
-     "name": "유건우",
-     "role": null
-    },
-    {
-     "name": "신영일",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308351_261207_142037.jpg",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67498"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "mozart",
-    "schumann",
-    "brahms",
-    "bizet",
-    "j-strauss"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "요한 슈트라우스 2세: 박쥐 서곡 Die Fledermaus - Ouvertüre",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "조르주 비제: 카르멘 中 투우사의 노래 Votre toast, je peux vous le rendre (Air du toréador)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "로베르트 슈만: 헌정 Widmung, Op. 25 No. 1",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "요하네스 브람스: 헝가리 무곡 제 5 번 Ungarischer Tanz Nr. 5",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "실베스터 르베이: 모차르트 中 황금별 Gold von den Sternen - Mozart!",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "실베스터 르베이: 엘리자벳 中 나는 나만의 것 Ich gehör nur mir - Elisabeth",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "루트비히 판 베토벤: 그대를 사랑해 Ich liebe dich, WoO 123",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "미치 리: 맨 오브 라만차 中 이룰 수 없는 꿈 The Impossible Dream - Man of La Mancha",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "데이비드 포스터 · 캐럴 베이어 세이거: 기도 The Prayer",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "요한 슈트라우스 2세: 트리치 트라치 폴카 Tritsch-Tratsch-Polka, Op. 214",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "홍서범: 불놀이야",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308201",
-   "title": "제12회 구미왕산초등학교 학생오케스트라 정기연주회",
-   "venue": "구미시문화예술회관 대공연장",
-   "region": "경북",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김수관",
-     "role": null
-    },
-    {
-     "name": "백준원",
-     "role": null
-    },
-    {
-     "name": "문소희",
-     "role": null
-    },
-    {
-     "name": "피재권",
-     "role": null
-    },
-    {
-     "name": "박한별",
-     "role": null
-    },
-    {
-     "name": "임수빈",
-     "role": null
-    },
-    {
-     "name": "이하윤",
-     "role": null
-    },
-    {
-     "name": "윤은채",
-     "role": null
-    },
-    {
-     "name": "김주은",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308201_261204_132345.jpg",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67404"
-    }
-   ],
-   "composers": [],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF308134",
-   "title": "테너 김동현 독창회",
-   "venue": "대학로 이음센터 한국장애인문화예술원",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김동현",
-     "role": null
-    },
-    {
-     "name": "김예리",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308134_261203_141712.gif",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017232"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "r-strauss",
-    "puccini",
-    "faure"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "L. van Beethoven (1770-1827)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Ich liebe dich / 너를 사랑해",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Adelaide / 아데라이데",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Rencontre / 만남",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Apres un reve / 꿈을 꾼 후에",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "R. Strauss (1864-1949)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "Allerseelen / 위령절",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "Breit uber mein Haupt / 나의 머리 위로",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "Cacilie / 체칠리에",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "L'alba separa dalla luce l'ombra / 새벽은 빛과 어둠을 나누고",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "Che gelida manina / 당신의 차가운 손을",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307784",
-   "title": "원 스트링 앙상블 프리뷰 콘서트",
-   "venue": "로데아트센터 콘서트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "이은미",
-     "role": null
-    },
-    {
-     "name": "심승엽",
-     "role": null
-    },
-    {
-     "name": "한상욱",
-     "role": null
-    },
-    {
-     "name": "이은용",
-     "role": null
-    },
-    {
-     "name": "전지원",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307784_261130_140858.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016197"
-    }
-   ],
-   "composers": [
-    "mendelssohn"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "F. Mendelssohn: String Symphony No. 2 in D Major",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "김인규: 세 대의 바이올린을 위한 협주곡 “푸른 새 II”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "F. Mendelssohn: Double Concerto in d minor for Violin, Piano and String Orchestra",
-     "work_slug": "mendelssohn-violin-concerto",
-     "match_confidence": 0.99,
-     "match_method": "contains"
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306210",
-   "title": "제45회 대한민국 작곡상 연주회",
-   "venue": "일신홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "최재혁",
-     "role": null
-    },
-    {
-     "name": "성하진",
-     "role": null
-    },
-    {
-     "name": "남정훈",
-     "role": null
-    },
-    {
-     "name": "김종우",
-     "role": null
-    },
-    {
-     "name": "홍성지",
-     "role": null
-    },
-    {
-     "name": "조윤제",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306210_261112_112317.png",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1743105"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "최재혁: Supernova",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "성하진: Lumière entre Portail(문 사이의 빛)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "남정훈: Nicht nichts Besonderes",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "김종우: \"SAMMUL(三物)NORI\" for Piano Trio",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "홍성지: Estavrosan(에스타브로산)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "조윤제: For All We Took",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308457",
-   "title": "제3회 서울위드콰이어 정기연주회",
-   "venue": "꿈의숲아트센터 콘서트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "유병철",
-     "role": null
-    },
-    {
-     "name": "조은아",
-     "role": null
-    },
-    {
-     "name": "홍복희",
-     "role": null
-    },
-    {
-     "name": "조유진",
-     "role": null
-    },
-    {
-     "name": "이동연",
-     "role": null
-    },
-    {
-     "name": "서경미",
-     "role": null
-    },
-    {
-     "name": "김소율",
-     "role": null
-    },
-    {
-     "name": "김소정",
-     "role": null
-    },
-    {
-     "name": "구민회",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308457_261208_111955.png",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "세종문화회관",
-     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37908&menuNo=1200007"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "음악은 때로는 어린 시절의 추억이 되고, 때로는 지친 마음을 어루만지는 위로가 됩니다. '음악은 항상 네 곁에'를 시작으로 '섬집아기'의 순수하고 아련한 정서, '라데츠키 행진곡'의 경쾌하고 힘찬 에너지까지 다채로운 음악의 매력을 전합니다. 특별 게스트의 오보에 연주와 함께 첫 번째 무대를 따뜻하게 열어갑니다.",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308379",
-   "title": "대한민국 해군군악대 창설 80주년 기념 연주회",
-   "venue": "롯데콘서트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김인기",
-     "role": null
-    },
-    {
-     "name": "박다은",
-     "role": null
-    },
-    {
-     "name": "정재민",
-     "role": null
-    },
-    {
-     "name": "서지훈",
-     "role": null
-    },
-    {
-     "name": "노두호",
-     "role": null
-    },
-    {
-     "name": "남관모",
-     "role": null
-    },
-    {
-     "name": "곽재호",
-     "role": null
-    },
-    {
-     "name": "이동곤",
-     "role": null
-    },
-    {
-     "name": "설용빈",
-     "role": null
-    },
-    {
-     "name": "허지행",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308379_261207_152036.png",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "롯데콘서트홀",
-     "url": "https://www.lotteconcerthall.com/product/performance/261316"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "김인기: Blue Fanfare",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "박다은: 청천에 별은 많고",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "B. E. Kopetz: Flourishes and Variants",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Itaru Sakai: The Seventh Night of July",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "정재민: November 11",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Nigel Hess: East Coast Pictures",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308250",
-   "title": "유키 구라모토 콘서트: Peacefully [고창]",
-   "venue": "고창문화의전당 공연장",
-   "region": "전북",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "유키 구라모토",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308250_261204_154021.jpg",
-   "price_info": "전석 10,000원",
-   "booking_links": [
-    {
-     "provider": "고창문화의전당",
-     "url": "http://ticket.gcac.kr/?p_idx=227"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "유키 구라모토: Lake Louise",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "유키 구라모토: Romance",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308106",
-   "title": "오페라 갈라콘서트 (겨울) : 마술피리",
-   "venue": "부산콘서트홀",
-   "region": "부산",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김광현",
-     "role": null
-    },
-    {
-     "name": "김진훈",
-     "role": null
-    },
-    {
-     "name": "이지헌",
-     "role": null
-    },
-    {
-     "name": "강주희",
-     "role": null
-    },
-    {
-     "name": "정제학",
-     "role": null
-    },
-    {
-     "name": "곽유정",
-     "role": null
-    },
-    {
-     "name": "나규보",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308106_261203_130421.png",
-   "price_info": "전석 1,000원",
-   "booking_links": [
-    {
-     "provider": "부산콘서트홀",
-     "url": "https://classicbusan.busan.go.kr/product/performance/253365"
-    }
-   ],
-   "composers": [
-    "mozart"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "W.A. Mozart: Overture (서곡)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "W.A. Mozart: Zu Hilfe! Zu Hilfe! (살려 줘! 살려 줘!)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "W.A. Mozart: Der Vogelfänger bin ich ja (아, 나는야 새잡는 새잡이!)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "W.A. Mozart: Dies Bildnis ist bezaubernd schön (우아한 자태여)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "W.A. Mozart: O zittre nicht, mein lieber Sohn (두려워 마라 젊은이여!)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "W.A. Mozart: Du feines Täubchen, nur herein! (작은 새여 어서 오라!)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "W.A. Mozart: Bei Männern, welche Liebe fühlen (사랑을 아는 남자는)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "W.A. Mozart: Finale of Act 1 | Wie stark ist nicht dein Zauberton (1막 피날레 | 이 길을 따라서)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "W.A. Mozart: Wie? Wie? Wie? (어째서? 이런 곳에 있느냐?)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "W.A. Mozart: Alles fühlt der Liebe Freuden (누구라도 즐겁게)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "W.A. Mozart: Der Hölle Rache kocht in meinem Herzen (지옥의 복수심이 내 마음에 끓어오르고)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 12,
-     "raw_title": "W.A. Mozart: In diesen heil'gen Hallen (이 성스러운 궁전은)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 13,
-     "raw_title": "W.A. Mozart: Ach, ich fühl's, es ist verschwunden (아, 나의 모든 행복은)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 14,
-     "raw_title": "W.A. Mozart: Ein Mädchen oder Weibchen (애인이나 마누라가 이 파파게노에게)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 15,
-     "raw_title": "W.A. Mozart: Finale of Act 2 | Tamino, mein, o welch ein Glück! (2막 피날레 | 머지않아 날이 밝으면)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307562",
-   "title": "송효정 피아노 독주회: Fantasy: 환상, 그 너머 [대구]",
-   "venue": "수성아트피아 소극장 (소공연장",
-   "region": "대구",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "송효정",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307562_261126_150400.jpg",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67264"
-    }
-   ],
-   "composers": [
-    "mozart",
-    "schubert",
-    "schumann"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Robert Schumann: Fantasiestücke, Op. 12",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Alexander Scriabin: Fantasie in b minor, Op. 28",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Wolfgang Amadeus Mozart: Fantasia in c minor, K. 475",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Franz Schubert: Fantasie in C Major, D. 760 “Wanderer Fantasy”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307327",
-   "title": "윤수진 피아노 리사이틀 [대구]",
-   "venue": "대구콘서트하우스 챔버홀 (소공연장",
-   "region": "대구",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "윤수진",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307327_261124_124802.jpg",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67223"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1784191"
-    }
-   ],
-   "composers": [
-    "haydn",
-    "franck",
-    "ravel",
-    "scarlatti"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Domenico Scarlatti: Keyboard Sonata in A Major, K. 322",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Franz Joseph Haydn: Piano Sonata No.31 in A-flat Major, Hob. XVI 46",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Maurice Ravel: Menuet sur le nom d' Haydn",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "César Franck: Prélude, Choral et Fugue, FWV 21",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Nikolai Kapustin: Variations, Op. 41",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307312",
-   "title": "서리풀 송년음악회: Eve of New Beginnings",
-   "venue": "반포심산아트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "배종훈",
-     "role": null
-    },
-    {
-     "name": "윤염광",
-     "role": null
-    },
-    {
-     "name": "이지영",
-     "role": null
-    },
-    {
-     "name": "정민지",
-     "role": null
-    },
-    {
-     "name": "이신행",
-     "role": null
-    },
-    {
-     "name": "허철",
-     "role": null
-    },
-    {
-     "name": "안명주",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307312_261124_110948.gif",
-   "price_info": "R석 20,000원, S석 15,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016844"
-    }
-   ],
-   "composers": [],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF307238",
-   "title": "제2회 인터메조 앙상블 정기연주회: 바이올린으로 그리는 음악여행 Ⅰ. 18세기 유럽의 바로크 음악",
-   "venue": "비원뮤직홀 콘서트홀",
-   "region": "대구",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "한경진",
-     "role": null
-    },
-    {
-     "name": "홍세영",
-     "role": null
-    },
-    {
-     "name": "하은비",
-     "role": null
-    },
-    {
-     "name": "장령은",
-     "role": null
-    },
-    {
-     "name": "정수현",
-     "role": null
-    },
-    {
-     "name": "장지은",
-     "role": null
-    },
-    {
-     "name": "최혜지",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307238_261123_152402.jpg",
-   "price_info": "전석 10,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67044"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1779501"
-    }
-   ],
-   "composers": [
-    "vivaldi",
-    "telemann"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "A. Vivaldi: Trio Sonata in E-flat Major, Op. 1 No. 7, RV 65",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "J.-M. Leclair: Sonata for Two Violins in e minor, Op. 3 No. 5",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "G. Ph. Telemann: Suite for Two Violins in D Major, \"Gulliver's Travels\", TWV 40:108",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "G. Ph. Telemann: Concerto for Four Violins No. 1 in G Major, TWV 40:201",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "J.-M. Leclair: Sonata for Two Violins in B-flat Major, Op. 12 No. 6",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "A. Vivaldi: Trio Sonata in d minor, Op. 1 No. 12, RV 63 \"La Follia\"",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307185",
-   "title": "유다윤 & 유성호 듀오 콘서트",
-   "venue": "예술의전당 [서울] IBK챔버홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "유다윤",
-     "role": null
-    },
-    {
-     "name": "유성호",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307185_261123_132019.gif",
-   "price_info": "R석 50,000원, S석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016859"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "F. Poulenc Sonata for Violin and Piano, FP119 (1942~1943)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "N. Kapustin Violin Sonata, Op.70 (1992)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "E. W. Korngold Violin Sonata, Op.6 (1912~1913)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "II. Scherzo: Allegretto amabile",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "III. Finle: Allegro molto e con fuoco",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF307028",
-   "title": "장문영 바이올린 독주회: 모차르트 소나타 전곡 시리즈 Ⅰ",
-   "venue": "예술의전당 [서울] 인춘아트홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "장문영",
-     "role": null
-    },
-    {
-     "name": "김다영",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF307028_261120_101319.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016557"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/61292"
-    }
-   ],
-   "composers": [
-    "mozart"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "W. A. Mozart: Violin Sonata No. 22 in A Major, K. 305 (I. Allegro di molto | II. Tempo con variazioni. Andante grazioso)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "W. A. Mozart: Violin Sonata No. 20 in C Major, K. 303 (I. Adagio - Allegro molto - Adagio - Allegro molto | II. Tempo di menuetto)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "W. A. Mozart: Violin Sonata No. 24 in F Major, K. 376 (I. Allegro | II. Andante | III. Rondo. Allegretto grazioso)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "W. A. Mozart: Violin Sonata No. 23 in D Major, K. 306 (I. Allegro con spirito | II. Andante cantabile | III. Allegretto)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306971",
-   "title": "제37회 의정부시립합창단 정기연주회: 겨울의 노래, 희망의 하모니",
-   "venue": "의정부예술의전당 대극장",
-   "region": "경기",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "권동현",
-     "role": null
-    },
-    {
-     "name": "주자영",
-     "role": null
-    },
-    {
-     "name": "이은혜",
-     "role": null
-    },
-    {
-     "name": "유근희",
-     "role": null
-    },
-    {
-     "name": "김승연",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306971_261119_134318.gif",
-   "price_info": "전석무료",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016829"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "schubert",
-    "handel"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "김효근: 눈",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "이수인: 고향의 노래",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Ola Gjeilo: Northern Lights",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Ola Gjeilo: Tundra",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Stephan Koncz: Waltzing Matilda",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "F.P.Schubert: Erstarrung",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "F.P.Schubert: Der Lindenbaum",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "F.P.Schubert: Der stürmische Morgen",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "G.F.Handel: And the Glory of the Lord",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "G.F.Handel: For unto us a Child is born",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "Leroy Anderson: The Typewriter",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 12,
-     "raw_title": "L.v.Beethoven: 교향곡 9번 '합창' 4악장 중 '환희의 송가'",
-     "work_slug": "beethoven-symphony-9",
-     "match_confidence": 0.99,
-     "match_method": "contains"
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306786",
-   "title": "프랑스 예술가곡 시리즈 1. Une Soiree chez Berlioz, Le spectre de la rose: 장미의 정령",
-   "venue": "세라믹팔레스홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "유희정",
-     "role": null
-    },
-    {
-     "name": "김은경",
-     "role": null
-    },
-    {
-     "name": "이미란",
-     "role": null
-    },
-    {
-     "name": "황현희",
-     "role": null
-    },
-    {
-     "name": "송진섭",
-     "role": null
-    },
-    {
-     "name": "임창한",
-     "role": null
-    },
-    {
-     "name": "홍청의",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306786_261118_113054.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015960"
-    }
-   ],
-   "composers": [
-    "berlioz"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "J. P. E. Martini: Plaisir d'amour",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Hector Berlioz: Élégie en prose",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 1. Villanelle",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 2. Le spectre de la rose",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 3. Sur les lagunes",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 4. Absence",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 5. Au cimetière",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "Hector Berlioz: Les nuits d'été: 6. L'île inconnue",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "Hector Berlioz: La captive",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "Hector Berlioz: Nocturne à deux voix",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "Hector Berlioz: Prière du matin",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 12,
-     "raw_title": "Hector Berlioz: Zaïde, boléro",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 13,
-     "raw_title": "Hector Berlioz: Le Trébuchet",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 14,
-     "raw_title": "E. Chabrier: España!",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306716",
-   "title": "제208회 원주시립교향악단 정기연주회 [원주]",
-   "venue": "원주백운아트홀",
-   "region": "강원",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "서선영",
-     "role": null
-    },
-    {
-     "name": "정수연",
-     "role": null
-    },
-    {
-     "name": "김정훈",
-     "role": null
-    },
-    {
-     "name": "전태현",
-     "role": null
-    },
-    {
-     "name": "정주영",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306716_261117_142212.jpg",
-   "price_info": "전석 10,000원",
-   "booking_links": [
-    {
-     "provider": "원주시청",
-     "url": "http://wonju.moonhwain.kr/rsvc/rsv_pm.html?b_id=wonju&p_idx=282"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "schumann"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "R. Schumann: Widmung",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "L.v.Beethoven: Symphony No.9 in d minor, Op.125",
-     "work_slug": "beethoven-symphony-9",
-     "match_confidence": 0.99,
-     "match_method": "opus"
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306470",
-   "title": "제12회 파이데이아합창단 정기연주회: 숲",
-   "venue": "광림아트센터 장천홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김호재",
-     "role": null
-    },
-    {
-     "name": "장희원",
-     "role": null
-    },
-    {
-     "name": "심사무엘",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306470_261116_114619.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016410"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/60971"
-    }
-   ],
-   "composers": [],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF306449",
-   "title": "Heritage Series; The Masters, 피아니스트 김대진",
-   "venue": "신영체임버홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김대진",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306449_261116_104105.gif",
-   "price_info": "전석 40,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016119"
-    }
-   ],
-   "composers": [
-    "brahms"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "JOHANNES BRAHMS: 3 Intermezzi, Op. 117 (No. 1 in E-flat Major, No. 2 in b-flat minor, No. 3 in c-sharp minor)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306404",
-   "title": "전혜원 피아노 독주회",
-   "venue": "세종문화회관 세종체임버홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "전혜원",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306404_261113_154216.png",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004882"
-    },
-    {
-     "provider": "세종문화회관",
-     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37876&menuNo=200320"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "liszt",
-    "bach"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "J. S. Bach",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Toccata in E minor, BWV 914",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "L. v. Beethoven",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Piano Sonata No. 27 in e minor, Op. 90",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "F. Liszt",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Années de pèlerinage, Deuxième Année: Italie",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306227",
-   "title": "제86회 고양시립합창단 정기연주회",
-   "venue": "고양아람누리 아람음악당",
-   "region": "경기",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김종현",
-     "role": null
-    },
-    {
-     "name": "서용규",
-     "role": null
-    },
-    {
-     "name": "류인기",
-     "role": null
-    },
-    {
-     "name": "한훈식",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306227_261117_182127.jpg",
-   "price_info": "전석 5,000원",
-   "booking_links": [
-    {
-     "provider": "고양아람누리(고양문화재단)",
-     "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008532"
-    }
-   ],
-   "composers": [],
-   "programs": []
-  },
-  {
-   "kopis_id": "PF306196",
-   "title": "MADLINE in CONCERT 정지와 행진 사이 [대구]",
-   "venue": "대구콘서트하우스 그랜드홀 (대공연장",
-   "region": "대구",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "조영진",
-     "role": null
-    },
-    {
-     "name": "임채원",
-     "role": null
-    },
-    {
-     "name": "안가연",
-     "role": null
-    },
-    {
-     "name": "김지안",
-     "role": null
-    },
-    {
-     "name": "윤혜영",
-     "role": null
-    },
-    {
-     "name": "현승혜",
-     "role": null
-    },
-    {
-     "name": "황현",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306196_261112_105658.png",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/66888"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1777078"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Festive Overture 축제 서곡",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Bohemian Rhapsody 보헤미안 랩소디",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306151",
-   "title": "이석중 바이올린 독주회",
-   "venue": "예술의전당 [서울] 리사이틀홀",
-   "region": "서울",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "이석중",
-     "role": null
-    },
-    {
-     "name": "김용진",
-     "role": null
-    },
-    {
-     "name": "김정수",
-     "role": null
-    },
-    {
-     "name": "오현",
-     "role": null
-    },
-    {
-     "name": "나승준",
-     "role": null
-    },
-    {
-     "name": "이희명",
-     "role": null
-    },
-    {
-     "name": "진덕",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306151_261111_155132.gif",
-   "price_info": "전석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016048"
-    }
-   ],
-   "composers": [
-    "vivaldi"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Love Song, Op. 7, No.1",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Antonio Vivaldi",
-     "work_slug": "vivaldi-four-seasons",
-     "match_confidence": 0.878,
-     "match_method": "subset"
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Concerto Op.8 'The Four Seasons'",
-     "work_slug": "vivaldi-four-seasons",
-     "match_confidence": 0.85,
-     "match_method": "contains"
-    },
-    {
-     "order_index": 4,
-     "raw_title": "Concerto No. 1 in E Major, Op. 8, RV 269, “Spring”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Concerto No. 2 in G Minor, Op. 8, RV 315, “Summer”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Concerto No. 3 in F Major, Op. 8, RV 293, “Autumn”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "Concerto No. 4 in F Minor, Op. 8, RV 297, “Winter”",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF306104",
-   "title": "제199회 인천시립합창단 정기연주회",
-   "venue": "아트센터 인천 콘서트홀",
-   "region": "인천",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "윤의중",
-     "role": null
-    },
-    {
-     "name": "이미영",
-     "role": null
-    },
-    {
-     "name": "최하정",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF306104_261111_141745.png",
-   "price_info": "R석 30,000원, S석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016383"
-    },
-    {
-     "provider": "엔티켓",
-     "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4498"
-    },
-    {
-     "provider": "인천문화예술회관",
-     "url": "https://www.incheon.go.kr/art/ART010101/view?resveProgrmSeCode=C&resveGroupSn=5&progrmSn=11040"
-    }
-   ],
-   "composers": [
-    "bach"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "J. S. Bach: Magnificat in D major, BWV 243",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "arr. J. Rathbone: White Christmas",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "arr. M. Hayes: Let it Snow!",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "arr. 이연희: Thank You for the Music",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "조혜명: 새로운 길",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "arr. 지혜정: 캐롤 메들리",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF305964",
-   "title": "제136회 울산시립합창단 정기연주회, 송년음악회: 크리스마스 인 콘서트 [울산]",
-   "venue": "울산문화예술회관 대공연장",
-   "region": "울산",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "박동희",
-     "role": null
-    },
-    {
-     "name": "구본수",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305964_261110_133550.jpg",
-   "price_info": "R석 10,000원, S석 5,000원, 시야방해석 4,000원",
-   "booking_links": [
-    {
-     "provider": "울산문화예술회관",
-     "url": "https://www.ulsan.go.kr/ucac/art/page.do?mnu_code=mnu001002"
-    }
-   ],
-   "composers": [],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "크리스마스 칸타타: Quem vidistis pastore",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "크리스마스 칸타타: O magnum mysterium",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "크리스마스 칸타타: Gloria in excesis Deo",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "겨울이야기: 눈내리는 정자바다",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "겨울이야기: 겨울은",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "겨울이야기: 눈이 내려 세상에 쌓이듯",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "겨울이야기: 첫눈 오는 날 만나자",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "캐롤: The Virgin Mary Had a Baby Boy",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "캐롤: African Noel",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "캐롤: Christmas Carol Medley",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "캐롤: Jingle Bells Through the Ages",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF305926",
-   "title": "군산시립예술단 합동연주회: 헨델 오라토리오, 메시아",
-   "venue": "군산예술의전당 대공연장",
-   "region": "전북",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "조은혜",
-     "role": null
-    },
-    {
-     "name": "김제니",
-     "role": null
-    },
-    {
-     "name": "정민호",
-     "role": null
-    },
-    {
-     "name": "김효종",
-     "role": null
-    },
-    {
-     "name": "우경식",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305926_261110_104922.jpg",
-   "price_info": "전석 5,000원",
-   "booking_links": [
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/66755"
-    }
-   ],
-   "composers": [
-    "handel"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "G.F. Händel: Messiah",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF305592",
-   "title": "최미경 피아노 독주회 [천안]",
-   "venue": "천안예술의전당 소공연장",
-   "region": "충남",
-   "is_major_hall": true,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "최미경",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF305592_261105_143934.gif",
-   "price_info": "전석 10,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015845"
-    }
-   ],
-   "composers": [
-    "beethoven",
-    "schumann",
-    "chopin"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "L. v. Beethoven: Sonata No.30 in E Major, Op. 109",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "F. Chopin: Fantasy in f minor, Op. 49",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "R. Schumann: Sonata No. 1 in f sharp minor, Op. 11",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF304314",
-   "title": "진해아트홀 개관기념, 파리나무십자가 소년합창단 [창원]",
-   "venue": "진해아트홀",
-   "region": "경남",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF304314_261023_141405.jpg",
-   "price_info": "1층석 80,000원, 2층석 60,000원",
-   "booking_links": [
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/60650"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1756394"
-    }
-   ],
-   "composers": [
-    "mozart",
-    "handel"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "Anonymous: 파리나무십자가소년합창단의 기도/작자미상(성가)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "Enrico Macias: 세상의 모든 아이들에게/엔리코 마시아스(샹송)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "Traditional South Africa Song: 아후나/작자미상(아프리카 전통음악)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "뮤지컬(십계): 사랑하고 싶은 마음",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 5,
-     "raw_title": "Tina Arena: 더 높이 날아오르라/티나 아레나(현대 팝)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 6,
-     "raw_title": "Wolfgang Amadeus Mozart: 아베 베룸/볼프강 아마데우스 모차르트(클래식)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 7,
-     "raw_title": "히브리전통음악: 아베 마리아/작자미상(히브리전통음악)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 8,
-     "raw_title": "Adolphe Adam: 오 거룩한 밤/아돌프 아당(캐롤)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 9,
-     "raw_title": "Franz Xaver Gruber: 고요한 밤 거룩한 밤/프란츠 그루버(캐롤)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 10,
-     "raw_title": "G. F. Handel: 할렐루야/게오르크 프리드리히 헨델(클래식)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 11,
-     "raw_title": "Jacques Berthier: 주님을 찬양하라/자크 베르티에(클래식성가)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF303975",
-   "title": "커슨 리옹 바이올린 리사이틀",
-   "venue": "거암아트홀",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "커슨 리옹",
-     "role": null
-    },
-    {
-     "name": "강자연",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF303975_261021_113201.gif",
-   "price_info": "전석 40,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015121"
-    }
-   ],
-   "composers": [
-    "mozart",
-    "franck",
-    "grieg"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "W. A. MOZART: Violin Sonata in B-flat Major, K. 454",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "E. GRIEG: Violin Sonata No. 2 in G Major, Op. 13",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "L. BOULANGER: Nocturne (1911)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "C. FRANCK: Violin Sonata in A Major",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF297780",
-   "title": "금호 위너스, 김현서 Violin",
-   "venue": "금호아트홀 연세",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "김현서",
-     "role": null
-    },
-    {
-     "name": "강은정",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF297780_260805_145507.gif",
-   "price_info": "전석 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26011443"
-    },
-    {
-     "provider": "티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/64746"
-    },
-    {
-     "provider": "금호아트홀(금호아시아나문화재단)",
-     "url": "https://www.kumhoarthall.com:448/designer/skin/01/detail.html?p_idx=25876"
-    },
-    {
-     "provider": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1710910"
-    }
-   ],
-   "composers": [
-    "franck",
-    "ravel",
-    "faure"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "가브리엘 포레: 첼로와 피아노를 위한 시실리엔느, Op.78 (바이올린과 피아노 연주)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "세자르 프랑크: 바이올린과 피아노를 위한 소나타 A장조, FWV 8",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 3,
-     "raw_title": "모리스 라벨: 바이올린과 피아노를 위한 소나타 제2번 G장조, M.77",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 4,
-     "raw_title": "다리우스 미요: 바이올린과 피아노를 위한 '지붕 위의 소'에 의한 시네마 판타지, Op. 58b",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF293745",
-   "title": "경기필 마스터피스 시리즈 Ⅵ. 무소륵스키 전람회의 그림 [수원]",
-   "venue": "경기아트센터 구. 경기도문화의전당",
-   "region": "경기",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T19:30:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "지중배",
-     "role": null
-    },
-    {
-     "name": "김서현",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF293745_260615_143438.gif",
-   "price_info": "R석 70,000원, S석 50,000원, A석 30,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26008214"
-    },
-    {
-     "provider": "예스24",
-     "url": "https://ticket.yes24.com/Perf/58870"
-    }
-   ],
-   "composers": [
-    "shostakovich",
-    "mussorgsky"
-   ],
-   "programs": [
-    {
-     "order_index": 1,
-     "raw_title": "쇼스타코비치: 바이올린 협주곡 1번 a단조, 작품77 (D. Shostakovich Violin Concerto No.1 in a minor, Op.77)",
-     "work_slug": null,
-     "match_confidence": null,
-     "match_method": null
-    },
-    {
-     "order_index": 2,
-     "raw_title": "무소륵스키: 전람회의 그림 (M. Mussorgsky Pictures at an Exhibition)",
-     "work_slug": "mussorgsky-pictures-at-an-exhibition",
-     "match_confidence": 0.948,
-     "match_method": "contains"
-    }
-   ]
-  },
-  {
-   "kopis_id": "PF308295",
-   "title": "구체 그리고 투영",
-   "venue": "노원문화예술회관 대공연장",
-   "region": "서울",
-   "is_major_hall": false,
-   "concert_date": "2026-12-10T20:00:00+09:00",
-   "run_end_date": null,
-   "performers": [
-    {
-     "name": "박민지",
-     "role": null
-    },
-    {
-     "name": "정치현",
-     "role": null
-    },
-    {
-     "name": "정의헌",
-     "role": null
-    },
-    {
-     "name": "김아원",
-     "role": null
-    },
-    {
-     "name": "김민지",
-     "role": null
-    },
-    {
-     "name": "이기영",
-     "role": null
-    },
-    {
-     "name": "강동혁",
-     "role": null
-    },
-    {
-     "name": "김동규",
-     "role": null
-    },
-    {
-     "name": "백묘정",
-     "role": null
-    }
-   ],
-   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308295_261207_115410.gif",
-   "price_info": "현장판매 25,000원, 사전예약 20,000원",
-   "booking_links": [
-    {
-     "provider": "NOL 티켓",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017300"
-    }
-   ],
-   "composers": [],
-   "programs": []
   },
   {
    "kopis_id": "PF307652",
@@ -14689,6 +11901,87 @@
    ]
   },
   {
+   "kopis_id": "PF308764",
+   "title": "더 스테이지 오브 윈터",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-15T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김민",
+     "role": null
+    },
+    {
+     "name": "정한결",
+     "role": null
+    },
+    {
+     "name": "김석훈",
+     "role": null
+    },
+    {
+     "name": "안대현",
+     "role": null
+    },
+    {
+     "name": "비비안 발저",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308764_261211_141039.jpg",
+   "price_info": "전석무료",
+   "booking_links": [
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261325"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "mendelssohn",
+    "j-strauss"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Johann Strauss II: 오페레타 <박쥐> 서곡 (Die Fledermaus Overture)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Stanislao Gastaldon: 금단의 노래 (Musica Proibita, Op. 5)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Salvatore Cardillo: 무정한 마음 (Core 'ngrato)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Felix Mendelssohn: 피아노 협주곡 제1번 사단조, 작품번호 25 (Piano Concerto No. 1 in G minor, Op. 25)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Ludwig van Beethoven: 교향곡 제5번 다단조, 작품번호 67 <운명> (Symphony No. 5 in C minor, Op. 67)",
+     "work_slug": "beethoven-symphony-5",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308664",
    "title": "제12회 한양 솔로이스츠 정기연주회: 베토벤 피아노 소나타 전곡 시리즈 Last",
    "venue": "금호아트홀 연세",
@@ -18248,6 +15541,47 @@
    "programs": []
   },
   {
+   "kopis_id": "PF308718",
+   "title": "재능 혜화 마티네",
+   "venue": "JCC 아트센터 콘서트홀",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-17T11:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최무룡",
+     "role": null
+    },
+    {
+     "name": "민창기",
+     "role": null
+    },
+    {
+     "name": "전동환",
+     "role": null
+    },
+    {
+     "name": "조만기",
+     "role": null
+    },
+    {
+     "name": "정소영",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308718_261210_164520.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017518"
+    }
+   ],
+   "composers": [],
+   "programs": []
+  },
+  {
    "kopis_id": "PF284275",
    "title": "수성아트피아 마티네시리즈, 겨울나그네 (12월)",
    "venue": "수성아트피아 대극장 (대공연장",
@@ -18678,6 +16012,314 @@
      "work_slug": "rachmaninoff-piano-concerto-3",
      "match_confidence": 0.99,
      "match_method": "opus"
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308743",
+   "title": "제197회 아트엠콘서트, 이윤석 하모니카 리사이틀: 12월에 띄우는 음악 편지",
+   "venue": "신영체임버홀",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-17T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이윤석",
+     "role": null
+    },
+    {
+     "name": "김한길",
+     "role": null
+    },
+    {
+     "name": "이수민",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308743_261211_124246.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017267"
+    }
+   ],
+   "composers": [
+    "mozart",
+    "grieg",
+    "gershwin",
+    "bach"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "A. Lara - Granada",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "아구스틴 라라 - 그라나다",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "J. Moody - Toledo: Spanish Fantasy",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "제임스 무디 - 톨레도: 스페인 환상곡",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "J. S. Bach - Siciliano from the Flute Sonata in E-flat Major, BWV 1031",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "요한 제바스티안 바흐 - 플루트 소나타 내림마장조 BWV 1031 중 제2악장",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "J. S. Bach - Gavotte en Rondeau from the Partita No. 3 in E Major for Solo Violin, BWV 1006 (arr. T. Reilly)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "요한 제바스티안 바흐 - 무반주 바이올린 파르티타 제3번 마장조 BWV 1006 중 제3악장 (토미 라일리 편곡)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "W. A. Mozart - II. Andante from the Piano Sonata No. 16 in C Major, K. 545(arr. J. Moody)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "볼프강 아마데우스 모차르트 - 피아노 소나타 제16번 다장조 K. 545 중 제2악장 (제임스 무디 편곡)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "D. Phillips - Firefly",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "도널드 필립스 - 반딧불이",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "E. Grieg - Solveig‘s Song (Solveigs sang) from Peer Gynt, Op. 23",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 14,
+     "raw_title": "에드바르 그리그 - Op. 23 중",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "E. Grieg - Norwegian Dance No. 2 (Norsk dans nr. 2), Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "에드바르 그리그 - Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "Yoonseok Lee - Moonlight",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "이윤석 - 달빛",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "S. Groven - Homeward Bound (Heimover)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "지그문트 그로븐 - 집으로 가는 길",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 21,
+     "raw_title": "F. X. Gruber - Silent Night (Stille Nacht, heilige Nacht)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 22,
+     "raw_title": "프란츠 자버 그루버 - 고요한 밤 거룩한 밤",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 23,
+     "raw_title": "G. Gershwin - It Ain’t Necessarily So from Porgy and Bess",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 24,
+     "raw_title": "조지 거슈윈 - 중",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 25,
+     "raw_title": "J. Moody - Bulgarian Wedding Dance",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 26,
+     "raw_title": "제임스 무디 - 불가리안 웨딩 댄스",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 27,
+     "raw_title": "H. Mancini - Moon River, from Breakfast at Tiffany‘s",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 28,
+     "raw_title": "헨리 맨시니 - 영화 중",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 29,
+     "raw_title": "Trad. - Hava Nagila",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 30,
+     "raw_title": "이스라엘 민요 - 하바 나길라",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308696",
+   "title": "이은정 & 황현 오보에 듀오 리사이틀 [대구]",
+   "venue": "수성아트피아 소극장 (소공연장",
+   "region": "대구",
+   "is_major_hall": false,
+   "concert_date": "2026-12-17T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이은정",
+     "role": null
+    },
+    {
+     "name": "황현",
+     "role": null
+    },
+    {
+     "name": "류연주",
+     "role": null
+    },
+    {
+     "name": "김성경",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308696_261210_151023.jpg",
+   "price_info": "전석 10,000원",
+   "booking_links": [
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67355"
+    }
+   ],
+   "composers": [],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "I. 첫 숨 - First Breath",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "II. 숨과 숨 사이 - Between Breaths",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "III. 숨바꼭질 - Hide and Seek",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
     }
    ]
   },
@@ -21051,6 +18693,109 @@
     {
      "order_index": 9,
      "raw_title": "노미경: X'mas Disco Carol",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308694",
+   "title": "쌀롱드무지끄, 고요하고 기쁘고 거룩한 밤",
+   "venue": "쌀롱드무지끄",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-18T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김하은",
+     "role": null
+    },
+    {
+     "name": "박희경",
+     "role": null
+    },
+    {
+     "name": "이예지",
+     "role": null
+    },
+    {
+     "name": "유하은",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308694_261210_150219.jpg",
+   "price_info": "전석 22,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/205605"
+    }
+   ],
+   "composers": [
+    "bernstein"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "정애련 / 별을 캐는 밤",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "이수인 / 고향의 노래",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "김효근 / 눈",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "F. Loewe / I Could Have Danced All Night",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "L. Bernstein / I Feel Pretty",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "L. Bernstein / I Am Easily Assimilated",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "I. Berlin / White Christmas",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "김현철 / 크리스마스에는 축복을",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "A. Adam / O Holy Night",
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
@@ -26555,6 +24300,67 @@
    "programs": []
   },
   {
+   "kopis_id": "PF308693",
+   "title": "스크루지의 뜻밖의 크리스마스 [울산 울주]",
+   "venue": "울주문화예술회관 그린나래홀 (공연장",
+   "region": "울산",
+   "is_major_hall": false,
+   "concert_date": "2026-12-19T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "양지연",
+     "role": null
+    },
+    {
+     "name": "고선평",
+     "role": null
+    },
+    {
+     "name": "장령은",
+     "role": null
+    },
+    {
+     "name": "강신애",
+     "role": null
+    },
+    {
+     "name": "강유나",
+     "role": null
+    },
+    {
+     "name": "고예나",
+     "role": null
+    },
+    {
+     "name": "김민주",
+     "role": null
+    },
+    {
+     "name": "변미진",
+     "role": null
+    },
+    {
+     "name": "유소희",
+     "role": null
+    },
+    {
+     "name": "이승아",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308693_261210_150219.jpg",
+   "price_info": "VIP석 20,000원, R석 17,000원, S석 12,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1791447"
+    }
+   ],
+   "composers": [],
+   "programs": []
+  },
+  {
    "kopis_id": "PF308493",
    "title": "길병민 리사이틀: 12월의 선물: 클래시컬 리사이틀",
    "venue": "푸르지오아트홀",
@@ -27335,6 +25141,10 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017257"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61476"
     }
    ],
    "composers": [
@@ -33786,6 +31596,64 @@
    ]
   },
   {
+   "kopis_id": "PF308793",
+   "title": "이정욱 피아노 독주회 [대구]",
+   "venue": "대구콘서트하우스 챔버홀 (소공연장",
+   "region": "대구",
+   "is_major_hall": true,
+   "concert_date": "2026-12-23T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이정욱",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308793_261211_161133.png",
+   "price_info": "전석 10,000원",
+   "booking_links": [
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67554"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "brahms",
+    "bach"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Johann Sebastian Bach: French Suite No. 4 in E-flat Major, BWV 815",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Ludwig van Beethoven: Piano Sonata No. 5 in C Minor, Op. 10, No. 1",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Ferruccio Busoni: Toccata, BV 287",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Johannes Brahms: 7 Fantasies, Op. 116",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308361",
    "title": "온: 콘서트, 이승은 트리오 with 전송이 & 김성미",
    "venue": "온쉼표",
@@ -38411,6 +36279,84 @@
    ]
   },
   {
+   "kopis_id": "PF308698",
+   "title": "크리스마스 시네마 클래식: A Movie Christmas [부산]",
+   "venue": "전포와일드클럽",
+   "region": "부산",
+   "is_major_hall": false,
+   "concert_date": "2026-12-24T20:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "강상모",
+     "role": null
+    },
+    {
+     "name": "오유진",
+     "role": null
+    },
+    {
+     "name": "배성인",
+     "role": null
+    },
+    {
+     "name": "신승현",
+     "role": null
+    },
+    {
+     "name": "백인아",
+     "role": null
+    },
+    {
+     "name": "서민재",
+     "role": null
+    },
+    {
+     "name": "임채진",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308698_261210_151523.png",
+   "price_info": "전석 50,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1790186"
+    }
+   ],
+   "composers": [],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Leroy Anderson: Sleigh Ride",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Irving Berlin: White Christmas",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "John Williams: Somewhere in My Memory (나 홀로 집에)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Wham!: Last Christmas",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308606",
    "title": "공간결 하우스 콘서트 vol.9, 플레이하우스: Christmas Concert [부산]",
    "venue": "공간결 공연장",
@@ -39597,6 +37543,77 @@
      "work_slug": "rossini-william-tell-overture",
      "match_confidence": 0.99,
      "match_method": "contains"
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308727",
+   "title": "쿰아트 기획공연, 크리스마스 콘서트",
+   "venue": "쿰아트홀 공연장(B1",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-25T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "한혜리",
+     "role": null
+    },
+    {
+     "name": "왕혜진",
+     "role": null
+    },
+    {
+     "name": "박신영",
+     "role": null
+    },
+    {
+     "name": "최성주",
+     "role": null
+    },
+    {
+     "name": "박마리",
+     "role": null
+    },
+    {
+     "name": "김희정",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308727_261211_103648.png",
+   "price_info": "전석 10,000원",
+   "booking_links": [
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1132017"
+    }
+   ],
+   "composers": [
+    "vivaldi",
+    "piazzolla",
+    "pachelbel"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "비버 미스테리소나타 1번 수태고지",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "5.비발디 사계 '겨울' 2악장",
+     "work_slug": "vivaldi-four-seasons",
+     "match_confidence": 0.938,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 3,
+     "raw_title": "7.Strauss II 아름답고 푸른 도나우",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
     }
    ]
   },
@@ -44094,6 +42111,70 @@
    ]
   },
   {
+   "kopis_id": "PF308805",
+   "title": "손혜미 피아노 독주회",
+   "venue": "예술의전당 [서울] 인춘아트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2026-12-29T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "손혜미",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308805_261211_165221.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017624"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "liszt"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "L. v. Beethoven: Piano Sonata No. 18 in E-flat Major, Op. 31, No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "L. v. Beethoven: Piano Sonata No. 31 in A-flat Major, Op. 110",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "W. Rihm: Klavierstück Nr. 5 – Tombeau",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "F. Liszt: Mephisto Waltz No. 1, S. 514",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "A. Scriabin: Piano Sonata No. 4 in F-sharp Major, Op. 30",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308542",
    "title": "제1회 금관풍류 정기연주회, Brass GALA 풍류회: 금관앙상블의 한해를 빛내는 가장 화려한 피날레",
    "venue": "꿈의숲아트센터 콘서트홀",
@@ -45260,6 +43341,59 @@
     {
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261248"
+    }
+   ],
+   "composers": [],
+   "programs": []
+  },
+  {
+   "kopis_id": "PF308734",
+   "title": "제2회 유니세프 후원자 합창단 정기연주회: CARITAS",
+   "venue": "꿈의숲아트센터 콘서트홀",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2026-12-30T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최재정",
+     "role": null
+    },
+    {
+     "name": "반여진",
+     "role": null
+    },
+    {
+     "name": "강선경",
+     "role": null
+    },
+    {
+     "name": "고지혜",
+     "role": null
+    },
+    {
+     "name": "백시연",
+     "role": null
+    },
+    {
+     "name": "정소영",
+     "role": null
+    },
+    {
+     "name": "고우리",
+     "role": null
+    },
+    {
+     "name": "김효정",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308734_261211_110600.jpg",
+   "price_info": "전석무료",
+   "booking_links": [
+    {
+     "provider": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/dfac/dfacPerformance/dfacPerformance/performTicket.do?performIdx=37942&menuNo=1200007"
     }
    ],
    "composers": [],
@@ -48360,6 +46494,10 @@
    "price_info": "전석 20,000원",
    "booking_links": [
     {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004962"
+    },
+    {
      "provider": "세종문화회관",
      "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37899&menuNo=200320"
     }
@@ -48498,6 +46636,101 @@
     {
      "order_index": 9,
      "raw_title": "Mark Hayes: You'll Never Walk Alone",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308589",
+   "title": "제19회 오페라대상 수상자 음악회",
+   "venue": "국립극장 해오름극장",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2027-01-05T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최승우",
+     "role": null
+    },
+    {
+     "name": "김지은",
+     "role": null
+    },
+    {
+     "name": "손수연",
+     "role": null
+    },
+    {
+     "name": "김여진",
+     "role": null
+    },
+    {
+     "name": "김은별",
+     "role": null
+    },
+    {
+     "name": "박상영",
+     "role": null
+    },
+    {
+     "name": "방춘월",
+     "role": null
+    },
+    {
+     "name": "서보란",
+     "role": null
+    },
+    {
+     "name": "조예희",
+     "role": null
+    },
+    {
+     "name": "임수연",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308589_261209_140638.png",
+   "price_info": "VIP석 200,000원, R석 150,000원, S석 100,000원, A석 70,000원, B석 50,000원",
+   "booking_links": [
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67592"
+    },
+    {
+     "provider": "국립극장",
+     "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267253"
+    }
+   ],
+   "composers": [
+    "mozart",
+    "dvorak",
+    "rossini",
+    "verdi",
+    "puccini",
+    "bizet",
+    "offenbach"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "이번 공연은 마스네, 모차르트, 로시니, 푸치니, 베르디 등 오페라 거장들의 대표 아리아와 한국 창작오페라의 주요 작품, 특별 창작곡을 아우르는 다채로운 프로그램으로 구성된다.",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "하차투리안의 「피아노 협주곡 제1악장」을 시작으로 도니체티의 《돈 파스콸레》, 오펜바흐의 《호프만의 이야기》, 드보르자크의 《루살카》, 푸치니의 《투란도트》 등 세계적인 명작의 선율을 선보인다. '기사의 눈길은', '클라인자크의 노래', '달에게 바치는 노래', '아무도 잠들지 마라' 등 개성 넘치는 아리아를 통해 서정성과 극적인 음악적 감동을 선사한다.",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "비제의 《카르멘》, 푸치니의 《라 보엠》, 베르디의 《라 트라비아타》를 중심으로 세계인이 사랑하는 오페라 명작의 주요 아리아와 이중창을 선보인다.",
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
@@ -49999,6 +48232,109 @@
    ]
   },
   {
+   "kopis_id": "PF308701",
+   "title": "제20회 한울림 윈드오케스트라 정기연주회 [대구]",
+   "venue": "대구콘서트하우스 그랜드홀 (대공연장",
+   "region": "대구",
+   "is_major_hall": true,
+   "concert_date": "2027-01-09T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "오승희",
+     "role": null
+    },
+    {
+     "name": "권승전",
+     "role": null
+    },
+    {
+     "name": "김영찬",
+     "role": null
+    },
+    {
+     "name": "박순형",
+     "role": null
+    },
+    {
+     "name": "김연",
+     "role": null
+    },
+    {
+     "name": "전선자",
+     "role": null
+    },
+    {
+     "name": "이진영",
+     "role": null
+    },
+    {
+     "name": "장기영",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308701_261210_152505.jpg",
+   "price_info": "전석무료",
+   "booking_links": [
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67562"
+    }
+   ],
+   "composers": [],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Philip Sparke: The Bandwagon (2004)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "The Beatles: Hey Jude",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "이영훈: 소녀",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Disney Fantasy",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "James Swearingen: Jubilance (1997)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "Wim Laseroms: Magic Slides",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "Jacob de Haan: Ross Roy (1997)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308003",
    "title": "서울시향 신년 음악회",
    "venue": "롯데콘서트홀",
@@ -50662,6 +48998,55 @@
    ]
   },
   {
+   "kopis_id": "PF308772",
+   "title": "제11회 더 스트링 오케스트라 자선 콘서트: 6.25참전용사를 위한 신년 자선음악회",
+   "venue": "아트센터 인천 콘서트홀",
+   "region": "인천",
+   "is_major_hall": false,
+   "concert_date": "2027-01-10T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "차웅",
+     "role": null
+    },
+    {
+     "name": "김덕우",
+     "role": null
+    },
+    {
+     "name": "김정현",
+     "role": null
+    },
+    {
+     "name": "박서연",
+     "role": null
+    },
+    {
+     "name": "박하윤",
+     "role": null
+    },
+    {
+     "name": "송윤서",
+     "role": null
+    },
+    {
+     "name": "윤태준",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308772_261211_145411.jpg",
+   "price_info": "전석 10,000원",
+   "booking_links": [
+    {
+     "provider": "엔티켓",
+     "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4531"
+    }
+   ],
+   "composers": [],
+   "programs": []
+  },
+  {
    "kopis_id": "PF307020",
    "title": "낭만주의 거장, 차이코프스키 & 라흐마니노프 [서울]",
    "venue": "예술의전당 [서울] 콘서트홀",
@@ -50991,6 +49376,67 @@
      "work_slug": "vivaldi-four-seasons",
      "match_confidence": 0.955,
      "match_method": "contains"
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308699",
+   "title": "이예진 귀국 플루트 독주회",
+   "venue": "예술의전당 [서울] 리사이틀홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-01-13T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이예진",
+     "role": null
+    },
+    {
+     "name": "김한길",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308699_261210_151551.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017352"
+    }
+   ],
+   "composers": [
+    "bach",
+    "r-strauss"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "J.S. Bach: Flute Sonata in E-flat Major, BWV 1031",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "S. Karg-Elert: Sonate B-Dur für Flöte und Klavier, Op. 121",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "R. Strauss: Der Rosenkavalier Walzer (arranged by Váša Příhoda)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "M. Meyer-Olbersleben: Fantasie-Sonate für Flöte und Klavier",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
     }
    ]
   },
@@ -52157,6 +50603,51 @@
    ]
   },
   {
+   "kopis_id": "PF308383",
+   "title": "지브리와 사랑에 빠지다: 지브리 영화음악 콘서트 [수원]",
+   "venue": "수원SK아트리움 소공연장",
+   "region": "경기",
+   "is_major_hall": false,
+   "concert_date": "2027-01-15T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이상준",
+     "role": null
+    },
+    {
+     "name": "배창훈",
+     "role": null
+    },
+    {
+     "name": "박성근",
+     "role": null
+    },
+    {
+     "name": "김규호",
+     "role": null
+    },
+    {
+     "name": "박현우",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308383_261207_153121.gif",
+   "price_info": "전석 40,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017188"
+    },
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1789689"
+    }
+   ],
+   "composers": [],
+   "programs": []
+  },
+  {
    "kopis_id": "PF308225",
    "title": "안성맞춤아트홀 신년음악회: 이 무지치 내한공연",
    "venue": "안성맞춤아트홀 대공연장",
@@ -52808,6 +51299,63 @@
    ]
   },
   {
+   "kopis_id": "PF308736",
+   "title": "명연주시리즈: 이 무지치 & 김연아 [대구]",
+   "venue": "대구콘서트하우스 그랜드홀 (대공연장",
+   "region": "대구",
+   "is_major_hall": true,
+   "concert_date": "2027-01-16T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김연아",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308736_261211_111501.gif",
+   "price_info": "R석 30,000원, S석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017560"
+    }
+   ],
+   "composers": [
+    "haydn",
+    "vivaldi"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "A. Corelli: Concerto Grosso Op. 6 No. 1 in D major",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "F. Geminiani: Concerto Grosso No. 7 in D minor",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "J. Haydn: Violin Concerto No. 1 in C major, Hob. VIIa:1",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "A. Vivaldi: The Four Seasons",
+     "work_slug": "vivaldi-four-seasons",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    }
+   ]
+  },
+  {
    "kopis_id": "PF307171",
    "title": "이데일리 신년음악회",
    "venue": "롯데콘서트홀",
@@ -53186,6 +51734,60 @@
    "programs": []
   },
   {
+   "kopis_id": "PF308811",
+   "title": "최수영 바이올린 독주회",
+   "venue": "예술의전당 [서울] 인춘아트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-01-17T14:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최수영",
+     "role": null
+    },
+    {
+     "name": "한지윤",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308811_261211_174403.gif",
+   "price_info": "전석 20,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017353"
+    }
+   ],
+   "composers": [
+    "mozart",
+    "r-strauss"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "W.A. Mozart: Sonata for Violin and Piano No. 21 in e minor, KV 304",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "E. Chausson: Poème for Violin and Piano, Op. 25",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "R. Strauss: Sonata for Violin and Piano in E-flat Major, Op. 18",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF303731",
    "title": "지브리 & 디즈니 영화음악 FESTA [전남 광주]",
    "venue": "전남광주통합특별시 예술의전당 구. 광주예술의전당",
@@ -53298,6 +51900,66 @@
     {
      "order_index": 14,
      "raw_title": "겨울왕국: Do you want to build a snowman + Let it go - Vocal.",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308702",
+   "title": "황예지 & 우용기 듀오 리사이틀 [대전]",
+   "venue": "대전예술의전당 앙상블홀",
+   "region": "대전",
+   "is_major_hall": true,
+   "concert_date": "2027-01-17T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "황예지",
+     "role": null
+    },
+    {
+     "name": "우용기",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308702_261210_152636.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017451"
+    }
+   ],
+   "composers": [
+    "brahms"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Johannes Brahms: Sonata for Violin and Piano No. 1 in G major, Op. 78",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Johannes Brahms: Sonata for Violin and Piano No. 2 in A major, Op. 100",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Johannes Brahms: Intermezzo in E flat major Op. 117, NO. 1",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Johannes Brahms: Sonata for Violin and Piano No. 3 in d minor, Op. 108",
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
@@ -53943,6 +52605,78 @@
    ]
   },
   {
+   "kopis_id": "PF308750",
+   "title": "김지영 오보에 독주회",
+   "venue": "금호아트홀 연세",
+   "region": "서울",
+   "is_major_hall": false,
+   "concert_date": "2027-01-17T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김지영",
+     "role": null
+    },
+    {
+     "name": "김서진",
+     "role": null
+    },
+    {
+     "name": "백건",
+     "role": null
+    },
+    {
+     "name": "윤지현",
+     "role": null
+    },
+    {
+     "name": "최정우",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308750_261211_132249.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016716"
+    }
+   ],
+   "composers": [
+    "mozart"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Gilles Silvestrini: Horae Volubiles",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Wolfgang Amadeus Mozart: Oboe Quartet in F-Major, KV 370",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Thomas Indermühle: Suite mélancolique",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Lukáš Sommer: Dances and Sorrows Oboe and String Quartet",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308625",
    "title": "한상일 & PAPA 페스티벌 오케스트라 창단연주회",
    "venue": "롯데콘서트홀",
@@ -54288,7 +53022,7 @@
   },
   {
    "kopis_id": "PF308094",
-   "title": "개관1주년 시그니처 아티스트 시리즈 Ⅰ, 여명의 서막 [부산]",
+   "title": "낙동아트센터 개관1주년 페스티벌, 시그니처 아티스트 시리즈 Ⅰ, 여명의 서막 [부산]",
    "venue": "낙동아트센터 앙상블극장",
    "region": "부산",
    "is_major_hall": false,
@@ -54536,6 +53270,101 @@
    ]
   },
   {
+   "kopis_id": "PF308802",
+   "title": "소프라노 박하나 독창회",
+   "venue": "예술의전당 [서울] IBK챔버홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-01-20T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "박하나",
+     "role": null
+    },
+    {
+     "name": "전혜영",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308802_261211_163834.gif",
+   "price_info": "전석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017142"
+    }
+   ],
+   "composers": [
+    "schumann"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Robert Schumann: Frauenliebe und Leben",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Henri Duparc: L'invitation au voyage",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Henri Duparc: Soupir",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Henri Duparc: Lamento",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Henri Duparc: La vie antérieure",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "Henri Duparc: Chanson triste",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "Henri Duparc: Extase",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "Henri Duparc: Le manoir de Rosemonde",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "Henri Duparc: Phidylé",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308484",
    "title": "시인전: 육사 이원록",
    "venue": "세종문화회관 세종체임버홀",
@@ -54729,6 +53558,81 @@
    ]
   },
   {
+   "kopis_id": "PF308774",
+   "title": "낙동아트센터 개관1주년 페스티벌, 투란도트 [부산]",
+   "venue": "낙동아트센터 콘서트홀",
+   "region": "부산",
+   "is_major_hall": false,
+   "concert_date": "2027-01-21T19:30:00+09:00",
+   "run_end_date": "2027-01-24",
+   "performers": [
+    {
+     "name": "김성경",
+     "role": null
+    },
+    {
+     "name": "박재현",
+     "role": null
+    },
+    {
+     "name": "장소희",
+     "role": null
+    },
+    {
+     "name": "이화영",
+     "role": null
+    },
+    {
+     "name": "임경아",
+     "role": null
+    },
+    {
+     "name": "김지호",
+     "role": null
+    },
+    {
+     "name": "이범주",
+     "role": null
+    },
+    {
+     "name": "이윤경",
+     "role": null
+    },
+    {
+     "name": "김민정",
+     "role": null
+    },
+    {
+     "name": "김정대",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308774_261211_150203.jpg",
+   "price_info": "R석 50,000원, S석 40,000원, A석 30,000원, B석 20,000원",
+   "booking_links": [
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61423"
+    },
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1799366"
+    }
+   ],
+   "composers": [
+    "puccini"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Giacomo Puccini: TURANDOT",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF308346",
    "title": "이재영 귀국 피아노 독주회",
    "venue": "예술의전당 [서울] 리사이틀홀",
@@ -54835,6 +53739,10 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016878"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61310"
     }
    ],
    "composers": [
@@ -55513,6 +54421,184 @@
    ]
   },
   {
+   "kopis_id": "PF308708",
+   "title": "빈 소년 합창단 신년음악회",
+   "venue": "예술의전당 [서울] 콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-01-23T17:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "마놀로 카닌",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308708_261210_155553.gif",
+   "price_info": "R석 120,000원, S석 90,000원, A석 60,000원, B석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017336"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61538"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "schubert",
+    "dvorak",
+    "franck",
+    "verdi",
+    "j-strauss",
+    "piazzolla"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "L. v. Beethoven: Ode an die Freude, from Symphony No.9",
+     "work_slug": "beethoven-symphony-9",
+     "match_confidence": 0.99,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "C. Orff: 'O Fortuna' from <Carmina burana> (1936)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "T. L. de Victoria: 'Tenebrae factae sunt' from <Officium hebdomadae sanctae> (1585)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "F. Schubert: Regina coeli, Op.1",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "F. Couperin: 'Jubilemus, exultemus' from the motet <Sainte-Suzanne>",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "C. Franck: Panis angelicus, FWV61 (1860)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "A. Lloyd Webber: 'Pie Jesu' from <Requiem> (1984)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "G. Verdi: 'Va, pensiero, sull'ali dorate' Chorus of the Hebrew Slaves, from the Opera <Nabucco> (1842)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "H. Kratochwil: Jubilate Deo, Op.157a (1976)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "J. Strauss: Matrosenpolka, Op.52",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "J. Strauss II: Kaiserwalzer, Op.437 (1889)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "L. Bricusse / A. Newley: 'A Wonderful Day' from the musical <The Roar of the Greasepaint – The Smell of the Crowd> (1964)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "A. Menken: 'A Whole New World' from the Disney film <Aladdin> (1992)",
+     "work_slug": "dvorak-symphony-9",
+     "match_confidence": 0.85,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 14,
+     "raw_title": "E. Morricone: 'Nella Fantasia' from the film <The Mission> (1986)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "M. Gold / B. Lloyd / F. Mertens: Forever Young",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "B. Andersson / B. Ulvaeus: Two ABBA Hits - Dancing Queen (1976) & Mamma Mia (1975)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "D. Modugno: Volare: Nel blu dipinto di blu",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "Á. Piazzolla: Libertango (1974)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "J. Strauss II: Tritsch Tratsch, Op.214 (1858)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "J. Strauss II: An der schönen blauen Donau, Op.314 (1867)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF304913",
    "title": "월드 애니메이션 OST 콘서트 [대전]",
    "venue": "대전예술의전당 아트홀",
@@ -55633,6 +54719,81 @@
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308785",
+   "title": "함신익과 심포니 송 마스터즈 시리즈 Ⅰ, 신년 음악회",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-01-23T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "함신익",
+     "role": null
+    },
+    {
+     "name": "김현서",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308785_261211_153518.png",
+   "price_info": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원, C석 20,000원, 시야방해R 70,000원, 시야방해A 30,000원",
+   "booking_links": [
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261308"
+    }
+   ],
+   "composers": [
+    "dvorak",
+    "tchaikovsky"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Antonín Dvořák | Carnival Overture, Op. 92",
+     "work_slug": "dvorak-carnival-overture",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "드보르작 | 카니발 서곡, 작품번호 92",
+     "work_slug": "dvorak-carnival-overture",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Pyotr Ilyich Tchaikovsky | Violin Concerto in D Major, Op. 35",
+     "work_slug": "tchaikovsky-violin-concerto",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 4,
+     "raw_title": "차이코프스키 | 바이올린 협주곡 라장조, 작품번호 35",
+     "work_slug": "tchaikovsky-violin-concerto",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Antonín Dvořák | Symphony No. 7 in D minor, Op. 70",
+     "work_slug": "dvorak-symphony-7",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 6,
+     "raw_title": "드보르작 | 교향곡 제7번 라단조, 작품번호 70",
+     "work_slug": "dvorak-symphony-7",
+     "match_confidence": 1.0,
+     "match_method": "exact"
     }
    ]
   },
@@ -56681,6 +55842,183 @@
    ]
   },
   {
+   "kopis_id": "PF308749",
+   "title": "낙동아트센터 개관1주년 페스티벌, 빈소년합창단: 천상의 하모니",
+   "venue": "낙동아트센터 콘서트홀",
+   "region": "부산",
+   "is_major_hall": false,
+   "concert_date": "2027-01-29T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "마놀로 카닌",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308749_261211_131623.jpg",
+   "price_info": "R석 50,000원, S석 40,000원, A석 30,000원, B석 20,000원, 합창석 10,000원",
+   "booking_links": [
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61446"
+    },
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1799373"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "schubert",
+    "franck",
+    "verdi",
+    "j-strauss",
+    "piazzolla"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "루트비히 판 베토벤: 교향곡 제9번 중 <환희의 송가>",
+     "work_slug": "beethoven-symphony-9",
+     "match_confidence": 0.99,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "카를 오르프: <카르미나 부라나> 중 '오 포르투나'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "토마스 루이스 데 빅토리아: <성주간 성무일도> 중 '어둠이 드리웠도다'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "페르디난트 슈베르트: <레지나 첼리>, Op. 1",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "프랑수아 쿠프랭: 모테트 <성녀 수산나> 중 '환호하고 기뻐하라'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "세자르 프랑크: 생명의 양식, FWV 61",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "앤드루 로이드 웨버: <레퀴엠> 중 '피에 예수'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "주세페 베르디: 오페라 <나부코> 중 '가라, 내 생각이어, 금빛 날개를 타고' (히브리 노예들의 합창)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "하인츠 크라토흐빌: 모테트 <하느님께 환호하라>, Op. 157a",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "요제프 슈트라우스 2세: 수병 폴카, Op. 52",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "요한 슈트라우스 2세: 황제 왈츠, Op. 437",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "레슬리 브리커스 / 앤서니 뉴리: 뮤지컬 <크리스마스캐럴의 표호 - 군중의 냄새>(1964) 중 '멋진 하루'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "앨런 멩컨: 디즈니 애니메이션 영화 <알라딘>(1992) 중 '새로운 세상'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 14,
+     "raw_title": "엔니오 모리코네: 영화 <미션> 중 '넬라 판타지아'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "알파빌: <포에버 영>",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "베니 안데르손 / 비에른 울바에우스 / 스티그 안데르손: 아바(ABBA) 히트곡 2곡 - <댄싱 퀸> & <맘마 미아>",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "도메니코 모두뇨: 볼라레: 넬 블루 디핀토 디 블루",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "아스토르 피아졸라: 리베르탱고",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "요한 슈트라우스 2세: 트리치 트라치 폴카, Op. 214",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "요한 슈트라우스 2세: 아름답고 푸른 도나우, Op. 314",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF305852",
    "title": "서울 윈터 뮤직 페스티벌: Nova Lux, Masters of Wind Ⅱ. 거장들의 숨결을 만나는 밤 Ⅱ (01.29)",
    "venue": "세종문화회관 세종체임버홀",
@@ -57593,6 +56931,68 @@
    "programs": []
   },
   {
+   "kopis_id": "PF308776",
+   "title": "고전과 낭만사이, 베토벤 & 차이코프스키",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-02-11T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "일리야 라쉬코프스키",
+     "role": null
+    },
+    {
+     "name": "예수아",
+     "role": null
+    },
+    {
+     "name": "김광현",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308776_261211_150917.gif",
+   "price_info": "R석 120,000원, S석 90,000원, A석 70,000원, B석 50,000원, 시야방해R 84,000원, 시야방해S 63,000원, 시야방해A 49,000원, 시야방해B 35,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017432"
+    },
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261319"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "tchaikovsky"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "L.V. Beethoven: Piano Concerto No.5 in Eb Major, Op.73 'Emperor'",
+     "work_slug": "beethoven-piano-concerto-5",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "P.I. Tchaikovsky: Piano Concerto No.1 in Bb minor, Op. 23",
+     "work_slug": "tchaikovsky-piano-concerto-1",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    },
+    {
+     "order_index": 3,
+     "raw_title": "P.I. Tchaikovsky: Symphony No.6 in B minor, Op.74 'Pathétique'",
+     "work_slug": "tchaikovsky-symphony-6",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    }
+   ]
+  },
+  {
    "kopis_id": "PF306896",
    "title": "아름다운 목요일 베토벤의 시간, 김동현 여윤수 박진형 Piano Trio: 베토벤 피아노 삼중주 전곡 Ⅰ",
    "venue": "금호아트홀 연세",
@@ -57833,6 +57233,55 @@
     {
      "order_index": 3,
      "raw_title": "잿더미 속 불꽃 / RISE FROM EMBER",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308715",
+   "title": "지브리 OST 콘서트: 디 오케스트라 [대구]",
+   "venue": "대구콘서트하우스 그랜드홀 (대공연장",
+   "region": "대구",
+   "is_major_hall": true,
+   "concert_date": "2027-02-13T16:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "최영선",
+     "role": null
+    },
+    {
+     "name": "김경민",
+     "role": null
+    },
+    {
+     "name": "조세형",
+     "role": null
+    },
+    {
+     "name": "윤혜림",
+     "role": null
+    },
+    {
+     "name": "강지성",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308715_261210_162759.gif",
+   "price_info": "VIP석 120,000원, R석 90,000원, S석 70,000원, A석 50,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017474"
+    }
+   ],
+   "composers": [],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "모노노케 히메 > Symphonic Suite",
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
@@ -58252,6 +57701,81 @@
    ],
    "composers": [],
    "programs": []
+  },
+  {
+   "kopis_id": "PF308744",
+   "title": "김응수 & 카메라타 솔, 겹의 미학 시리즈 4: Beethoven",
+   "venue": "예술의전당 [서울] 콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-02-16T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "김응수",
+     "role": null
+    },
+    {
+     "name": "브라이언 리아오",
+     "role": null
+    },
+    {
+     "name": "여미혜",
+     "role": null
+    },
+    {
+     "name": "일리야 라쉬코프스키",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308744_261211_124954.gif",
+   "price_info": "R석 100,000원, S석 70,000원, A석 50,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017523"
+    }
+   ],
+   "composers": [
+    "beethoven"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Ludwig van Beethoven: Egmont Overture, Op. 84",
+     "work_slug": "beethoven-egmont-overture",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "Ludwig van Beethoven: Concertsatz for Violin and Orchestra, WoO 5",
+     "work_slug": "beethoven-symphony-5",
+     "match_confidence": 0.914,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Ludwig van Beethoven: Romance No.1 for Violin and Orchestra in G Major, Op. 40",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "Ludwig van Beethoven: Triple Concerto in C Major, Op. 56",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "Ludwig van Beethoven: Violin Concerto in D Major, Op. 61",
+     "work_slug": "beethoven-violin-concerto",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    }
+   ]
   },
   {
    "kopis_id": "PF306906",
@@ -59327,6 +58851,18 @@
    "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308573_261209_133252.jpg",
    "price_info": "R석 35,000원, 마티네석 10,000원, 시야방해R 24,500원",
    "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017117"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61357"
+    },
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67342"
+    },
     {
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261303"
@@ -60950,6 +60486,10 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016252"
+    },
+    {
+     "provider": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1793229"
     }
    ],
    "composers": [
@@ -61697,6 +61237,1460 @@
     {
      "provider": "NOL 티켓",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017244"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "haydn",
+    "schubert",
+    "mendelssohn",
+    "schumann",
+    "dvorak",
+    "bruckner",
+    "franck",
+    "rachmaninoff",
+    "prokofiev",
+    "liszt",
+    "ravel",
+    "vivaldi",
+    "debussy",
+    "stravinsky",
+    "janacek",
+    "monteverdi"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "디터 암만: 열광(2014-2016)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "라흐마니노프: 춤, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "윤이상: 공간 (1992)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "프로코피예프: 첼로 소나타 C장조, Op. 119",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "리스트: 피아노 제2번 B단조, S. 171",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "존 루터: 두 마리의 꾀꼬리",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "멘델스존: 눈을 들어 산을 보라",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 14,
+     "raw_title": "라흐마니노프: 첼로 소나타(1991-1994)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "코다이: 세레나데, Op. 12 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "리게티: 자라 기도, Op. 37 중 발췌",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "드보르자크: 자라 속에서, Op. 63, B. 126",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "페테리스 바스크: 평원의 풍경(2002)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "안데르스 에덴로트: 퍼스 미 더 재즈",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 21,
+     "raw_title": "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 22,
+     "raw_title": "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 23,
+     "raw_title": "U2: MLK (arr. B. 칠콧) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 24,
+     "raw_title": "하이든: 변주곡 F단조, Hob. XVII:6",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 25,
+     "raw_title": "드뷔시: 영상 I-II",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 26,
+     "raw_title": "드뷔시: 어린이 차지",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 27,
+     "raw_title": "슈만: 유모레스크, Op. 20",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 28,
+     "raw_title": "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 29,
+     "raw_title": "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 30,
+     "raw_title": "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 31,
+     "raw_title": "디터 암만: 마일드 파열 (2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 32,
+     "raw_title": "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 33,
+     "raw_title": "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 34,
+     "raw_title": "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 35,
+     "raw_title": "비발디: 현을 위한 협주곡 C장조, RV 157",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 36,
+     "raw_title": "비발디: 나사 도미누스, RV 608 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 37,
+     "raw_title": "몬테베르디: 베아타 비르 I",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 38,
+     "raw_title": "카프리엘리: 14성부를 위한 소나타 제8번 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 39,
+     "raw_title": "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 40,
+     "raw_title": "이안 큄: 판타지아 '노 템포라'(2024)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 41,
+     "raw_title": "메시앙: 주제와 변주",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 42,
+     "raw_title": "바르토크: 바이올린 소나타 제2번, Sz. 75",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 43,
+     "raw_title": "프랑크 도나토니: 헛(1989)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 44,
+     "raw_title": "디터 암만: 프레스토 소나티네(2006)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 45,
+     "raw_title": "신현상: 신작",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 46,
+     "raw_title": "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 47,
+     "raw_title": "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 48,
+     "raw_title": "브루크너: 교향곡 제2번 D장조, WAB 109",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 49,
+     "raw_title": "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 50,
+     "raw_title": "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 51,
+     "raw_title": "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 52,
+     "raw_title": "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 53,
+     "raw_title": "조지 크럼: 환영(1979) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 54,
+     "raw_title": "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 55,
+     "raw_title": "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 56,
+     "raw_title": "올가 노이비르트: 불의의 한 장소(2007)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 57,
+     "raw_title": "디터 암만: 번개의 그림자(2013-2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 58,
+     "raw_title": "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 59,
+     "raw_title": "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 60,
+     "raw_title": "슈만: 피아노사중주 E♭장조, Op. 47",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308705",
+   "title": "통영국제음악제, 킹즈 싱어즈 Ⅱ",
+   "venue": "통영국제음악당 콘서트홀",
+   "region": "경남",
+   "is_major_hall": true,
+   "concert_date": "2027-03-28T15:00:00+09:00",
+   "run_end_date": null,
+   "performers": [],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308705_261210_153933.jpg",
+   "price_info": "S석 80,000원, A석 50,000원, B석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017360"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "haydn",
+    "schubert",
+    "mendelssohn",
+    "schumann",
+    "dvorak",
+    "bruckner",
+    "franck",
+    "rachmaninoff",
+    "prokofiev",
+    "liszt",
+    "ravel",
+    "vivaldi",
+    "debussy",
+    "stravinsky",
+    "janacek",
+    "monteverdi"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "디터 암만: 열광(2014-2016)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "라흐마니노프: 춤, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "윤이상: 공간 (1992)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "프로코피예프: 첼로 소나타 C장조, Op. 119",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "리스트: 피아노 제2번 B단조, S. 171",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "존 루터: 두 마리의 꾀꼬리",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "멘델스존: 눈을 들어 산을 보라",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 14,
+     "raw_title": "라흐마니노프: 첼로 소나타(1991-1994)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "코다이: 세레나데, Op. 12 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "리게티: 자라 기도, Op. 37 중 발췌",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "드보르자크: 자라 속에서, Op. 63, B. 126",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "페테리스 바스크: 평원의 풍경(2002)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "안데르스 에덴로트: 퍼스 미 더 재즈",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 21,
+     "raw_title": "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 22,
+     "raw_title": "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 23,
+     "raw_title": "U2: MLK (arr. B. 칠콧) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 24,
+     "raw_title": "하이든: 변주곡 F단조, Hob. XVII:6",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 25,
+     "raw_title": "드뷔시: 영상 I-II",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 26,
+     "raw_title": "드뷔시: 어린이 차지",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 27,
+     "raw_title": "슈만: 유모레스크, Op. 20",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 28,
+     "raw_title": "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 29,
+     "raw_title": "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 30,
+     "raw_title": "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 31,
+     "raw_title": "디터 암만: 마일드 파열 (2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 32,
+     "raw_title": "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 33,
+     "raw_title": "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 34,
+     "raw_title": "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 35,
+     "raw_title": "비발디: 현을 위한 협주곡 C장조, RV 157",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 36,
+     "raw_title": "비발디: 나사 도미누스, RV 608 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 37,
+     "raw_title": "몬테베르디: 베아타 비르 I",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 38,
+     "raw_title": "카프리엘리: 14성부를 위한 소나타 제8번 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 39,
+     "raw_title": "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 40,
+     "raw_title": "이안 큄: 판타지아 '노 템포라'(2024)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 41,
+     "raw_title": "메시앙: 주제와 변주",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 42,
+     "raw_title": "바르토크: 바이올린 소나타 제2번, Sz. 75",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 43,
+     "raw_title": "프랑크 도나토니: 헛(1989)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 44,
+     "raw_title": "디터 암만: 프레스토 소나티네(2006)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 45,
+     "raw_title": "신현상: 신작",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 46,
+     "raw_title": "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 47,
+     "raw_title": "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 48,
+     "raw_title": "브루크너: 교향곡 제2번 D장조, WAB 109",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 49,
+     "raw_title": "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 50,
+     "raw_title": "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 51,
+     "raw_title": "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 52,
+     "raw_title": "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 53,
+     "raw_title": "조지 크럼: 환영(1979) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 54,
+     "raw_title": "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 55,
+     "raw_title": "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 56,
+     "raw_title": "올가 노이비르트: 불의의 한 장소(2007)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 57,
+     "raw_title": "디터 암만: 번개의 그림자(2013-2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 58,
+     "raw_title": "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 59,
+     "raw_title": "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 60,
+     "raw_title": "슈만: 피아노사중주 E♭장조, Op. 47",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308717",
+   "title": "통영국제음악제, 데죄 란키 피아노 리사이틀",
+   "venue": "통영국제음악당 콘서트홀",
+   "region": "경남",
+   "is_major_hall": true,
+   "concert_date": "2027-03-28T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "데죄 란키",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308717_261210_163303.jpg",
+   "price_info": "R석 100,000원, S석 80,000원, A석 50,000원, B석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017269"
+    }
+   ],
+   "composers": [
+    "beethoven",
+    "mozart",
+    "haydn",
+    "schubert",
+    "mendelssohn",
+    "schumann",
+    "dvorak",
+    "bruckner",
+    "franck",
+    "rachmaninoff",
+    "prokofiev",
+    "liszt",
+    "ravel",
+    "vivaldi",
+    "debussy",
+    "stravinsky",
+    "janacek",
+    "monteverdi"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "디터 암만: 열광(2014-2016)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 3,
+     "raw_title": "라흐마니노프: 춤, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 4,
+     "raw_title": "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 5,
+     "raw_title": "윤이상: 공간 (1992)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 6,
+     "raw_title": "프로코피예프: 첼로 소나타 C장조, Op. 119",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 7,
+     "raw_title": "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 8,
+     "raw_title": "리스트: 피아노 제2번 B단조, S. 171",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 9,
+     "raw_title": "존 루터: 두 마리의 꾀꼬리",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 10,
+     "raw_title": "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 11,
+     "raw_title": "멘델스존: 눈을 들어 산을 보라",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 12,
+     "raw_title": "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 13,
+     "raw_title": "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 14,
+     "raw_title": "라흐마니노프: 첼로 소나타(1991-1994)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 15,
+     "raw_title": "코다이: 세레나데, Op. 12 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 16,
+     "raw_title": "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 17,
+     "raw_title": "리게티: 자라 기도, Op. 37 중 발췌",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 18,
+     "raw_title": "드보르자크: 자라 속에서, Op. 63, B. 126",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 19,
+     "raw_title": "페테리스 바스크: 평원의 풍경(2002)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 20,
+     "raw_title": "안데르스 에덴로트: 퍼스 미 더 재즈",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 21,
+     "raw_title": "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 22,
+     "raw_title": "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 23,
+     "raw_title": "U2: MLK (arr. B. 칠콧) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 24,
+     "raw_title": "하이든: 변주곡 F단조, Hob. XVII:6",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 25,
+     "raw_title": "드뷔시: 영상 I-II",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 26,
+     "raw_title": "드뷔시: 어린이 차지",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 27,
+     "raw_title": "슈만: 유모레스크, Op. 20",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 28,
+     "raw_title": "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 29,
+     "raw_title": "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 30,
+     "raw_title": "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 31,
+     "raw_title": "디터 암만: 마일드 파열 (2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 32,
+     "raw_title": "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 33,
+     "raw_title": "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 34,
+     "raw_title": "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 35,
+     "raw_title": "비발디: 현을 위한 협주곡 C장조, RV 157",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 36,
+     "raw_title": "비발디: 나사 도미누스, RV 608 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 37,
+     "raw_title": "몬테베르디: 베아타 비르 I",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 38,
+     "raw_title": "카프리엘리: 14성부를 위한 소나타 제8번 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 39,
+     "raw_title": "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 40,
+     "raw_title": "이안 큄: 판타지아 '노 템포라'(2024)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 41,
+     "raw_title": "메시앙: 주제와 변주",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 42,
+     "raw_title": "바르토크: 바이올린 소나타 제2번, Sz. 75",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 43,
+     "raw_title": "프랑크 도나토니: 헛(1989)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 44,
+     "raw_title": "디터 암만: 프레스토 소나티네(2006)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 45,
+     "raw_title": "신현상: 신작",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 46,
+     "raw_title": "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 47,
+     "raw_title": "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 48,
+     "raw_title": "브루크너: 교향곡 제2번 D장조, WAB 109",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 49,
+     "raw_title": "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 50,
+     "raw_title": "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 51,
+     "raw_title": "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 52,
+     "raw_title": "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 53,
+     "raw_title": "조지 크럼: 환영(1979) 외",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 54,
+     "raw_title": "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 55,
+     "raw_title": "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 56,
+     "raw_title": "올가 노이비르트: 불의의 한 장소(2007)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 57,
+     "raw_title": "디터 암만: 번개의 그림자(2013-2014)",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 58,
+     "raw_title": "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 59,
+     "raw_title": "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 60,
+     "raw_title": "슈만: 피아노사중주 E♭장조, Op. 47",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308788",
+   "title": "함신익과 심포니 송 마스터즈 시리즈 Ⅱ, 베토벤 서거 200주년 기념 연주",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-03-28T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "함신익",
+     "role": null
+    },
+    {
+     "name": "유영욱",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308788_261211_154145.png",
+   "price_info": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원, C석 20,000원, 시야방해R 70,000원, 시야방해A 30,000원",
+   "booking_links": [
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261309"
+    }
+   ],
+   "composers": [
+    "beethoven"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Ludwig van Beethoven | Piano Concerto No. 5 in E♭ Major, Op. 73",
+     "work_slug": "beethoven-piano-concerto-5",
+     "match_confidence": 0.99,
+     "match_method": "opus"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "베토벤 | 피아노 협주곡 제5번 내림마장조, 작품번호 73",
+     "work_slug": "beethoven-piano-concerto-5",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 3,
+     "raw_title": "Ludwig van Beethoven | Symphony No. 5 in C minor, Op. 67",
+     "work_slug": "beethoven-symphony-5",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    },
+    {
+     "order_index": 4,
+     "raw_title": "베토벤 | 교향곡 제5번 다단조, 작품번호 67",
+     "work_slug": "beethoven-symphony-5",
+     "match_confidence": 1.0,
+     "match_method": "exact"
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308706",
+   "title": "통영국제음악제, K'ARTS 신포니에타 with 앙투안 타메스티",
+   "venue": "통영국제음악당 콘서트홀",
+   "region": "경남",
+   "is_major_hall": true,
+   "concert_date": "2027-03-29T19:00:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "앙투안 타메스티",
+     "role": null
+    },
+    {
+     "name": "이승원",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308706_261210_154612.jpg",
+   "price_info": "S석 80,000원, A석 50,000원, B석 30,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017401"
     }
    ],
    "composers": [
@@ -65446,6 +66440,62 @@
    ]
   },
   {
+   "kopis_id": "PF308768",
+   "title": "스테이지M 시네마 뮤직 콘서트, BOX OFFICE LIVE: 영화가 들리는 순간 [수원]",
+   "venue": "수원SK아트리움 소공연장",
+   "region": "경기",
+   "is_major_hall": false,
+   "concert_date": "2027-05-14T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "이상준",
+     "role": null
+    },
+    {
+     "name": "배창훈",
+     "role": null
+    },
+    {
+     "name": "박성근",
+     "role": null
+    },
+    {
+     "name": "신호연",
+     "role": null
+    },
+    {
+     "name": "박현우",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308768_261211_144213.gif",
+   "price_info": "전석 40,000원",
+   "booking_links": [
+    {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017597"
+    }
+   ],
+   "composers": [],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "트와일라잇 : 브레이킹 던 The Twilight Saga: Breaking Dawn, 2012",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    },
+    {
+     "order_index": 2,
+     "raw_title": "미션 임파서블 Mission: Impossible, 1996",
+     "work_slug": null,
+     "match_confidence": null,
+     "match_method": null
+    }
+   ]
+  },
+  {
    "kopis_id": "PF306911",
    "title": "아름다운 목요일 베토벤의 시간, 파비올라 김 Violin & 김대진 Piano",
    "venue": "금호아트홀 연세",
@@ -66011,6 +67061,18 @@
    "price_info": "전석 25,000원, 시야방해석 17,500원",
    "booking_links": [
     {
+     "provider": "NOL 티켓",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017116"
+    },
+    {
+     "provider": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61359"
+    },
+    {
+     "provider": "티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67343"
+    },
+    {
      "provider": "롯데콘서트홀",
      "url": "https://www.lotteconcerthall.com/product/performance/261302"
     }
@@ -66291,6 +67353,48 @@
      "work_slug": null,
      "match_confidence": null,
      "match_method": null
+    }
+   ]
+  },
+  {
+   "kopis_id": "PF308789",
+   "title": "함신익과 심포니 송 마스터즈 시리즈 Ⅴ, 말러 교향곡 5번",
+   "venue": "롯데콘서트홀",
+   "region": "서울",
+   "is_major_hall": true,
+   "concert_date": "2027-09-02T19:30:00+09:00",
+   "run_end_date": null,
+   "performers": [
+    {
+     "name": "다니엘 가이스",
+     "role": null
+    }
+   ],
+   "poster_url": "http://www.kopis.or.kr/upload/pfmPoster/PF_PF308789_261211_154736.png",
+   "price_info": "R석 100,000원, S석 70,000원, A석 50,000원, B석 30,000원, C석 20,000원, 시야방해R 70,000원, 시야방해A 30,000원",
+   "booking_links": [
+    {
+     "provider": "롯데콘서트홀",
+     "url": "https://www.lotteconcerthall.com/product/performance/261312"
+    }
+   ],
+   "composers": [
+    "mahler"
+   ],
+   "programs": [
+    {
+     "order_index": 1,
+     "raw_title": "Gustav Mahler | Symphony No. 5 in C# minor",
+     "work_slug": "mahler-symphony-5",
+     "match_confidence": 0.99,
+     "match_method": "contains"
+    },
+    {
+     "order_index": 2,
+     "raw_title": "말러 | 교향곡 제5번 올림다단조",
+     "work_slug": "mahler-symphony-5",
+     "match_confidence": 1.0,
+     "match_method": "exact"
     }
    ]
   },

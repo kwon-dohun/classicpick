@@ -9623,6 +9623,503 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 1
+    },
+    "PF308764": {
+      "lines": [
+        "Johann Strauss II: 오페레타 <박쥐> 서곡 (Die Fledermaus Overture)",
+        "Stanislao Gastaldon: 금단의 노래 (Musica Proibita, Op. 5)",
+        "Salvatore Cardillo: 무정한 마음 (Core 'ngrato)",
+        "Felix Mendelssohn: 피아노 협주곡 제1번 사단조, 작품번호 25 (Piano Concerto No. 1 in G minor, Op. 25)",
+        "Ludwig van Beethoven: 교향곡 제5번 다단조, 작품번호 67 <운명> (Symphony No. 5 in C minor, Op. 67)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308718": {
+      "lines": [
+        "Il Mondo",
+        "시간에 기대어",
+        "Mi Manchi",
+        "첫사랑",
+        "꽃 피는 날",
+        "Sh-Boom",
+        "Java Jive",
+        "The Impossible Dream",
+        "나를 태워라",
+        "지금 이 순간",
+        "눈",
+        "O Holy Night",
+        "It's Beginning to Look a Lot Like Christmas"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308693": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308793": {
+      "lines": [
+        "Johann Sebastian Bach: French Suite No. 4 in E-flat Major, BWV 815",
+        "Ludwig van Beethoven: Piano Sonata No. 5 in C Minor, Op. 10, No. 1",
+        "Ferruccio Busoni: Toccata, BV 287",
+        "Johannes Brahms: 7 Fantasies, Op. 116"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308698": {
+      "lines": [
+        "When You Wish Upon a Star (피노키오)",
+        "A Whole New World (알라딘)",
+        "Let It Go (겨울왕국)",
+        "My Heart Will Go On (타이타닉)",
+        "A Thousand Years (트와일라잇 · 브레이킹 던 Part 1)",
+        "Hedwig's Theme (해리 포터와 마법사의 돌)",
+        "Leroy Anderson: Sleigh Ride",
+        "Irving Berlin: White Christmas",
+        "John Williams: Somewhere in My Memory (나 홀로 집에)",
+        "Wham!: Last Christmas"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308805": {
+      "lines": [
+        "L. v. Beethoven: Piano Sonata No. 18 in E-flat Major, Op. 31, No. 3",
+        "L. v. Beethoven: Piano Sonata No. 31 in A-flat Major, Op. 110",
+        "W. Rihm: Klavierstück Nr. 5 – Tombeau",
+        "F. Liszt: Mephisto Waltz No. 1, S. 514",
+        "A. Scriabin: Piano Sonata No. 4 in F-sharp Major, Op. 30"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308734": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308701": {
+      "lines": [
+        "Philip Sparke: The Bandwagon (2004)",
+        "The Beatles: Hey Jude",
+        "이영훈: 소녀",
+        "Disney Fantasy",
+        "American Graffiti (1989)",
+        "James Swearingen: Jubilance (1997)",
+        "Wim Laseroms: Magic Slides",
+        "God Save the “Queen”",
+        "Jacob de Haan: Ross Roy (1997)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308772": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308699": {
+      "lines": [
+        "J.S. Bach: Flute Sonata in E-flat Major, BWV 1031",
+        "S. Karg-Elert: Sonate B-Dur für Flöte und Klavier, Op. 121",
+        "R. Strauss: Der Rosenkavalier Walzer (arranged by Váša Příhoda)",
+        "M. Meyer-Olbersleben: Fantasie-Sonate für Flöte und Klavier"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308383": {
+      "lines": [
+        "센과 치히로의 행방불명 Spirited Away",
+        "기쿠지로의 여름 Kikujiro",
+        "원령공주 Princess Mononoke",
+        "벼랑 위의 포뇨 Ponyo on the Cliff by the Sea",
+        "천공의 성 라퓨타 Castle In The Sky",
+        "마녀배달부 키키 Kiki's Delivery Service",
+        "하울의 움직이는 성 Howl's Moving Castle",
+        "이웃집 토토로 My Neighbor Totoro"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308736": {
+      "lines": [
+        "A. Corelli: Concerto Grosso Op. 6 No. 1 in D major",
+        "F. Geminiani: Concerto Grosso No. 7 in D minor",
+        "J. Haydn: Violin Concerto No. 1 in C major, Hob. VIIa:1",
+        "A. Vivaldi: The Four Seasons"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308811": {
+      "lines": [
+        "W.A. Mozart: Sonata for Violin and Piano No. 21 in e minor, KV 304",
+        "E. Chausson: Poème for Violin and Piano, Op. 25",
+        "R. Strauss: Sonata for Violin and Piano in E-flat Major, Op. 18"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308702": {
+      "lines": [
+        "Johannes Brahms: Sonata for Violin and Piano No. 1 in G major, Op. 78",
+        "Johannes Brahms: Sonata for Violin and Piano No. 2 in A major, Op. 100",
+        "Johannes Brahms: Intermezzo in E flat major Op. 117, NO. 1",
+        "Johannes Brahms: Sonata for Violin and Piano No. 3 in d minor, Op. 108"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308750": {
+      "lines": [
+        "Gilles Silvestrini: Horae Volubiles",
+        "Wolfgang Amadeus Mozart: Oboe Quartet in F-Major, KV 370",
+        "Thomas Indermühle: Suite mélancolique",
+        "Lukáš Sommer: Dances and Sorrows Oboe and String Quartet"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308802": {
+      "lines": [
+        "Robert Schumann: Frauenliebe und Leben",
+        "Henri Duparc: L'invitation au voyage",
+        "Henri Duparc: Soupir",
+        "Henri Duparc: Lamento",
+        "Henri Duparc: La vie antérieure",
+        "Henri Duparc: Chanson triste",
+        "Henri Duparc: Extase",
+        "Henri Duparc: Le manoir de Rosemonde",
+        "Henri Duparc: Phidylé"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308774": {
+      "lines": [
+        "Giacomo Puccini: TURANDOT"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308708": {
+      "lines": [
+        "L. v. Beethoven: Ode an die Freude, from Symphony No.9",
+        "C. Orff: 'O Fortuna' from <Carmina burana> (1936)",
+        "T. L. de Victoria: 'Tenebrae factae sunt' from <Officium hebdomadae sanctae> (1585)",
+        "F. Schubert: Regina coeli, Op.1",
+        "F. Couperin: 'Jubilemus, exultemus' from the motet <Sainte-Suzanne>",
+        "C. Franck: Panis angelicus, FWV61 (1860)",
+        "A. Lloyd Webber: 'Pie Jesu' from <Requiem> (1984)",
+        "G. Verdi: 'Va, pensiero, sull'ali dorate' Chorus of the Hebrew Slaves, from the Opera <Nabucco> (1842)",
+        "H. Kratochwil: Jubilate Deo, Op.157a (1976)",
+        "J. Strauss: Matrosenpolka, Op.52",
+        "J. Strauss II: Kaiserwalzer, Op.437 (1889)",
+        "L. Bricusse / A. Newley: 'A Wonderful Day' from the musical <The Roar of the Greasepaint – The Smell of the Crowd> (1964)",
+        "A. Menken: 'A Whole New World' from the Disney film <Aladdin> (1992)",
+        "E. Morricone: 'Nella Fantasia' from the film <The Mission> (1986)",
+        "M. Gold / B. Lloyd / F. Mertens: Forever Young",
+        "B. Andersson / B. Ulvaeus: Two ABBA Hits - Dancing Queen (1976) & Mamma Mia (1975)",
+        "D. Modugno: Volare: Nel blu dipinto di blu",
+        "Á. Piazzolla: Libertango (1974)",
+        "J. Strauss II: Tritsch Tratsch, Op.214 (1858)",
+        "J. Strauss II: An der schönen blauen Donau, Op.314 (1867)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308749": {
+      "lines": [
+        "루트비히 판 베토벤: 교향곡 제9번 중 <환희의 송가>",
+        "카를 오르프: <카르미나 부라나> 중 '오 포르투나'",
+        "토마스 루이스 데 빅토리아: <성주간 성무일도> 중 '어둠이 드리웠도다'",
+        "페르디난트 슈베르트: <레지나 첼리>, Op. 1",
+        "프랑수아 쿠프랭: 모테트 <성녀 수산나> 중 '환호하고 기뻐하라'",
+        "세자르 프랑크: 생명의 양식, FWV 61",
+        "앤드루 로이드 웨버: <레퀴엠> 중 '피에 예수'",
+        "독창곡 (추후 안내)",
+        "주세페 베르디: 오페라 <나부코> 중 '가라, 내 생각이어, 금빛 날개를 타고' (히브리 노예들의 합창)",
+        "하인츠 크라토흐빌: 모테트 <하느님께 환호하라>, Op. 157a",
+        "요제프 슈트라우스 2세: 수병 폴카, Op. 52",
+        "요한 슈트라우스 2세: 황제 왈츠, Op. 437",
+        "레슬리 브리커스 / 앤서니 뉴리: 뮤지컬 <크리스마스캐럴의 표호 - 군중의 냄새>(1964) 중 '멋진 하루'",
+        "앨런 멩컨: 디즈니 애니메이션 영화 <알라딘>(1992) 중 '새로운 세상'",
+        "엔니오 모리코네: 영화 <미션> 중 '넬라 판타지아'",
+        "알파빌: <포에버 영>",
+        "베니 안데르손 / 비에른 울바에우스 / 스티그 안데르손: 아바(ABBA) 히트곡 2곡 - <댄싱 퀸> & <맘마 미아>",
+        "도메니코 모두뇨: 볼라레: 넬 블루 디핀토 디 블루",
+        "아스토르 피아졸라: 리베르탱고",
+        "요한 슈트라우스 2세: 트리치 트라치 폴카, Op. 214",
+        "요한 슈트라우스 2세: 아름답고 푸른 도나우, Op. 314"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308776": {
+      "lines": [
+        "L.V. Beethoven: Piano Concerto No.5 in Eb Major, Op.73 'Emperor'",
+        "P.I. Tchaikovsky: Piano Concerto No.1 in Bb minor, Op. 23",
+        "P.I. Tchaikovsky: Symphony No.6 in B minor, Op.74 'Pathétique'"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308715": {
+      "lines": [
+        "마녀배달부 키키 > A Town with An Ocean View",
+        "바람계곡의 나우시카 > Bird man",
+        "이웃집 토토로 > Stroll",
+        "천공의 성 라퓨타 > Carrying you",
+        "모노노케 히메 > Ashitaka and San",
+        "Cinema Nostalgia",
+        "바람계곡의 나우시카 > Legend of the Wind",
+        "센과 치히로의 행방불명 > The Name of Life",
+        "붉은 돼지 > The Bygone Days",
+        "하울의 움직이는 성 > Merry go round of life",
+        "사무라이 키즈 > Water Traveller",
+        "그대들은 어떻게 살 것인가 > Spinning Globe",
+        "붉은 돼지 > Madness",
+        "모노노케 히메 > Symphonic Suite",
+        "마녀배달부 키키 > Mom's broom",
+        "벼랑 위의 포뇨 > An anthem of mother and ocean",
+        "벼랑 위의 포뇨 > Main Theme",
+        "Oriental Wind",
+        "센과 치히로의 행방불명 > Always with me",
+        "센과 치히로의 행방불명 > Again"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308744": {
+      "lines": [
+        "Ludwig van Beethoven: Egmont Overture, Op. 84",
+        "Ludwig van Beethoven: Concertsatz for Violin and Orchestra, WoO 5",
+        "Ludwig van Beethoven: Romance No.1 for Violin and Orchestra in G Major, Op. 40",
+        "Ludwig van Beethoven: Triple Concerto in C Major, Op. 56",
+        "Ludwig van Beethoven: Violin Concerto in D Major, Op. 61"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308705": {
+      "lines": [
+        "디터 암만: 열광(2014-2016)",
+        "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+        "라흐마니노프: 춤, Op. 35",
+        "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+        "윤이상: 공간 (1992)",
+        "프로코피예프: 첼로 소나타 C장조, Op. 119",
+        "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+        "리스트: 피아노 제2번 B단조, S. 171",
+        "존 루터: 두 마리의 꾀꼬리",
+        "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+        "멘델스존: 눈을 들어 산을 보라",
+        "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+        "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+        "라흐마니노프: 첼로 소나타(1991-1994)",
+        "코다이: 세레나데, Op. 12 외",
+        "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+        "리게티: 자라 기도, Op. 37 중 발췌",
+        "드보르자크: 자라 속에서, Op. 63, B. 126",
+        "페테리스 바스크: 평원의 풍경(2002)",
+        "안데르스 에덴로트: 퍼스 미 더 재즈",
+        "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+        "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+        "U2: MLK (arr. B. 칠콧) 외",
+        "하이든: 변주곡 F단조, Hob. XVII:6",
+        "드뷔시: 영상 I-II",
+        "드뷔시: 어린이 차지",
+        "슈만: 유모레스크, Op. 20",
+        "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+        "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+        "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+        "디터 암만: 마일드 파열 (2003)",
+        "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+        "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+        "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+        "비발디: 현을 위한 협주곡 C장조, RV 157",
+        "비발디: 나사 도미누스, RV 608 외",
+        "몬테베르디: 베아타 비르 I",
+        "카프리엘리: 14성부를 위한 소나타 제8번 외",
+        "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+        "이안 큄: 판타지아 '노 템포라'(2024)",
+        "메시앙: 주제와 변주",
+        "바르토크: 바이올린 소나타 제2번, Sz. 75",
+        "프랑크 도나토니: 헛(1989)",
+        "디터 암만: 프레스토 소나티네(2006)",
+        "신현상: 신작",
+        "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+        "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+        "브루크너: 교향곡 제2번 D장조, WAB 109",
+        "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+        "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+        "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+        "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+        "조지 크럼: 환영(1979) 외",
+        "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+        "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+        "올가 노이비르트: 불의의 한 장소(2007)",
+        "디터 암만: 번개의 그림자(2013-2014)",
+        "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+        "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+        "슈만: 피아노사중주 E♭장조, Op. 47"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308717": {
+      "lines": [
+        "디터 암만: 열광(2014-2016)",
+        "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+        "라흐마니노프: 춤, Op. 35",
+        "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+        "윤이상: 공간 (1992)",
+        "프로코피예프: 첼로 소나타 C장조, Op. 119",
+        "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+        "리스트: 피아노 제2번 B단조, S. 171",
+        "존 루터: 두 마리의 꾀꼬리",
+        "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+        "멘델스존: 눈을 들어 산을 보라",
+        "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+        "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+        "라흐마니노프: 첼로 소나타(1991-1994)",
+        "코다이: 세레나데, Op. 12 외",
+        "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+        "리게티: 자라 기도, Op. 37 중 발췌",
+        "드보르자크: 자라 속에서, Op. 63, B. 126",
+        "페테리스 바스크: 평원의 풍경(2002)",
+        "안데르스 에덴로트: 퍼스 미 더 재즈",
+        "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+        "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+        "U2: MLK (arr. B. 칠콧) 외",
+        "하이든: 변주곡 F단조, Hob. XVII:6",
+        "드뷔시: 영상 I-II",
+        "드뷔시: 어린이 차지",
+        "슈만: 유모레스크, Op. 20",
+        "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+        "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+        "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+        "디터 암만: 마일드 파열 (2003)",
+        "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+        "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+        "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+        "비발디: 현을 위한 협주곡 C장조, RV 157",
+        "비발디: 나사 도미누스, RV 608 외",
+        "몬테베르디: 베아타 비르 I",
+        "카프리엘리: 14성부를 위한 소나타 제8번 외",
+        "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+        "이안 큄: 판타지아 '노 템포라'(2024)",
+        "메시앙: 주제와 변주",
+        "바르토크: 바이올린 소나타 제2번, Sz. 75",
+        "프랑크 도나토니: 헛(1989)",
+        "디터 암만: 프레스토 소나티네(2006)",
+        "신현상: 신작",
+        "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+        "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+        "브루크너: 교향곡 제2번 D장조, WAB 109",
+        "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+        "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+        "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+        "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+        "조지 크럼: 환영(1979) 외",
+        "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+        "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+        "올가 노이비르트: 불의의 한 장소(2007)",
+        "디터 암만: 번개의 그림자(2013-2014)",
+        "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+        "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+        "슈만: 피아노사중주 E♭장조, Op. 47"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308706": {
+      "lines": [
+        "디터 암만: 열광(2014-2016)",
+        "리스트: 피아노 협주곡 제2번 A장조, S. 125",
+        "라흐마니노프: 춤, Op. 35",
+        "요하네스 쉴호른: 아이들을 위한 디베르티멘토(2023)",
+        "윤이상: 공간 (1992)",
+        "프로코피예프: 첼로 소나타 C장조, Op. 119",
+        "베토벤: 피아노 소나타 제8번 E♭장조, Op. 31 No. 3",
+        "리스트: 피아노 제2번 B단조, S. 171",
+        "존 루터: 두 마리의 꾀꼬리",
+        "라벨: 세 개의 노래, M. 69 중 제3곡 롱드",
+        "멘델스존: 눈을 들어 산을 보라",
+        "존 레넌 & 폴 매카트니: 블랙버드 (arr. D. 런즈윅) 외",
+        "드보르자크: 삼중주 C장조, Op. 74, B. 148",
+        "라흐마니노프: 첼로 소나타(1991-1994)",
+        "코다이: 세레나데, Op. 12 외",
+        "마르틴 스몰카: 아누는 데어(2010-1/2014)",
+        "리게티: 자라 기도, Op. 37 중 발췌",
+        "드보르자크: 자라 속에서, Op. 63, B. 126",
+        "페테리스 바스크: 평원의 풍경(2002)",
+        "안데르스 에덴로트: 퍼스 미 더 재즈",
+        "델버트 매클린: 아임 어 트레인 (arr. P. 나이트)",
+        "빌리 조엘: 앤 쏘 잇 고즈 (arr. J. 레이)",
+        "U2: MLK (arr. B. 칠콧) 외",
+        "하이든: 변주곡 F단조, Hob. XVII:6",
+        "드뷔시: 영상 I-II",
+        "드뷔시: 어린이 차지",
+        "슈만: 유모레스크, Op. 20",
+        "스트라빈스키: 협주곡 D장조 '덤바튼 오크스'",
+        "디터 암만: 비올라 협주곡 '노 템포라'(2020-2023)",
+        "모차르트: 교향곡 제38번 D장조, K. 425 '린츠'",
+        "디터 암만: 마일드 파열 (2003)",
+        "야나체크: 현악 사중주 제1번 '크로이처 소나타'",
+        "슈베르트: 현악 사중주 제15번 G장조, D. 887",
+        "비발디: 칸타타 '그만 두어라, 이제 그만 두어라', RV 684",
+        "비발디: 현을 위한 협주곡 C장조, RV 157",
+        "비발디: 나사 도미누스, RV 608 외",
+        "몬테베르디: 베아타 비르 I",
+        "카프리엘리: 14성부를 위한 소나타 제8번 외",
+        "라벨: 바이올린 소나타 제2번 G장조, M. 12 'Posthume'",
+        "이안 큄: 판타지아 '노 템포라'(2024)",
+        "메시앙: 주제와 변주",
+        "바르토크: 바이올린 소나타 제2번, Sz. 75",
+        "프랑크 도나토니: 헛(1989)",
+        "디터 암만: 프레스토 소나티네(2006)",
+        "신현상: 신작",
+        "스티븐 가즈오 다카스카: 사이드스(제1부) (2009-15) 외",
+        "시마노프스키: 바이올린 협주곡 제1번, Op. 35",
+        "브루크너: 교향곡 제2번 D장조, WAB 109",
+        "슈만: 리더크라이스, Op. 39 중 제5곡 '달밤'",
+        "데니쉬: 한국의 시 '사랑과 죽음의 노래 중 제2곡 '어둠 속에서'",
+        "길리: 헤르만 헤세의 시 '제 5세' '나는 세상에서 잊혀졌다'",
+        "세실 샤미나드: 내 개의 노래, Op. 13 중 제3곡 '빛나는 이 밤에'",
+        "조지 크럼: 환영(1979) 외",
+        "스트라빈스키: 열두 개의 악기를 위한 콘체르티노(1952)",
+        "클레멘스 가브스틴트: 코믹 센스, 제1부(2002-2003)",
+        "올가 노이비르트: 불의의 한 장소(2007)",
+        "디터 암만: 번개의 그림자(2013-2014)",
+        "베토벤: 현악사중주 제6번 C장조, Op. 9 No. 3",
+        "드오르자크: 현악사중주를 위한 세레나데 C장조, Op. 10",
+        "슈만: 피아노사중주 E♭장조, Op. 47"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308768": {
+      "lines": [
+        "마이클 Michael, 2026",
+        "라라랜드 La La Land, 2016",
+        "인셉션 Inception, 2010",
+        "트와일라잇 : 브레이킹 던 The Twilight Saga: Breaking Dawn, 2012",
+        "인터스텔라 Interstellar, 2014",
+        "캐리비안의 해적 Pirates of the Caribbean, 2003",
+        "시네마 천국 Cinema Paradiso, 1990",
+        "아비정전 Days of Being Wild, 1990",
+        "미션 임파서블 Mission: Impossible, 1996",
+        "E.T. The Extra-Terrestrial, 1984",
+        "지브리 OST 메들리 Music from Ghibli Movies",
+        "디즈니 OST 메들리 Music from Disney Movies"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
     }
   }
 }
