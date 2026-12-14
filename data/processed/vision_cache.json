@@ -10140,6 +10140,189 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 2
+    },
+    "PF308863": {
+      "lines": [
+        "P. Cornelius: Weihnachtslieder, Op. 8 (I. Christbaum, II. Die Hirten, IV. Simeon, V. Christus der Kinderfreund, VI. Christkind)",
+        "L. v. Beethoven: Sonata for Violin and Piano No. 9 “Kreutzer” (I. Adagio sostenuto - Presto)",
+        "P. Gaubert: Pièce romantique",
+        "A. Piazzolla: Invierno Porteño",
+        "Y. Songkiatkul: Christmas Fantasy for 2 Pianos 8 Hands",
+        "P. Tchaikovsky: The Nutcracker Suite, Op. 71a (I. Ouverture miniature, II. Danses caractéristiques: Marche, III. Valse des fleurs)",
+        "Joo-Hye Lee: La façon française"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308830": {
+      "lines": [
+        "Gaetano Donizetti: Concerto for Horn and String Orchestra, I. Andante, II. Allegro",
+        "Carl Stamitz: Clarinet Concerto No. 8 in B-flat major, I. Allegro",
+        "Nikolai Rimsky-Korsakov: Trombone Concerto in B-flat major, I. Allegro vivace",
+        "Johann Sebastian Bach: Violin Concerto No. 2 in E major, BWV 1042, I. Allegro",
+        "Georg Eduard Goltermann: Cello Concerto No. 4 in G major, Op. 65, I. Allegro",
+        "Johann Stamitz: Clarinet Concerto in B-flat major, I. Allegro moderato",
+        "Felix Mendelssohn Bartholdy: Concerto for Violin and String Orchestra in D minor, MWV O 3, III. Allegro",
+        "Jan Antonín Koželuh: Concerto for Bassoon and Orchestra in C major, III. Allegro assai"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308856": {
+      "lines": [
+        "P. I. Tchaikovsky: 〈행진곡〉 (사계 중)",
+        "C. W. Gluck: Che farò senza Euridice (오르페오와 에우리디체)",
+        "G. Puccini: O mio babbino caro (잔니 스키키)",
+        "J. Offenbach: Belle nuit, ô nuit d'amour (호프만의 이야기)",
+        "G. Puccini: Che gelida manina (라 보엠)",
+        "G. Puccini: Sì, mi chiamano Mimì (라 보엠)",
+        "G. Puccini: O soave fanciulla (라 보엠)",
+        "C. Saint-Saëns: Mon cœur s'ouvre à ta voix (삼손과 데릴라)",
+        "G. Bizet: Votre toast, je peux vous le rendre (카르멘)",
+        "W. A. Mozart: Là ci darem la mano (돈 조반니)",
+        "W. A. Mozart: Dalla sua pace (돈 조반니)",
+        "G. Donizetti: Udite, udite, o rustici (사랑의 묘약)",
+        "G. Donizetti: Voglio dire.. lo stupendo elixir (사랑의 묘약)",
+        "G. Verdi: Libiamo ne' lieti calici (라 트라비아타)",
+        "J. F. Wade: Adeste fideles (참 반가운 성도여)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308842": {
+      "lines": [
+        "꽃의 왈츠 (Waltz of the Flowers)",
+        "썰매 타기 (Sleigh Ride)",
+        "겨울바람",
+        "꼬마 눈사람",
+        "루돌프 사슴코",
+        "Jingle Bell Rock (나홀로집에 OST)",
+        "겨울왕국 메들리"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308872": {
+      "lines": [
+        "차이콥스키: 1812 서곡",
+        "차이콥스키: 교향곡 제5번"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308873": {
+      "lines": [
+        "G. F. Händel: And the glory, the glory of the Lord",
+        "G. F. Händel: And He shall purify",
+        "G. F. Händel: For unto us a Child is born",
+        "G. F. Händel: Hallelujah",
+        "아름답게 장식하세",
+        "루돌프 사슴 코",
+        "We wish you a merry Christmas",
+        "창밖을 보라",
+        "크리스마스 폴카",
+        "울면 안돼",
+        "종소리 울려라",
+        "고요한 밤, 거룩한 밤",
+        "북 치는 소년",
+        "Outro - Feliz Navidad",
+        "Ariel Ramirez: La Anunciacion",
+        "Ariel Ramirez: La Peregrinacion",
+        "Ariel Ramirez: El nacimiento",
+        "Ariel Ramirez: Los pastores",
+        "Ariel Ramirez: Los reyes magos",
+        "Ariel Ramirez: La Huida"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308823": {
+      "lines": [
+        "A. Dvořák: Humoresque",
+        "E. Toselli: Serenade Op. 6",
+        "Danny Boy",
+        "P. A. Génin: Carnaval de Venise Op. 14",
+        "F. Suppe: Operetta ‘Poet and Peasant’ Overture",
+        "J. Pachelbel: Canon in D"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308821": {
+      "lines": [
+        "F. v. Suppé: Leichte Kavallerie, Overture",
+        "J. Strauss II: Die Fledermaus, Overture",
+        "임긍수: 강 건너 봄이 오듯",
+        "J. Strauss II: Frühlingsstimmen, Walzer, Op. 410",
+        "F. Lehár: Dein ist mein ganzes Herz (from Operetta 'Das Land Lächelns')",
+        "F. v. Suppé: Dichter und Bauer, Overture",
+        "L. v. Beethoven: Egmont, Overture Op. 84",
+        "G. Rossini: William Tell, Overture",
+        "G. Puccini: Nessun dorma (from Opera 'Turandot')",
+        "F. Lehár: Meine Lippen, sie küssen so heiß (from Operetta 'Giuditta')",
+        "J. Strauss II: Tritsch-Tratsch-Polka, Op. 214",
+        "J. Strauss II: Unter Donner und Blitz, Polka schnell, Op. 324",
+        "F. Lehár: Lippen schweigen (from Operetta 'Die Lustige Witwe')",
+        "J. Strauss II: An der schönen blauen Donau, Walzer, Op. 314"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308870": {
+      "lines": [
+        "Max Bruch: Romanze in F major op. 85",
+        "Robert Schumann: Drei Romanzen Op. 94 (I. Nicht schnell — Moderato, II. Einfach, innig — Semplice, affettuoso, III. Nicht schnell — Moderato)",
+        "Frank Bridge: Lament for Two Violas",
+        "Krzysztof Penderecki: Cadenza for Viola Solo",
+        "Rebecca Clarke: Sonata for Viola and Piano (I. Impetuoso, II. Vivace, III. Adagio)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308825": {
+      "lines": [
+        "안토닌 드보르자크: 교향곡 제9번 e단조, Op. 95 '신세계로부터' 중 4악장",
+        "프란츠 레하르: 오페레타 <미소의 나라> 중 '그대는 나의 모든 것'",
+        "안토닌 드보르자크: 오페라 <루살카> 중 '달에게 부치는 노래'",
+        "요한 슈트라우스 2세: 아름답고 푸른 도나우",
+        "빅터 허버트: 오페레타 <말괄량이 마리에타> 중 '이탈리아 거리의 노래'",
+        "자코모 푸치니: 오페라 <투란도트> 중 '공주는 잠 못 이루고'",
+        "프란츠 레하르: 오페레타 <유쾌한 미망인> 중 '입술은 침묵하고'",
+        "프란츠 폰 주페: <시인과 농부> 서곡",
+        "표트르 차이콥스키: 발레 <잠자는 숲속의 미녀> 중 '로즈 아다지오'",
+        "표트르 차이콥스키: <백조의 호수> 모음곡 | 춤곡 - 왈츠의 춤 - 정경",
+        "표트르 차이콥스키: 발레 <백조의 호수> 중 '파 드 되'",
+        "루트비히 밍쿠스: 발레 <돈키호테> 중 '그랑 파 드 되'",
+        "요한 슈트라우스 2세: 트리치 트라치(수다쟁이) 폴카",
+        "요한 슈트라우스 2세: 사냥 폴카",
+        "요한 슈트라우스 2세: 천둥과 번개 폴카"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308869": {
+      "lines": [
+        "센과 치히로의 행방불명 (Spirited Away)",
+        "기쿠지로의 여름 (Kikujiro)",
+        "원령공주 (Princess Mononoke)",
+        "벼랑 위의 포뇨 (Ponyo on the Cliff by the Sea)",
+        "천공의 성 라퓨타 (Castle In The Sky)",
+        "마녀배달부 키키 (Kiki's Delivery Service)",
+        "하울의 움직이는 성 (Howl's Moving Castle)",
+        "이웃집 토토로 (My Neighbor Totoro)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308843": {
+      "lines": [
+        "Ludwig van Beethoven: Piano Sonata No.17 in d minor, \"Tempest\", Op.31/2",
+        "Frédéric Chopin: Ballade for Piano No.3 in A-flat Major, Op.47, CT.4",
+        "Maurice Ravel: Jeux d'eau for Piano, M.30",
+        "Robert Schumann: Carnaval for Piano, Op.9"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
     }
   }
 }
