@@ -10323,6 +10323,448 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 2
+    },
+    "PF307678": {
+      "lines": [
+        "이웃집 토토로",
+        "Rain+Summer",
+        "Departure",
+        "모노노케히메",
+        "하울의 움직이는 성",
+        "센과 치히로의 행방불명"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308966": {
+      "lines": [
+        "D. Scarlatti: Sonata in F minor K. 481",
+        "D. Scarlatti: Sonata in B minor K. 27",
+        "J. Haydn: Piano Sonata in C Major, Hob. XVI: 48",
+        "W. A. Mozart: 12 Variations on \"Ah, vous dirai-je Maman\", K. 265",
+        "F. Schubert: 4 Impromptus Op. 90 , D. 899"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF305896": {
+      "lines": [
+        "베토벤: 교향곡 제9번 d단조, Op.125 '합창'"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF307321": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF306972": {
+      "lines": [
+        "P. I. Tchaikovsky: Swan Lake, Op. 20",
+        "David Foster: The Prayer",
+        "L. v. Beethoven: Symphony No. 5, 4th Movement",
+        "최성환: Arirang Fantasy",
+        "대한민국의 선물",
+        "Francesco Sartori: Time to Say Goodbye"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308945": {
+      "lines": [
+        "Warriors",
+        "Legends Never Die",
+        "Baba Yetu",
+        "We Wish You a Merry Christmas",
+        "José Feliciano: Feliz Navidad",
+        "Vaughn Monroe: Let it snow! Let it snow! Let it snow!"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF307559": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308639": {
+      "lines": [
+        "Reynaldo Hahn: Si mes vers avaient des ailes",
+        "Reynaldo Hahn: A Chloris",
+        "Ludwig van Beethoven: An die ferne Geliebte Op. 98 (1. Auf dem Hügel sitz ich spähend, 2. Wo die Berge so blau, 3. Leichte Segler in den Höhen, 4. Diese Wolken in den Höhen, 5. Es kehret der Maien, es blühet die Au, 6. Nimm sie hin denn, diese Lieder)",
+        "Maurice Ravel: Don Quichotte à Dulcinée (1. Chanson Romanesque, 2. Chanson épique, 3. Chanson à boire)",
+        "Jacques Offenbach: Air de la griserie - Ah! quel dîner je viens de faire! from Opera <La Périchole>",
+        "Moises Simons: C'est ça la vie, c'est ça l'amour from Operetta <Toi c'est moi>",
+        "Frederick Loewe: I could have danced all night from Musical <My fair lady>",
+        "Cesare Andrea Bixio: Mamma",
+        "Agustin Lara: Granada",
+        "Leonard Bernstein: Tonight from Musical <West side story>"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308936": {
+      "lines": [
+        "J. Brahms: Variations on a theme by Handel, Op. 24",
+        "F. Schubert: Impromptu Op. 90, D. 899: No. 3 in G flat Major: Andante",
+        "S. Prokofiev: Sonata No. 7 in B flat Major, Op. 83"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308960": {
+      "lines": [
+        "E. Elgar: Salut d’amour, Op.12",
+        "C.P.E. Bach: Hamburger Sonata in G, H.564",
+        "F. Schubert: Trockne Blumen, D.802"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308923": {
+      "lines": [
+        "신귀복: 홍난파의 바이올린",
+        "신귀복: 이세상 사람들이여",
+        "신귀복: 꿈으로 오는 사람아",
+        "신귀복: 보고싶은 얼굴",
+        "신귀복: 아버지",
+        "신귀복: 당신은",
+        "신귀복: 수선화",
+        "신귀복: 사랑을 그리며",
+        "신귀복: 어머니사랑",
+        "신귀복: 만추",
+        "신귀복: 백두산",
+        "신귀복: 상주에서",
+        "신귀복: 비개인 날",
+        "신귀복: 청계산커피",
+        "신귀복: 바다풍경",
+        "신귀복: 얼굴",
+        "신귀복: 내 사랑아",
+        "신귀복: 촛불",
+        "신귀복: 황무지에 홀로 핀 꽃"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308896": {
+      "lines": [
+        "G. Rossini: Cavatina di Rosina \"Una voce poco fa\" from Opera Il barbiere di Siviglia",
+        "A. Giampieri: Il Carnevale di Venezia, Capriccio variato",
+        "G. Rossini: Variations on \"Cavatina Figaro\" from Opera Il barbiere di Siviglia",
+        "P. I. Tchaikovsky: Variations on The Nutcracker"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308946": {
+      "lines": [
+        "마중",
+        "첫사랑",
+        "그리운 금강산",
+        "호두까기 인형",
+        "겨울눈꽃",
+        "천사마음",
+        "Time to Say Goodbye"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308958": {
+      "lines": [
+        "P.I.Tchaikovsky: The Seasons, Op. 37a, VI. June. “Barcarolle” (arr. for piano trio)",
+        "Claude Debussy: Piano Trio in G major",
+        "Dmitri Shostakovich: Piano Trio No.2 in e minor, Op.67"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308965": {
+      "lines": [
+        "P. I. Tchaikovsky: 폴로네이즈(Polonaise) from Opera <예브게니 오네긴(Eugene Onegin)>, Op. 24",
+        "J. Strauss II: 봄의 소리 왈츠(Frühlingsstimmen), Op. 410",
+        "G. Verdi: \"여자의 마음(La donna è mobile)\" from Opera <리골레토(Rigoletto)>",
+        "G. Bizet: \"투우사의 노래(Chanson du Toréador)\" from Opera <카르멘(Carmen)>",
+        "G. Bizet: \"신나는 트라이앵글 소리(Les tringles des sistres tintaient)\" from Opera <카르멘(Carmen)>",
+        "E. Kálmán: \"춤추고 싶어(Tanzen möcht' ich)\" from Operetta <집시 공주(Die Csárdásfürstin)>",
+        "F. Lehár: \"입술은 침묵하고(Lippen schweigen)\" from Operetta <유쾌한 미망인(Die lustige Witwe)>",
+        "V. Herbert: \"이탈리아 거리의 노래(Italian Street Song)\" from Operetta <말괄량이 마리에타(Naughty Marietta)>",
+        "J. Strauss I: 라데츠키 행진곡(Radetzky Marsch), Op. 228",
+        "J. Offenbach: \"캉캉(Can-Can)\" from Operetta <지옥의 오르페(Orphée aux enfers)>",
+        "L. Denza: 푸니쿨리 푸니쿨라(Funiculì, Funiculà)",
+        "G. Verdi: \"축배의 노래(Brindisi)\" from Opera <라 트라비아타(La Traviata)>"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308904": {
+      "lines": [
+        "F. P. Tosti: Consolazione (1. Non pianger più, 2. Ancora qualche rosa è nei rosai..., 3. Tanto accadrà, ben che non sia d'aprile..., 4. Perché ti neghi con lo sguardo stanco?, 5. Sogna, sogna, mia cara anima!, 6. Settembre, 7. Quanto ha dormito, il cembalo!..., 8. Mentre che fra le tende scolorate...)",
+        "W. A. Mozart: Le nozze di Figaro - Hai già vinta la causa",
+        "P. I. Tchaikovsky: Пиковая дама (The Queen of Spades) - «Я вас люблю» (Ya vas lyublyu)",
+        "김동환: 그리운 마음",
+        "조혜영: 못 잊어",
+        "J. Brahms: Vier ernste Gesänge, Op. 121 (1. Denn es gehet dem Menschen, 2. Ich wandte mich und sahe an alle, 3. O Tod, o Tod, wie bitter bist du, 4. Wenn ich mit Menschen)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308990": {
+      "lines": [
+        "요한 슈트라우스 2세: 오페레타 <박쥐> 서곡",
+        "볼프강 아마데우스 모차르트: 오페라 <마술피리> 중 “밤의 여왕의 아리아”",
+        "요한 슈트라우스 2세: 봄의 소리, Op. 410",
+        "가브리엘 포레: 시칠리아노, Op. 78",
+        "조르주 비제: 오페라 <카르멘> 중 “투우사의 노래”",
+        "카를 밀뢰커: 오페레타 <가스파로네> 중 “진흙빛 장미”",
+        "프란츠 레하르: 오페레타 <유쾌한 미망인> 중 “입술은 침묵하고”",
+        "요한 슈트라우스 2세: 남쪽에서 온 장미, Op. 388",
+        "요한 슈트라우스 2세: 천일야화, Op. 346",
+        "요제프 슈트라우스: 여자의 마음, Op. 166",
+        "요한 슈트라우스 2세: 트리치 트라치 폴카, Op. 214",
+        "에두아르트 슈트라우스: 길을 비켜라!, Op. 45",
+        "요한 슈트라우스 2세: 아름답고 푸른 도나우강, Op. 314"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308906": {
+      "lines": [
+        "Clara Schumann: Variationen über ein Thema von Robert Schumann, Op. 20",
+        "Robert Schumann: Davidsbündlertänze, Op. 6",
+        "Fritz Kreisler / Sergei Rachmaninoff: Liebesleid",
+        "Sergei Rachmaninoff: Variations on a Theme of Chopin, Op. 22"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308971": {
+      "lines": [
+        "L. v. 베토벤: 〈에그몬트〉 서곡, Op. 84",
+        "L. v. 베토벤: 바이올린을 위한 로망스 제1번 G장조, Op. 40",
+        "G. 푸치니: 오페라 〈라 보엠〉 중 '내가 거리에 나가면'",
+        "G. 푸치니: 오페라 〈잔니 스키키〉 중 '오 사랑하는 나의 아버지'",
+        "L. v. 베토벤: 교향곡 제1번 C장조, Op. 21 (I. Adagio molto - Allegro con brio, II. Andante cantabile con moto, III. Menuetto: Allegro molto e vivace, IV. Adagio - Allegro molto e vivace)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308950": {
+      "lines": [
+        "막스 브루흐 Max Bruch: 바이올린 협주곡 제1번 사단조, Op. 26",
+        "안토닌 드보르자크 Antonín Dvořák: 교향곡 제9번 마단조, Op. 95 ‘신세계로부터’"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309018": {
+      "lines": [
+        "P. I. Tchaikovsky: ‘Polonaise’ from Opera <Eugene Onegin>",
+        "P. I. Tchaikovsky: ‘Tatjana’s letter’ from Opera <Eugene Onegin>",
+        "P. I. Tchaikovsky: Fantasy Overture ‘Romeo and Juliet’",
+        "P. I. Tchaikovsky: ‘Iolanta’s Aria’ from Opera <Iolanta>, Op. 69",
+        "S. Rachmaninoff: ‘O, ne rydai moi Paolo’ from Opera <Francesca da Rimini>, Op. 25",
+        "P. I. Tchaikovsky: Ballet Suite No. 1 <Nutcracker>, Op. 71a"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309005": {
+      "lines": [
+        "F. Chopin: Nocturnes Op. 55 No. 2 in E-flat Major",
+        "F. Chopin: Nocturnes Op. 48 No. 1 in c minor",
+        "F. Chopin: 4 Impromptus Op. 29 in A-flat Major",
+        "F. Chopin: 4 Impromptus Op. 36 in F-sharp Major",
+        "F. Chopin: 4 Impromptus Op. 51 in G-flat Major",
+        "F. Chopin: 4 Impromptus Op. 66 in c-sharp minor",
+        "F. Chopin: Sonata No. 3 in b minor, Op. 58"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308962": {
+      "lines": [
+        "이웃집 토토로 Path of the wind",
+        "센과 치히로의 행방불명 The name of life",
+        "센과 치히로의 행방불명 Always with me",
+        "붉은 돼지 The bygone days",
+        "모노노케 히메 Legend of Ashitaka",
+        "모노노케 히메 Princess mononoke",
+        "하울의 움직이는 성 Merry go round",
+        "붉은 돼지 Madness",
+        "기쿠지로의 여름 Summer",
+        "바람 계곡의 나우시카 The bird man",
+        "굿바이 Memory",
+        "센과 치히로의 행방불명 Again",
+        "벼랑 위의 포뇨 Main theme",
+        "하나비 HANA-BI",
+        "천공의 성 라퓨타 Carrying you",
+        "마녀배달부 키키 A town with an ocean view"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308992": {
+      "lines": [
+        "WOLFGANG AMADEUS MOZART: Der Schauspieldirektor, K. 486 오페라 '극장 지배인' 서곡",
+        "ANTONIO SALIERI: Prima la musica e poi le parole 오페라 '음악이 먼저, 말은 나중에' 서곡",
+        "ANTONÍN DVOŘÁK: Cello Concerto in B minor, Op. 104 첼로 협주곡 나단조, 작품번호 104 (I. Allegro, II. Adagio ma non troppo, III. Finale: Allegro moderato)",
+        "JOHANNES BRAHMS: Symphony No. 3 in F major, Op. 90 교향곡 제3번 바장조, 작품번호 90 (I. Allegro con brio, II. Andante, III. Poco allegretto, IV. Allegro)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309003": {
+      "lines": [
+        "S. Rachmaninoff: Piano Concerto No. 2 in c minor, Op. 18",
+        "S. Rachmaninoff: Symphony No. 2 in e minor, Op. 27"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309002": {
+      "lines": [
+        "L. v. Beethoven: Piano Quartet No. 3 in C Major, WoO 36",
+        "L. v. Beethoven: Piano Quartet in E-flat Major, Op. 16a",
+        "L. v. Beethoven: String Quartet No. 14 in c-sharp minor, Op. 131"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308952": {
+      "lines": [
+        "H. Berlioz: ‘Tristia’, Op. 18",
+        "Grace Ann Lee: ‘Following Darkness Like a Dream’",
+        "S. Prokofiev: Selection from ‘Romeo and Juliet’ Suite"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308447": {
+      "lines": [
+        "Dieter Ammann: glut for orchestra (2014-2016)",
+        "F. Liszt: Piano Concerto No. 2 in A major, S. 125",
+        "S. Rachmaninoff: The Bells, Op. 35"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308267": {
+      "lines": [
+        "A. Vivaldi: IL PRETE ROSSO: Hommage à Antonio Vivaldi",
+        "A. Vivaldi: Concerto for Strings in C major, RV 114",
+        "A. Vivaldi: Cantata <Cessate, omai cessate>, RV 684",
+        "A. Vivaldi: Concerto for Strings in G major, RV 157",
+        "A. Vivaldi: Sonno, se pur tu sonno (Tito Manlio, RV 738)",
+        "A. Vivaldi: Sento in seno ch'in pioggia di lagrime (Giustino, RV 717)",
+        "A. Vivaldi: Concerto for Violin, Strings and Basso Continuo in E major, Op. 8 No. 1, RV 269 “La primavera”",
+        "A. Vivaldi: Gemo in un punto e fremo (L'Olimpiade, RV 725)",
+        "A. Vivaldi: Concerto for Violin, Strings and Basso Continuo in G minor, Op. 8 No. 2, RV 315 “L'Estate”",
+        "A. Vivaldi: Nisi Dominus, RV 608"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308541": {
+      "lines": [
+        "C. Monteverdi: Sanctissimae Virgini missa senis vocibus, ac vesperae, Venezia, 1610",
+        "C. Monteverdi: Ps. 109: Dixit Dominus II, SV 264 (Selva morale e spirituale, Venezia, 1641)",
+        "C. Monteverdi: Et resurrexit, SV 260",
+        "C. Monteverdi: Ps. 110: Confitebor tibi Domini III (alla francese), SV 267 (Selva morale e spirituale, Venezia, 1641)",
+        "F. Usper: Sonata à 8 con quattro soprani (Compositioni Armoniche, Opera Terza, Venezia, 1619)",
+        "C. Monteverdi: Ps. 111: Beatus vir I, SV 268 (Selva morale e spirituale, Venezia, 1641)",
+        "A. Grandi: O intemerata - Motetto a due voci (Il Secondo Libro de Motetti, Venezia, 1627)",
+        "C. Monteverdi: Ps. 112: Laudate pueri II, SV 271 (Selva morale e spirituale, Venezia, 1641)",
+        "C. Monteverdi: Venite, sitientes, ad aquas, SV 335 (Seconda raccolta de' Sacri Canti, Venezia, 1624)",
+        "C. Monteverdi: Ps. 116: Laudate Dominum I, SV 272 (Selva morale e spirituale, Venezia, 1641)",
+        "G. Gabrieli: Sonata XVIII à 14, C. 211 (Canzoni et sonate, Venezia, 1615)",
+        "Ad coenam Agni providi",
+        "C. Monteverdi: Magnificat I, SV 281 (Selva morale e spirituale, Venezia, 1640)",
+        "C. Monteverdi: Cantate Domino à 6, SV 293 (Libro primo de motetti, Venezia, 1620)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308572": {
+      "lines": [
+        "G. Holst: 12 Songs of Humbert Wolfe, Op. 48, No. 12 “Betelgeuse”",
+        "Clara Schumann: Sechs Lieder, Op. 13, No. 4 “Der Mond kommt still gegangen”",
+        "R. Schumann: Liederkreis, Op. 39, No. 5 “Mondnacht”",
+        "R. Schumann: Liederkreis, Op. 39, No. 6 “Schöne Fremde”",
+        "R. Schumann: Liederkreis, Op. 39, No. 12 “Frühlingsnacht”",
+        "R. Schumann: Liederkreis, Op. 39, No. 10 “Zwielicht”",
+        "O. Messiaen: Harawi – chant d’amour et de mort, No. 12 “Dans le noir”",
+        "O. Messiaen: Chants de terre et de ciel, No. 6 “Résurrection”",
+        "G. Mahler: Rückert-Lieder, No. 5 “Ich bin der Welt abhanden gekommen”",
+        "Samuel Barber: 4 Songs, Op. 13, No. 3 “Sure on This Shining Night”",
+        "George Crumb: Apparition (1979)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308505": {
+      "lines": [
+        "I. Stravinsky: Concertino for 12 Instruments (1952)",
+        "Clemens Gadenstätter: Comic Sense, Staffel I (2002–2003)",
+        "Olga Neuwirth: Un posto nell'acqua (2009)",
+        "Dieter Ammann: Le réseau des reprises (2013-2014)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308450": {
+      "lines": [
+        "L. v. Beethoven: Leonore Overture No. 3 in C major, Op. 72b",
+        "John Adams: Absolute Jest for string quartet and orchestra (2011)",
+        "Isang Yun: Muak (1978)",
+        "R. Strauss: Rosenkavalier-Suite"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308987": {
+      "lines": [
+        "Ernő Dohnányi: ‘Symphonic Minutes’, Op. 36",
+        "E. Elgar: Cello Concerto in e minor, Op. 85",
+        "P. I. Tchaikovsky: Symphony No. 5 in e minor, Op. 64"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309006": {
+      "lines": [
+        "D. Shostakovich: Violin Concerto No. 1 in a minor, Op. 77",
+        "S. Rachmaninoff: Symphonic Dances, Op. 45"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309010": {
+      "lines": [
+        "Shin Kim: New work commissioned by KNSO",
+        "F. Mendelssohn: Violin Concerto in e minor, Op. 64",
+        "R. Schumann: Symphony No. 3 in E-flat Major, Op. 97, 'Rhenish'"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308981": {
+      "lines": [
+        "L. v. Beethoven: Piano Trio No. 7 in B-flat Major, Op. 97, 'Archduke'",
+        "L. v. Beethoven: String Quartet No. 4 in c minor, Op. 18, No. 4",
+        "L. v. Beethoven: Violin Sonata No. 8 in G Major, Op. 30, No. 3"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308989": {
+      "lines": [
+        "진은숙: ‘수비토 콘 포르자(subito con forza)’",
+        "프란츠 슈미트: ‘베토벤 주제에 의한 콘체르탄테 변주곡’",
+        "브람스: 교향곡 1번 다단조, Op. 68"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
     }
   }
 }
