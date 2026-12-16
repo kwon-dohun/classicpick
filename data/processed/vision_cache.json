@@ -10765,6 +10765,285 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 1
+    },
+    "PF309013": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308696": {
+      "lines": [
+        "R. Schumann: Drei Romanzen für Oboe und Klavier, Op. 94",
+        "T. Lalliet: Prélude et Variations sur \"Le Carnaval de Venise\", Op. 20",
+        "A. Morris: Four Personalities for Oboe and Piano",
+        "J. Rietz: Konzert für Oboe und Orchester f-Moll, Op. 33",
+        "J. Ibert: Five Pieces for 2 Oboes and English horn",
+        "박성미: 두 대의 오보에와 한 대의 잉글리시 혼을 위한 《셋이서, 숨》"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF308940": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309064": {
+      "lines": [
+        "Puccini: La Bohème"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309084": {
+      "lines": [
+        "Robert Schumann: Träumerei from Kinderszenen, Op. 15",
+        "Franz Schubert: Impromptu in A-flat major, Op. 142 No. 2, D. 935",
+        "Edvard Grieg: From Holberg's Time, Op. 40 (Selections)",
+        "Johannes Brahms: Eight Piano Pieces, Op. 76 (Selections)",
+        "Wolfgang Amadeus Mozart: Laudate Dominum from Vesperae solennes de confessore, K. 339"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309037": {
+      "lines": [
+        "Ludwig van Beethoven: Piano Sonata No. 28 in A Major, Op. 101",
+        "Roy Harris: Piano Sonata, Op. 1",
+        "Sergei Prokofiev: Piano Sonata No. 6 in A Major, Op. 82"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308951": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309063": {
+      "lines": [
+        "D. Shostakovich: Festive Overture, Op.96",
+        "C. M. von Weber: Clarinet Concerto No.2 in E-flat major, Op.74",
+        "W. A. Mozart: Piano Concerto No.12 in A major, K.414",
+        "L. van Beethoven: Symphony No.9 in D minor, Op. 125 \"Choral\""
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309038": {
+      "lines": [
+        "Franz Schubert: Gute Nacht",
+        "Franz Schubert: Die Wetterfahne",
+        "Franz Schubert: Gefrorne Tränen",
+        "Franz Schubert: Erstarrung",
+        "Franz Schubert: Der Lindenbaum",
+        "Franz Schubert: Wasserflut",
+        "Franz Schubert: Auf dem Flusse",
+        "Franz Schubert: Rückblick",
+        "Franz Schubert: Irrlicht",
+        "Franz Schubert: Rast",
+        "Franz Schubert: Frühlingstraum",
+        "Franz Schubert: Einsamkeit",
+        "Franz Schubert: Die Post",
+        "Franz Schubert: Der greise Kopf",
+        "Franz Schubert: Die Krähe",
+        "Franz Schubert: Letzte Hoffnung",
+        "Franz Schubert: Im Dorfe",
+        "Franz Schubert: Der stürmische Morgen",
+        "Franz Schubert: Täuschung",
+        "Franz Schubert: Der Wegweiser",
+        "Franz Schubert: Das Wirtshaus",
+        "Franz Schubert: Mut",
+        "Franz Schubert: Die Nebensonnen",
+        "Franz Schubert: Der Leiermann"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308728": {
+      "lines": [
+        "C.Debussy: Petit Suite for Piano 4 hands",
+        "J.Brahms: Hungarian Dances No.1, No.5",
+        "C.Saint-Saens: Dnace macabre op.40",
+        "L.Bernstein: America from West Side Story (arr.R. Brison)(1957)",
+        "J.Kosma: Autumn Leaves (1945)",
+        "B.Withers: Just a two of us (1981)",
+        "N.Kapustin: Sinfonietta mov.1",
+        "J.strauss: Voices of Spring / Radetzky March"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309035": {
+      "lines": [
+        "J. Haydn: Piano Sonata No. 31 in A-flat Major, Hob. XVI:46 (I. Allegro moderato / III. Finale. Presto)",
+        "W. A. Mozart: Piano Sonata No. 12 in F Major, K. 332 (I. Allegro)",
+        "C. Debussy: Suite bergamasque, L. 75 CD 82 (III. Clair de lune)",
+        "C. Debussy: L'isle Joyeuse, L. 106 CD 109",
+        "M. Ravel: Sonatine for piano in f-sharp minor, M. 40 (I. Modéré / II. Mouvement de menuet)",
+        "C. Debussy: Pour Le Piano, L. 95 (I. Prélude / II. Sarabande)",
+        "F. Chopin: Ballade No. 1 in g minor, Op. 23",
+        "R. R. Bennett: 4 Pieces Suite <Divertimento for 2 Pianos> (I. Samba triste / III. Ragtime waltz / IV. Finale)",
+        "A. Piazzolla: Adiós Nonino & Libertango for 2 Pianos 4 Hands",
+        "S. Rachmaninoff: Suite No. 2 for 2 Pianos, Op. 17 (IV. Tarantella)",
+        "E. Allen: The Celebrated Chop Waltz for 2 Pianos 16 Hands (Arr. 김은수) (IV. Tarantella)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309062": {
+      "lines": [
+        "Wilhelm Richard Wagner: Tannhäuser Overture",
+        "Richard Strauss: Ein Heldenleben, Op.40"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309066": {
+      "lines": [
+        "Joseph Haydn: Keyboard Sonata in E Major, Hob.xvi:31 I. Moderato II. Allegretto III. Finale: Presto",
+        "Henri Dutilleux: Sonate pour piano III. Choral et variations",
+        "Johannes Brahms: Piano Sonata No. 3 in F minor, Op. 5 I. Maestoso II. Andante: Andante espressivo III. Scherzo: Allegro energico IV. Intermezzo: Andante molto V. Finale: Allegro moderato ma rubato"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309088": {
+      "lines": [
+        "황가연: 01. 검은 연화",
+        "황가연: 처용을 위한 interlude - 폭발을 삼킨 밤",
+        "황가연: 02. 새벽의 가면",
+        "황가연: 논개를 위한 interlude - 소란으로 감춰진 침묵",
+        "황가연: 03. 충절의 강"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308700": {
+      "lines": [
+        "F. Poulenc: Sonata for Violin and Piano, FP 119 (I. Allegro con fuoco, II. Intermezzo, III. Presto tragico)",
+        "P. de Sarasate: Zigeunerweisen, Op. 20",
+        "E. Grieg: Sonata for Violin and Piano No. 2 in G Major, Op. 13 (I. Lento doloroso - Allegro vivace, II. Allegretto tranquillo, III. Allegro animato)",
+        "A. Piazzolla: Histoire du Tango (I. Bordel 1900, II. Cafe 1930, III. Nightclub 1960, IV. Concert D'aujourd'hu)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309073": {
+      "lines": [
+        "Robert Schumann: Fantasiestücke, Op. 73",
+        "Robert Schumann: 5 Stücke im Volkston, Op. 102",
+        "György Ligeti: Sonata for Solo Cello",
+        "Johannes Brahms: Cello Sonata No. 2 in F Major, Op. 99"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF308607": {
+      "lines": [
+        "R. Schumann: Variations on the Name “Abegg” in F Major, Op. 1",
+        "L.v. Beethoven: Piano Sonata No. 23 in f minor, Op. 57 “Appassionata”",
+        "J. Brahms: Variations and Fugue on a Theme by Handel in B-flat Major, Op. 24"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309061": {
+      "lines": [
+        "Ludwig van Beethoven: Trio in B-flat Major for Clarinet, Cello and Piano, Op. 11 “Gassenhauer-Trio” (I. Allegro con brio, II. Adagio, III. Tema: Pria ch’io l’impegno. Allegretto)",
+        "Gabriel Fauré: Trio for Clarinet, Cello and Piano in D minor, Op. 120 (I. Allegro, ma non troppo, II. Andantino, III. Allegro vivo)",
+        "Ferdinand Ries: Clarinet Trio in B-flat Major, Op. 28 (I. Allegro, II. Scherzo. Allegro vivace, III. Adagio, IV. Rondo. Allegro ma non troppo)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309057": {
+      "lines": [
+        "Franz Schubert: Fantasy in C Major, D. 934, Op. 159",
+        "Ernest Chausson: Poème, Op. 25",
+        "Ludwig van Beethoven: Violin Sonata No. 9 in A Major, Op. 47 “Kreutzer”"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309080": {
+      "lines": [
+        "G. Fauré: Sicilienne, Op. 78",
+        "C. Reinecke: Flute Sonata \"Undine\", Op. 167",
+        "E. Varèse: Density 21.5 for Flute Solo",
+        "C. Saint-Saëns: Romance, Op. 37",
+        "C.m.v. Weber: Trio in g minor for Flute, Cello and Piano, Op. 63"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309074": {
+      "lines": [
+        "O. Nicolai: Die Lustigen Weiber von Windsor > Overture",
+        "임긍수: 강 건너 봄이 오듯",
+        "E. Curtis: Non ti scordar di me",
+        "C. Gounod: O Dieu! Que de bijoux from Opera <Faust>",
+        "G. Bizet: Votre toast, je peux vous le rendre from Opera <Carmen>",
+        "W. A. Mozart: Là ci darem la mano from Opera <Don Giovanni>",
+        "L. v. Beethoven: Symphony No. 7 in A Major, Op. 92"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309054": {
+      "lines": [
+        "서순정: 창작오페라 초련소신가"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309083": {
+      "lines": [
+        "드니 구종: 장대한 횡단 (국내 초연)",
+        "세르게이 라흐마니노프: 피아노 협주곡 제2번, c단조 Op. 18",
+        "드미트리 쇼스타코비치: 교향곡 제8번, Op. 65"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309039": {
+      "lines": [
+        "라흐마니노프: 피아노 협주곡 제3번 d단조, Op. 30",
+        "베토벤: 교향곡 제6번 F장조, Op. 68 '전원'"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309089": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309065": {
+      "lines": [
+        "요한 제바스티안 바흐: 마태수난곡"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309052": {
+      "lines": [
+        "Johannes Schöllhorn: Divertimento per li ragazzi (2023)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF306914": {
+      "lines": [
+        "D.스카를라티: 건반 소나타 f단조, K.466",
+        "D.스카를라티: 건반 소나타 E장조, '행렬', K.380",
+        "하이든: 건반 소나타 D장조, H.16/37",
+        "그리그: 서정 소품들",
+        "사이: 섬머타임 변주곡",
+        "리스트: 순례의 해 제2년 '이탈리아', S.161 중"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
     }
   }
 }
