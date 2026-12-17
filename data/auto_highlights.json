@@ -27722,5 +27722,304 @@
   "start": 0,
   "end": 30,
   "source": "start"
+ },
+ "R. Schumann: Liederkreis, Op. 39, No. 5 “Mondnacht”": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann: Liederkreis, Op. 39, No. 5 Mondnacht",
+  "video_id": "KfSH-zYm8R8",
+  "video_title": "Schumann: Liederkreis, Op. 39: 5. Mondnacht",
+  "channel": "Barbara Bonney - Topic",
+  "duration_sec": 224,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Schumann: Liederkreis, Op. 39, No. 6 “Schöne Fremde”": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann: Liederkreis, Op. 39, No. 6 Schöne Fremde",
+  "video_id": "X0pFd-UQ99c",
+  "video_title": "Robert Schumann - Liederkreis, op. 39 [With score]",
+  "channel": "Damon J.H.K.",
+  "duration_sec": 1490,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Schumann: Liederkreis, Op. 39, No. 12 “Frühlingsnacht”": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann: Liederkreis, Op. 39, No. 12 Frühlingsnacht",
+  "video_id": "llO8b2u6IQg",
+  "video_title": "Robert Schumann (1810-1856) Liederkreis Opus 39, 12. Frühlingsnacht",
+  "channel": "Franz Bannwart",
+  "duration_sec": 110,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Schumann: Liederkreis, Op. 39, No. 10 “Zwielicht”": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann: Liederkreis, Op. 39, No. 10 Zwielicht",
+  "video_id": "rZV_FS_ZF9E",
+  "video_title": "Schumann: Liederkreis, Op. 39: No. 10, Zwielicht",
+  "channel": "Dietrich Fischer-Dieskau - Topic",
+  "duration_sec": 172,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "O. Messiaen: Harawi – chant d’amour et de mort, No. 12 “Dans le noir”": {
+  "status": "no_video",
+  "composer": null,
+  "query": "O. Messiaen: Harawi – chant d’amour et de mort, No. 12 Dans le noir"
+ },
+ "O. Messiaen: Chants de terre et de ciel, No. 6 “Résurrection”": {
+  "status": "no_video",
+  "composer": null,
+  "query": "O. Messiaen: Chants de terre et de ciel, No. 6 Résurrection"
+ },
+ "Samuel Barber: 4 Songs, Op. 13, No. 3 “Sure on This Shining Night”": {
+  "status": "ok",
+  "composer": "barber",
+  "query": "Samuel Barber: 4 Songs, Op. 13, No. 3 Sure on This Shining Night",
+  "video_id": "ZXoKfT6Ehnw",
+  "video_title": "Barber: 4 Songs, Op. 13: No. 3, Sure On This Shining Night. Andante",
+  "channel": "Cheryl Studer - Topic",
+  "duration_sec": 150,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "George Crumb: Apparition (1979)": {
+  "status": "ok",
+  "composer": null,
+  "query": "George Crumb: Apparition (1979)",
+  "video_id": "xq8V0Nk2CNc",
+  "video_title": "George Crumb, Apparitions (1979), per soprano e pianoforte",
+  "channel": "Divertimento Ensemble",
+  "duration_sec": 1396,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "I. Stravinsky: Concertino for 12 Instruments (1952)": {
+  "status": "ok",
+  "composer": "stravinsky",
+  "query": "I. Stravinsky: Concertino for 12 Instruments (1952)",
+  "video_id": "P1_fMYEf8Ls",
+  "video_title": "Igor Stravinsky - Concertino for 12 instruments (1920, arr. 1952) (Spanjaard)",
+  "channel": "verbosomusicante",
+  "duration_sec": 404,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Clemens Gadenstätter: Comic Sense, Staffel I (2002–2003)": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Clemens Gadenstätter: Comic Sense, Staffel I (2002–2003)"
+ },
+ "Dieter Ammann: Le réseau des reprises (2013-2014)": {
+  "status": "ok",
+  "composer": null,
+  "query": "Dieter Ammann: Le réseau des reprises (2013-2014)",
+  "video_id": "CUTD49TSWoQ",
+  "video_title": "Dieter Ammann : Le réseau des reprises (2013~2014)",
+  "channel": "Béton Brut",
+  "duration_sec": 1089,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven: Leonore Overture No. 3 in C major, Op. 72b": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: Leonore Overture No. 3 , Op. 72b",
+  "video_id": "5OibQYjPUqc",
+  "video_title": "Beethoven: Leonore Overture No. 3, Op. 72b",
+  "channel": "Berliner Philharmoniker",
+  "duration_sec": 845,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "John Adams: Absolute Jest for string quartet and orchestra (2011)": {
+  "status": "ok",
+  "composer": null,
+  "query": "John Adams: Absolute Jest for string quartet and orchestra (2011)",
+  "video_id": "P3OayVfhLQg",
+  "video_title": "[Score] John Adams - Absolute Jest (2011) for string quartet and orchestra",
+  "channel": "AndewMole",
+  "duration_sec": 1537,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Isang Yun: Muak (1978)": {
+  "status": "ok",
+  "composer": null,
+  "query": "Isang Yun: Muak (1978)",
+  "video_id": "CqADDfziVYg",
+  "video_title": "Isang Yun - Muak \"Dance Fantasy\" (1978)",
+  "channel": "Cmaj7",
+  "duration_sec": 1104,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Strauss: Rosenkavalier-Suite": {
+  "status": "ok",
+  "composer": "r-strauss",
+  "query": "R. Strauss: Rosenkavalier-Suite",
+  "video_id": "cSdtBE-LywQ",
+  "video_title": "R. Strauss: Der Rosenkavalier Sequences Of Waltzes, TrV 227c & TrV 227a",
+  "channel": "Vienna Philharmonic",
+  "duration_sec": 1296,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Ernő Dohnányi: ‘Symphonic Minutes’, Op. 36": {
+  "status": "ok",
+  "composer": null,
+  "query": "Ernő Dohnányi: ‘Symphonic Minutes’, Op. 36",
+  "video_id": "OwJeo0-rw-I",
+  "video_title": "Ernő Dohnányi : Symphonic Minutes for orchestra Op. 36 (1933)",
+  "channel": "Rodders",
+  "duration_sec": 886,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "S. Rachmaninoff: Symphonic Dances, Op. 45": {
+  "status": "ok",
+  "composer": "rachmaninoff",
+  "query": "S. Rachmaninoff: Symphonic Dances, Op. 45",
+  "video_id": "otJmf3pyb1E",
+  "video_title": "Rachmaninoff: Symphonic Dances op.45 - Live concert HD",
+  "channel": "AVROTROS Klassiek",
+  "duration_sec": 2460,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "D.스카를라티: 건반 소나타 f단조, K.466": {
+  "status": "ok",
+  "composer": "scarlatti",
+  "query": "D.스카를라티: 건반 소나타 f단조, K.466",
+  "video_id": "VRgK3aFhi0Y",
+  "video_title": "D. Scarlatti: Sonata in F minor, K 466 - Eun-A Kim",
+  "channel": "Marbella International Music Festival",
+  "duration_sec": 222,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "D.스카를라티: 건반 소나타 E장조, '행렬', K.380": {
+  "status": "no_video",
+  "composer": "scarlatti",
+  "query": "D.스카를라티: 건반 소나타 E장조, '행렬', K.380"
+ },
+ "하이든: 건반 소나타 D장조, H.16/37": {
+  "status": "ok",
+  "composer": "haydn",
+  "query": "하이든: 건반 소나타 D장조, H.16/37",
+  "video_id": "qHCMmWq4F0Y",
+  "video_title": "Haydn: Sonata No. 50 in D Hob.XVI:37 - Rudolf Buchbinder, 1972 - Telefunken 6.35249",
+  "channel": "davidhertzberg",
+  "duration_sec": 630,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "그리그: 서정 소품들": {
+  "status": "no_video",
+  "composer": "grieg",
+  "query": "그리그: 서정 소품들"
+ },
+ "리스트: 순례의 해 제2년 '이탈리아', S.161 중": {
+  "status": "ok",
+  "composer": "liszt",
+  "query": "리스트: 순례의 해 제2년 '이탈리아', S.161 중",
+  "video_id": "oqueR6MNlLc",
+  "video_title": "[금호영아티스트] F. Liszt Années de pèlerinage, 2nd Year “Italie”, S.161 (excerpts) / 천민재 피아노",
+  "channel": "금호아트홀 KUMHO ART HALL",
+  "duration_sec": 1139,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Edward Elgar | Violin Concerto in B minor, Op. 61": {
+  "status": "ok",
+  "composer": "elgar",
+  "query": "Edward Elgar | Violin Concerto , Op. 61",
+  "video_id": "8ymphAmauFs",
+  "video_title": "Edward Elgar - Violin Concerto in B Minor, Op. 61",
+  "channel": "invertedninthchord",
+  "duration_sec": 2986,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "엘가 | 바이올린 협주곡 나단조, 작품번호 61": {
+  "status": "ok",
+  "composer": "elgar",
+  "query": "엘가 | 바이올린 협주곡 나단조, 작품번호 61",
+  "video_id": "XhYJ-xd9YDo",
+  "video_title": "엘가 바이올린 협주곡 3악장 알레그로 몰토  Elgar Violin Concerto Op.61, III. Allegro Molto (Vn: Jascha Heifetz｜LSO)",
+  "channel": "Soul Healing Classic",
+  "duration_sec": 969,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Shin Kim: New work commissioned by KNSO": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Shin Kim: New work commissioned by KNSO"
+ },
+ "L. v. Beethoven: Piano Trio No. 7 in B-flat Major, Op. 97, 'Archduke'": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: Piano Trio No. 7 , Op. 97, 'Archduke'",
+  "video_id": "ezRNLXBbB8Q",
+  "video_title": "Beethoven, Piano Trio in B-Flat Major, Op. 97, \"Archduke\" — Camerata Pacifica",
+  "channel": "Camerata Pacifica",
+  "duration_sec": 2433,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven: String Quartet No. 4 in c minor, Op. 18, No. 4": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: String Quartet No. 4 , Op. 18, No. 4",
+  "video_id": "XQ-oZvbdwxA",
+  "video_title": "BEETHOVEN String Quartet No. 4 in C minor (Op. 18, No. 4) Score",
+  "channel": "Schwammerl",
+  "duration_sec": 1358,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven: Violin Sonata No. 8 in G Major, Op. 30, No. 3": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: Violin Sonata No. 8 , Op. 30, No. 3",
+  "video_id": "-rZidfT7BJY",
+  "video_title": "Beethoven Violin Sonata no. 8, op. 30 no. 3, for Flute and Piano. Emmanuel Pahud, Alessio Bax",
+  "channel": "Incontri in Terra di Siena Festival",
+  "duration_sec": 1060,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "프란츠 슈미트: ‘베토벤 주제에 의한 콘체르탄테 변주곡’": {
+  "status": "no_video",
+  "composer": "beethoven",
+  "query": "프란츠 슈미트: ‘베토벤 주제에 의한 콘체르탄테 변주곡’"
  }
 }
