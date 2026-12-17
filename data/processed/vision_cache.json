@@ -11053,6 +11053,240 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 2
+    },
+    "PF309146": {
+      "lines": [
+        "F. Chopin: Waltz No. 2 in A-flat Major, Op. 34 No. 1",
+        "L. v. Beethoven: Sonata No. 21 in C Major, Op. 53 'Waldstein'",
+        "F. Chopin: Piano Sonata No. 3 in b minor, Op. 58"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309194": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF308472": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309196": {
+      "lines": [
+        "J. Strauss II: Operetta Overture",
+        "M. Ravel: Boléro (arr. Nam Eun Jung)",
+        "G. Holst: Jupiter from The Planets (arr. Scott Weatherson)",
+        "L. Albert: Double Concerto for Two Marimbas <The Universe> II. The Silence in Space III. The Universe",
+        "K. Mamada: Visional Train",
+        "Johann Pachelbel: Canon",
+        "Rodrigo y Gabriela: Tamacun (arr. Ben)",
+        "L. Bernstein: Selections from the Musical <West Side Story> (arr. Nam Eun Jung)",
+        "N. Iwai: El Cumbanchero"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309111": {
+      "lines": [
+        "Somewhere in my memory",
+        "My Christmas Tree",
+        "Do You Want to Build a Snowman",
+        "The Skater's Waltz",
+        "Ju Te Veux",
+        "크리스마스에는 축복을",
+        "All I Want for Christmas",
+        "It's Beginning to Look like Christmas",
+        "O! Holy night",
+        "Jingle Bell Rock",
+        "A Christmas Festival"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309162": {
+      "lines": [
+        "W. A. Mozart: Violin Sonata No.21 in E minor, K.304",
+        "Johnny Mercer: Autumn Leaves",
+        "Frédéric Chopin: Tristesse (Étude Op.10, No.3)",
+        "Astor Piazzolla: Invierno Porteño (Trio)",
+        "Yuhki Kuramoto: Romance",
+        "Secret Garden: Passacaglia (Trio)",
+        "Astor Piazzolla: Oblivion (Trio)",
+        "Astor Piazzolla: Adiós Nonino",
+        "Acoustic Café: Last Carnival (Trio)",
+        "Camille Saint-Saëns: Danse macabre"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309113": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309169": {
+      "lines": [
+        "요한 슈트라우스 2세: 오페레타 <박쥐> 서곡",
+        "요한 슈트라우스 2세: 유람열차",
+        "요한 슈트라우스 2세: 사냥 폴카",
+        "Be My Love",
+        "Let My Song Fill Your Heart",
+        "Ideale",
+        "Musica proibita"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309159": {
+      "lines": [
+        "W. A. Mozart: Variations on a Minuet by Duport, K. 573",
+        "W. A. Mozart: Piano Sonata No. 17 in B-flat Major, K. 570",
+        "J. Haydn: Andante con Variazioni in f minor, Hob.XVII:6",
+        "F. Schubert: Wanderer Fantasy in C Major, Op. 15, D. 760"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309143": {
+      "lines": [
+        "OVERTURE · 브레멘 마을에서…",
+        "01 당나귀 연주곡",
+        "02 자연을 닮은 악기를 만나요",
+        "03 버림받은 멍멍이",
+        "Volevo un gatto nero: 04 야옹이 춤 / Violin Solo",
+        "05 꼬꼬닭의 아침",
+        "06 도둑을 잡자!",
+        "David Mancini: 07 Wabash Samba"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309091": {
+      "lines": [
+        "Bruch: Scottish Fantasy, Op. 46",
+        "Beethoven: Symphony No. 5 in C minor, Op. 67"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309096": {
+      "lines": [
+        "G. Mahler: 교향곡 6번 (Symphony No. 6)",
+        "G. Mahler: 교향곡 5번 (Symphony No. 5)",
+        "N. Rimsky-Korsakov: 세헤라자데 (Scheherazade)",
+        "G. Mahler: 교향곡 4번 (Symphony No. 4)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309094": {
+      "lines": [
+        "Mahler: Symphony No. 6 in A minor"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309118": {
+      "lines": [
+        "슈베르트: 아르페지오네 소나타, D. 821",
+        "슈베르트: 겨울나그네, D. 911"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309095": {
+      "lines": [
+        "Messiaen: Turangalîla-Symphonie"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309157": {
+      "lines": [
+        "Beethoven: Piano Concerto No. 5 in Eb major, Op. 73",
+        "Prokofiev: Symphony No. 7 in C# minor, Op. 131"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309178": {
+      "lines": [
+        "G. Mahler: Symphony No. 6",
+        "G. Mahler: Symphony No. 5",
+        "N. Rimsky-Korsakov: Scheherazade",
+        "G. Mahler: Symphony No. 4"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309160": {
+      "lines": [
+        "Mahler: Symphony No. 5 in C# minor"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309165": {
+      "lines": [
+        "Dvořák: Cello Concerto in B minor, Op. 104",
+        "Debussy: La mer, CD 111"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309184": {
+      "lines": [
+        "G. Mahler: Symphony No. 6",
+        "G. Mahler: Symphony No. 5",
+        "N. Rimsky-Korsakov: Scheherazade",
+        "G. Mahler: Symphony No. 4"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309175": {
+      "lines": [
+        "Schnittke: Viola Concerto",
+        "Rimsky-Korsakov: Scheherazade, Op. 35"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309179": {
+      "lines": [
+        "Brahms: Violin Concerto in D major, Op. 77",
+        "Brahms: Symphony No. 2 in D major, Op. 73"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309187": {
+      "lines": [
+        "Rachmaninov: Piano Concerto No. 3 in D minor, Op. 30",
+        "Tchaikovsky: Symphony No. 4 in F minor, Op. 36"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309098": {
+      "lines": [
+        "G. Mahler: 교향곡 6번 (Symphony No. 6)",
+        "G. Mahler: 교향곡 5번 (Symphony No. 5)",
+        "N. Rimsky-Korsakov: 세헤라자데 (Scheherazade)",
+        "G. Mahler: 교향곡 4번 (Symphony No. 4)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309199": {
+      "lines": [
+        "Mahler: Piano Quartet in A minor",
+        "Mahler: Symphony No. 4 in G major"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
     }
   }
 }
