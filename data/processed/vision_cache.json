@@ -11287,6 +11287,188 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 3
+    },
+    "PF309205": {
+      "lines": [
+        "G. F. Händel: Keyboard Suite in B-flat Major, HWV. 434 (I. Prelude, II. Sonata, III. Aria con Variazioni, IV. Menuet)",
+        "L. v. Beethoven: Piano Sonata in C Major, Op. 2 No. 3 (I. Allegro con brio, II. Adagio, III. Scherzo, IV. Allegro assai)",
+        "J. Field: Nocturne No. 5 in B-flat Major H, 37",
+        "J. Field: Nocturne No. 6 \"Berceuse\" in F major, H. 40",
+        "O. Respighi: Notturno from P. 44",
+        "A. Ginastera: 12 American Preludes (1944) (I. Accents, II. Sadness, III. Creole Dance, IV. Vidala, V. In the first Pentatonic minor mode, VI. Tribute to Roberto Garcia Morillo, VII. Octaves, VIII. Tribute to Juan Josè Castro, IX. Tribute to Aaron Copland, X. Pastorale, XI. Tribute to Heitor Villa-Lobos, XII. In the first Pentatonic major mode)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309265": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309250": {
+      "lines": [
+        "마녀 배달부 키키: 바다가 보이는 마을",
+        "센과 치히로의 행방불명: 또다시 · 언제나 몇 번이라도",
+        "하울의 움직이는 성: 인생의 회전목마",
+        "이웃집 토토로: 바람이 지나가는 길 · 이웃집 토토로",
+        "천공의 성 라퓨타: 너를 태우고",
+        "벼랑 위의 포뇨: 벼랑 위의 포뇨"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309226": {
+      "lines": [
+        "A. Dvořák: Silent Woods",
+        "L. v. Beethoven: Cello Sonata No. 4 in C Major, Op. 120 No. 1",
+        "R. Schumann: Adagio & Allegro",
+        "A. Pärt: Spiegel im Spiegel",
+        "F. Chopin: Cello Sonata in G minor, Op. 65"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309211": {
+      "lines": [
+        "L. v. Beethoven: Piano Sonata No. 30 in E major, Op. 109",
+        "F. Liszt: Ballade No. 2 in B minor, S. 171",
+        "F. Chopin: Ballade No. 3 in A-flat major, Op. 47",
+        "F. Chopin: Ballade No. 4 in F minor, Op. 52"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309270": {
+      "lines": [
+        "Robert Schumann: Kinderszenen (Scenes from Childhood), Op. 15",
+        "Frédéric Chopin: Scherzo No. 2 in B-flat minor, Op. 31",
+        "Frédéric Chopin: Scherzo No. 3 in C-sharp minor, Op. 39",
+        "Enrique Granados: Valses poéticos (Poetic Waltzes)",
+        "Franz Schubert: Fantasy in C Major, Op. 15, D. 760 \"Wanderer Fantasy\""
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309227": {
+      "lines": [
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): 오페레타 '집시 남작' 서곡 (Ouverture zur Operette 'Der Zigeunerbaron')",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '작은 것' 프랑세즈 폴카, Op. 190 (Etwas Kleines, Polka française, Op. 190)",
+        "요제프 라너 (Joseph Lanner): '말라푸 길로프', Op. 148a (Malapou-Galoppe, Op. 148a)",
+        "요제프 슈트라우스 (Josef Strauss): '여인의 마음' 폴카 마주르카, Op. 166 (Frauenherz, Polka mazurka, Op. 166)",
+        "요제프 슈트라우스 (Josef Strauss): '황홀경' 왈츠, Op. 212 (Delirien, Walzer, Op. 212)",
+        "요제프 슈트라우스 (Josef Strauss): '재잘거리는 작은 입' 음악적 익살곡, 빠른 폴카, Op. 245 (Plappermäulchen, musikalischer Scherz, Polka schnell, Op. 245)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '빈 기질' 왈츠, Op. 354 (Wiener Blut, Walzer, Op. 354)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '오페레타 '베네치아의 하룻밤' 서곡 (Ouverture zur Operette 'Eine Nacht in Venedig')",
+        "요제프 슈트라우스 (Josef Strauss): '휴가 여행' 빠른 폴카, Op. 133 (Auf Ferienreisen, Polka schnell, Op. 133)",
+        "요제프 슈트라우스 (Josef Strauss): '평화의 종려나무' 왈츠, Op. 207 (Friedenspalmen, Walzer, Op. 207)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '박쥐' 쿼드릴, Op. 363 (Fledermaus-Quadrille, Op. 363)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): 오페레타 '니네타 공주' 중 '신 피치카토 폴카', Op. 449 (Neue Pizzicato-Polka aus der Operette, 'Fürstin Ninetta', Op. 449)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '유쾌한 기차' 빠른 폴카, Op. 281 (Vergnügungszug, Polka schnell, Op. 281)",
+        "요제프 슈트라우스 (Josef Strauss): '불꽃처럼!' 프랑세즈 폴카, Op. 269 (Feuerfest!, Polka française, Op. 269)",
+        "요한 슈트라우스 2세 (Johann Strauss Sohn): '아름답고 푸른 도나우' 왈츠, Op. 314 (An der schönen blauen Donau, Walzer, Op. 314)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309243": {
+      "lines": [
+        "Ludwig van Beethoven: Sonata in D major for piano four hands, Op. 6",
+        "Ludwig van Beethoven: Six Variations in F major for piano, Op. 34",
+        "Ludwig van Beethoven: Romance in F major for violin and piano, Op. 50",
+        "Ludwig van Beethoven: Piano Sonata No. 23 in F minor, Op. 57 “Appassionata”",
+        "Ludwig van Beethoven: String Quartet in F major, Op. 59 No. 1",
+        "Ludwig van Beethoven: Rondo a capriccio in G major for piano, Op. 129",
+        "Ludwig van Beethoven: Piano Sonata No. 32 in C minor, Op. 111",
+        "Ludwig van Beethoven: Trio in B-flat major for piano, violin and cello, Op. 97 “Archduke”"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309258": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309279": {
+      "lines": [
+        "Antonio Caldara: Maddalena ai piedi di Cristo"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309245": {
+      "lines": [
+        "베토벤: 피아노 협주곡 제3번 C minor, Op. 37 (I. Allegro con brio, II. Largo, III. Rondo. Allegro)",
+        "말러: 교향곡 제1번 '거인' (I. Langsam schleppend, II. Kräftig bewegt, III. Feierlich und gemessen, IV. Stürmisch bewegt)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309241": {
+      "lines": [
+        "지브리: 이웃집 토토로 - Stroll",
+        "지브리: 마녀배달부 키키 - A Town with an Ocean View",
+        "지브리: 바람계곡의 나우시카 - Legend of the Wind",
+        "지브리: 붉은 돼지 - Madness",
+        "지브리: 모노노케 히메 - Princess Mononoke",
+        "지브리: 천공의 성 라퓨타 - Carrying you",
+        "지브리: 센과 치히로의 행방불명 - Again",
+        "지브리: 벼랑 위의 포뇨 - Main Theme",
+        "지브리: 센과 치히로의 행방불명 - Always with Me",
+        "지브리: 붉은 돼지 - The Bygone Days",
+        "지브리: 하울의 움직이는 성 - Merry go round of life",
+        "디즈니: 디즈니 - Medley",
+        "디즈니: 인크레더블 - Medley",
+        "디즈니: 포카혼타스 - Colors of the wind",
+        "디즈니: 인어공주 - Part of your world",
+        "디즈니: 미녀와 야수 - Beauty and the Beast",
+        "디즈니: 니모를 찾아서 - Beyond the Sea",
+        "디즈니: 코코 - Remember Me",
+        "디즈니: 헤라클레스 - Go the distance",
+        "디즈니: 라이온 킹 - Medley",
+        "디즈니: 뮬란 - Reflection",
+        "디즈니: 겨울왕국 1 - Let it go"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309244": {
+      "lines": [
+        "〈이웃집 토토로〉-이웃집 토토로",
+        "〈붉은 돼지〉-Madness",
+        "〈천공의 성 라퓨타〉-너를 태우고 바이올린&첼로 솔로",
+        "〈하울의 움직이는 성〉-Merry-Go-Round of Life",
+        "〈마녀배달부 키키〉-바다가 보이는 마을",
+        "〈붉은 돼지〉-Bygone Days 트럼펫 솔로",
+        "〈기쿠지로의 여름〉-Summer 피아노 솔로",
+        "〈센과 치히로의 행방불명〉-또 다시",
+        "〈라이온킹〉-Circle Of Life",
+        "〈포카혼타스〉-Colors of the Wind 보컬 이희주",
+        "〈인크레더블〉-The Incredits + The Incredibles",
+        "〈주토피아2〉-Zoo 보컬 이희주",
+        "〈인어공주〉-Under the Sea",
+        "〈모아나〉-How Far I'll Go 보컬 이희주"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309229": {
+      "lines": [
+        "마이클 Michael, 2026",
+        "라라랜드 La La Land, 2016",
+        "인셉션 Inception, 2010",
+        "트와일라잇 : 브레이킹 던 The Twilight Saga: Breaking Dawn, 2012",
+        "인터스텔라 Interstellar, 2014",
+        "캐리비안의 해적 Pirates of The Caribbean, 2003",
+        "시네마 천국 Cinema Paradiso, 1990",
+        "아비정전 Days of Being Wild, 1990",
+        "미션 임파서블 Mission: Impossible, 1996",
+        "E.T. The Extra-Terrestrial, 1984",
+        "지브리 OST 메들리 Music from Ghibli Movies",
+        "디즈니 OST 메들리 Music from Disney Movies"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
     }
   }
 }
