@@ -11469,6 +11469,14 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 1
+    },
+    "PF309235": {
+      "lines": [
+        "차이콥스키: 피아노 협주곡 제1번 in B-flat minor, Op. 23 (I. Allegro non troppo e molto maestoso, II. Andantino semplice, III. Allegro con fuoco)",
+        "베토벤: 교향곡 제6번 '전원' (I. Allegro ma non troppo. Erwachen heiterer Empfindungen bei der Ankunft auf dem Lande, II. Andante molto moto. Szene am Bach, III. Allegro. Lustiges Zusammensein der Landleute, IV. Gewitter, Sturm, V. Allegretto. Hirtengesang. Frohe und dankbare Gefühle nach dem Sturm)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
     }
   }
 }
