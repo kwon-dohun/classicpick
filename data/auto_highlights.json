@@ -29091,5 +29091,929 @@
   "start": 0,
   "end": 30,
   "source": "start"
+ },
+ "W. A. Mozart / Dans un bois solitaire, K.308(고독한 숲속에서, 1777-8)": {
+  "status": "ok",
+  "composer": "mozart",
+  "query": "W. A. Mozart / Dans un bois solitaire, K.308",
+  "video_id": "bfgSjzo6G_4",
+  "video_title": "Wolfgang Amadeus Mozart - Dans un bois solitaire, K.308/295b",
+  "channel": "Classical Gems",
+  "duration_sec": 194,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven / Neue Liebe, neues Leben(우리의 사랑, 우리의 삶)": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven / Neue Liebe, neues Leben",
+  "video_id": "GZxdo62MawY",
+  "video_title": "Beethoven: Neue Liebe, neues Leben, WoO 127 (with Score)",
+  "channel": "symphony7526",
+  "duration_sec": 185,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Schubert / Standchen, D. 957-4(세레나데)": {
+  "status": "ok",
+  "composer": "schubert",
+  "query": "F. Schubert / Standchen, D. 957-4",
+  "video_id": "qYejArVzId8",
+  "video_title": "D 957, No. 4 Standchen ~ Franz Schubert",
+  "channel": "Evan Bennet",
+  "duration_sec": 375,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Schumann / Du Ring an meinem Finger(내 손가락에 끼인 반지야)": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann / Du Ring an meinem Finger",
+  "video_id": "0lqZmbMA8KM",
+  "video_title": "Du Ring an meinem Finger- Frauenliebe und -leben (R. Schumann) Susanne Kelling, Johannes Umbreit",
+  "channel": "Susanne Kelling",
+  "duration_sec": 155,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Mendelssohn Hensel / Dein ist mein Herz(내 마음은 그대 것)": {
+  "status": "ok",
+  "composer": "mendelssohn",
+  "query": "F. Mendelssohn Hensel / Dein ist mein Herz",
+  "video_id": "FuEa0efEfxw",
+  "video_title": "Fanny MENDELSSOHN-HENSEL \"Dein ist mein Herz. !\" (Lenau)",
+  "channel": "AllaBreve3",
+  "duration_sec": 134,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "G. Rossini / L'Invito(초대)": {
+  "status": "ok",
+  "composer": "rossini",
+  "query": "G. Rossini / L'Invito",
+  "video_id": "714u2FLWlAo",
+  "video_title": "Rossini, L'Invito - Montserrat Caballé",
+  "channel": "Allan Rosendo",
+  "duration_sec": 171,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "G. Faure / Apres un reve(꿈 꾼 후에)": {
+  "status": "ok",
+  "composer": "faure",
+  "query": "G. Faure / Apres un reve",
+  "video_id": "XTOkWD6xvTI",
+  "video_title": "Gabriel Fauré - Apres un Reve, Cello and Piano",
+  "channel": "Captain Rutlidge",
+  "duration_sec": 192,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "C. Debussy / Nuit d'etoiles(별밤)": {
+  "status": "ok",
+  "composer": "debussy",
+  "query": "C. Debussy / Nuit d'etoiles",
+  "video_id": "oWaWUee4PcQ",
+  "video_title": "Nuit d'Etoiles (C. Debussy) - Julie Fuchs soprano, Alphonse Cemin piano",
+  "channel": "Julie Fuchs",
+  "duration_sec": 238,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "는 바흐가 300여 년 전 라이프치히의 커피하우스에서 공연하려고 쓴 작품입니다.": {
+  "status": "no_video",
+  "composer": "bach",
+  "query": "는 바흐가 300여 년 전 라이프치히의 커피하우스에서 공연하려고 쓴 작품입니다."
+ },
+ "Mario Castelnuovo-Tedesco: Sonata (Omaggio a Boccherini), Op. 77: I. Allegro con spirito, II. Andantino, quasi canzone, III. Tempo di minuetto, IV. Vivo ed energico": {
+  "status": "ok",
+  "composer": null,
+  "query": "Mario Castelnuovo-Tedesco: Sonata (Omaggio a Boccherini), Op. 77: I. Allegro con spirito, II. Andantino, quasi",
+  "video_id": "c_voc7464dw",
+  "video_title": "Mario Castelnuovo-Tedesco - Sonata (Omaggio a Boccherini) per chitarra, Op. 77 [Ji Hyung Park / 박지형]",
+  "channel": "Classical Guitar Scores",
+  "duration_sec": 1011,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Joaquin Rodrigo: Invocación y Danza": {
+  "status": "ok",
+  "composer": "rodrigo",
+  "query": "Joaquin Rodrigo: Invocación y Danza",
+  "video_id": "d8ZzO92RAo4",
+  "video_title": "Xuefei Yang - Joaquin Rodrigo - Invocacion y Danza",
+  "channel": "GuitarArtFestival",
+  "duration_sec": 462,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Lennox Berkeley: Sonatina Op.52 no.1: I. Allegretto, II. Lento, III. Rondo - Allegro non troppo": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Lennox Berkeley: Sonatina Op.52 no.1: I. Allegretto, II. Lento, III. Rondo - Allegro non troppo"
+ },
+ "Niccolo Paganini: Grand Sonata: I. Allegro Risoluto": {
+  "status": "ok",
+  "composer": "paganini",
+  "query": "Niccolo Paganini: Grand Sonata: I. Allegro Risoluto",
+  "video_id": "O0I_hXvDTtI",
+  "video_title": "Niccolo Paganini - Grand Sonata for Guitar and Violin. Allegro Risoluto",
+  "channel": "Drew Henderson",
+  "duration_sec": 381,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Joaquin Rodrigo: Tres Piezas Españolas: I. Fandango, II. Passacaglia": {
+  "status": "ok",
+  "composer": "rodrigo",
+  "query": "Joaquin Rodrigo: Tres Piezas Españolas: I. Fandango, II. Passacaglia",
+  "video_id": "Tkac3cQrM3k",
+  "video_title": "Joaquin Rodrigo - Fandango from Tres piezas españolas",
+  "channel": "Drew Henderson",
+  "duration_sec": 231,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Miguel Llobet: Variaciones sobre un Tema de Sor Op.15": {
+  "status": "ok",
+  "composer": null,
+  "query": "Miguel Llobet: Variaciones sobre un Tema de Sor Op.15",
+  "video_id": "k0clF33SyQE",
+  "video_title": "Miguel Llobet's \"Variaciones Sobre Un Tema De Sor, Op. 15\" by Minh Nguyen on a 1989 Otto Vowinkel",
+  "channel": "Guitar Salon International",
+  "duration_sec": 555,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "M. M. Ponce: Preludio No. 8 in F# minor 'Tranquillo'": {
+  "status": "ok",
+  "composer": null,
+  "query": "M. M. Ponce: Preludio No. 8 in F# minor 'Tranquillo'",
+  "video_id": "olGivTmpkhg",
+  "video_title": "Manuel Ponce - Prelude 08 - Tranquillo - F# minor",
+  "channel": "Pamilearner",
+  "duration_sec": 101,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "M. M. Ponce: Sonata romántica: I. Allegro moderato, II. Andante espressivo, III. Allegretto vivo – Più lento espressivo, IV. Allegro non troppo e serioso": {
+  "status": "no_video",
+  "composer": null,
+  "query": "M. M. Ponce: Sonata romántica: I. Allegro moderato, II. Andante espressivo, III. Allegretto vivo – Più lento e"
+ },
+ "M. M. Ponce: Concierto del Sur: I. Allegretto, II. Andante, III. Allegro moderato e festivo": {
+  "status": "no_video",
+  "composer": null,
+  "query": "M. M. Ponce: Concierto del Sur: I. Allegretto, II. Andante, III. Allegro moderato e festivo"
+ },
+ "M. M. Ponce: Sonatina Meridional: I. Campo, II. Copla, III. Fiesta": {
+  "status": "ok",
+  "composer": null,
+  "query": "M. M. Ponce: Sonatina Meridional: I. Campo, II. Copla, III. Fiesta",
+  "video_id": "PGu2G3iIoFU",
+  "video_title": "Sonatina Meridional  - Manuel M. Ponce - I Campo II Copla III Fiesta",
+  "channel": "Christoph Kirschbaum",
+  "duration_sec": 588,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "M. M. Ponce: Prelude and Ballet": {
+  "status": "ok",
+  "composer": null,
+  "query": "M. M. Ponce: Prelude and Ballet",
+  "video_id": "BXMUPz99Z7s",
+  "video_title": "Manuel M. Ponce - Prelude, Ballet & Courante",
+  "channel": "Víctor Castro",
+  "duration_sec": 491,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "M. Castelnuovo-Tedesco: Sonata (Omaggio a Boccherini), Op. 77: I. Allegro con spirito, II. Andantino, quasi canzone, III. Tempo di minuetto, IV. Vivo ed energico": {
+  "status": "no_video",
+  "composer": null,
+  "query": "M. Castelnuovo-Tedesco: Sonata (Omaggio a Boccherini), Op. 77: I. Allegro con spirito, II. Andantino, quasi ca"
+ },
+ "M. Castelnuovo-Tedesco: Tonadilla (on the name of Andrés Segovia), Op. 170 No. 5": {
+  "status": "ok",
+  "composer": null,
+  "query": "M. Castelnuovo-Tedesco: Tonadilla (on the name of Andrés Segovia), Op. 170 No. 5",
+  "video_id": "nZXzcf5Jo80",
+  "video_title": "Andrea de Vitis interpreta Tonadilla (on the name of Andrés Segovia) de Mario Castelnuovo-Tedesco",
+  "channel": "Festival de Guitarra Ciutat d'Elx",
+  "duration_sec": 294,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Sor: Fantaisie et Variations sur un air favori Écossais, Op. 40": {
+  "status": "ok",
+  "composer": null,
+  "query": "F. Sor: Fantaisie et Variations sur un air favori Écossais, Op. 40",
+  "video_id": "7qyRt8-HsXE",
+  "video_title": "Fantaisie et Variations sur un air favori Écossais, Op.40 – Fernando Sor for classical guitar",
+  "channel": "Billy Rudock - Biblioteca Guitarrística",
+  "duration_sec": 486,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Sor: Fantaisie et Variations brillantes, Op. 30": {
+  "status": "ok",
+  "composer": null,
+  "query": "F. Sor: Fantaisie et Variations brillantes, Op. 30",
+  "video_id": "XTgWfuV75TQ",
+  "video_title": "Fernando Sor: Fantaisie and Variations Brillantes, Op.30 | Davide Dipilato | Classical Guitar Video",
+  "channel": "HALIDONMUSIC",
+  "duration_sec": 773,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Andrew York: Woven Harmony": {
+  "status": "ok",
+  "composer": null,
+  "query": "Andrew York: Woven Harmony",
+  "video_id": "ZZxw3yXgDyk",
+  "video_title": "Andrew York - Woven Harmony - Contemporary Classical Acoustic Guitar music",
+  "channel": "Andrew York",
+  "duration_sec": 510,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "J. S. Bach: Suite for Lute in G minor, BWV 995: Prelude": {
+  "status": "ok",
+  "composer": "bach",
+  "query": "J. S. Bach: Suite for Lute , BWV 995: Prelude",
+  "video_id": "7A4vR1NFS_I",
+  "video_title": "J. S. Bach - Suite in G minor, BWV 995 - Evangelina Mascardi, baroque lute",
+  "channel": "Edoardo Lambertenghi",
+  "duration_sec": 1488,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "V. Asencio: Collectici íntim: I. La serenor, II. La joia, III. La calma, IV. La gaubança, V. La frisança": {
+  "status": "no_video",
+  "composer": null,
+  "query": "V. Asencio: Collectici íntim: I. La serenor, II. La joia, III. La calma, IV. La gaubança, V. La frisança"
+ },
+ "표트르 일리치 차이콥스키: Valse sentimentale": {
+  "status": "ok",
+  "composer": "tchaikovsky",
+  "query": "표트르 일리치 차이콥스키: Valse sentimentale",
+  "video_id": "rUuusqy50yk",
+  "video_title": "Tchaikovsky - Valse Sentimentale",
+  "channel": "The Wicked North",
+  "duration_sec": 286,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "세르게이 프로코피에프: Montagues and Capulets": {
+  "status": "ok",
+  "composer": "prokofiev",
+  "query": "세르게이 프로코피에프: Montagues and Capulets",
+  "video_id": "8VY-A7GVLyQ",
+  "video_title": "PROKOFIEV Suite from Romeo and Juliet - \"Montagues and Capulets\"",
+  "channel": "Detroit Symphony Orchestra",
+  "duration_sec": 319,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "바흐: 바디네리": {
+  "status": "no_video",
+  "composer": "bach",
+  "query": "바흐: 바디네리"
+ },
+ "쇼팽: 강아지 왈츠": {
+  "status": "no_video",
+  "composer": "chopin",
+  "query": "쇼팽: 강아지 왈츠"
+ },
+ "헨델: 시바 여왕의 도착": {
+  "status": "no_video",
+  "composer": "handel",
+  "query": "헨델: 시바 여왕의 도착"
+ },
+ "차이콥스키: 작은 백조들의 춤": {
+  "status": "no_video",
+  "composer": "tchaikovsky",
+  "query": "차이콥스키: 작은 백조들의 춤"
+ },
+ "쇼팽: 이별의 곡": {
+  "status": "no_video",
+  "composer": "chopin",
+  "query": "쇼팽: 이별의 곡"
+ },
+ "모차르트: 작은 별 변주곡": {
+  "status": "no_video",
+  "composer": "mozart",
+  "query": "모차르트: 작은 별 변주곡"
+ },
+ "Franz Schubert: Lebensstürme, Allegro, D. 947, Op. 144, A minor": {
+  "status": "ok",
+  "composer": "schubert",
+  "query": "Franz Schubert: Lebensstürme, Allegro, D. 947, Op. 144, A minor",
+  "video_id": "dsu0w8DsQKE",
+  "video_title": "Schubert: Allegro in A minor for Piano, Four Hands, D. 947, Op. 144, \"Lebensstürme\"",
+  "channel": "Chamber Music Society of Lincoln Center",
+  "duration_sec": 754,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Astor Piazzolla: Oblivion, Slow Tango, C minor": {
+  "status": "ok",
+  "composer": "piazzolla",
+  "query": "Astor Piazzolla: Oblivion, Slow Tango, C minor",
+  "video_id": "2C8ZP5hl6Oc",
+  "video_title": "Astor Piazzolla plays Oblivion - Bandoneon and orchestra",
+  "channel": "Play with Passion",
+  "duration_sec": 233,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Astor Piazzolla: Histoire du tango, III. Nightclub 1960": {
+  "status": "ok",
+  "composer": "piazzolla",
+  "query": "Astor Piazzolla: Histoire du tango, III. Nightclub 1960",
+  "video_id": "BJCvb-TaaeA",
+  "video_title": "Astor Piazzolla - Histoire du tango: III. Nightclub 1960 for Soprano Saxophone and Piano",
+  "channel": "Žan Gazvoda",
+  "duration_sec": 340,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "C. Gounod: Ave Maria": {
+  "status": "ok",
+  "composer": null,
+  "query": "C. Gounod: Ave Maria",
+  "video_id": "hluSWQY51T0",
+  "video_title": "Ave Maria | Bach / Gounod | Latin & English Lyrics | Soloist, Piano & String Quartet | Marian Hymn",
+  "channel": "Sunday 7pm Choir | Catholic & Christian Choral Music",
+  "duration_sec": 203,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "J.-B. Arban: Variations on a Theme from Norma": {
+  "status": "ok",
+  "composer": null,
+  "query": "J.-B. Arban: Variations on a Theme from Norma",
+  "video_id": "l7IE_cNgSPI",
+  "video_title": "J. B. Arban: Variations on a Theme from Norma",
+  "channel": "Aleksander Kobus",
+  "duration_sec": 375,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Mendelssohn: Piano Trio No. 1, 1st mov.": {
+  "status": "ok",
+  "composer": "mendelssohn",
+  "query": "F. Mendelssohn: Piano Trio No. 1, 1st mov.",
+  "video_id": "KioVcstEF9E",
+  "video_title": "Felix Mendelssohn - Piano Trio No. 1 in D minor",
+  "channel": "olla-vogala",
+  "duration_sec": 1879,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "N. Kapustin: Variations": {
+  "status": "ok",
+  "composer": null,
+  "query": "N. Kapustin: Variations",
+  "video_id": "Iekqr8Uxtng",
+  "video_title": "Bruce Liu - N.KAPUSTIN Variations Op.41 | GRAMOPHONE CLASSICAL MUSIC AWARDS 2022 (Oct.4,2022)",
+  "channel": "BL one&only",
+  "duration_sec": 438,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "G. Gershwin: I Got Rhythm": {
+  "status": "ok",
+  "composer": "gershwin",
+  "query": "G. Gershwin: I Got Rhythm",
+  "video_id": "XVRHMyUe8RY",
+  "video_title": "I Got Rhythm (1930) - George Gershwin",
+  "channel": "Terre Haute Symphony Orchestra",
+  "duration_sec": 140,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "H. James: Trumpet Concerto": {
+  "status": "ok",
+  "composer": null,
+  "query": "H. James: Trumpet Concerto",
+  "video_id": "GNWxwvIwC-Q",
+  "video_title": "Harry James - Concerto for Trumpet",
+  "channel": "dshogan",
+  "duration_sec": 141,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Bourdin: “Pan Blessé” for Solo Flute [1970]": {
+  "status": "no_video",
+  "composer": null,
+  "query": "R. Bourdin: Pan Blessé for Solo Flute"
+ },
+ "P.I. Tchaikovsky-L. Auer: Lensky’s Aria from “Eugene Onegin” [1877-1878]": {
+  "status": "ok",
+  "composer": "tchaikovsky",
+  "query": "P.I. Tchaikovsky-L. Auer: Lensky’s Aria from Eugene Onegin",
+  "video_id": "1rbyu232u0g",
+  "video_title": "P. Tchaikovsky - L. Auer: Lensky aria from \"Eugene Onegin\"",
+  "channel": "Denis Bouriakov",
+  "duration_sec": 377,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Mendelssohn: Andante and Rondo Capriccioso, MWV U67 [1824-1830]": {
+  "status": "ok",
+  "composer": "mendelssohn",
+  "query": "F. Mendelssohn: Andante and Rondo Capriccioso, MWV U67",
+  "video_id": "AJE0KlqvdG8",
+  "video_title": "Mendelssohn - Andante and Rondo Capriccioso in E Major Op. 14 MWV U67 Piano Classical Music",
+  "channel": "Close-up Piano Music",
+  "duration_sec": 408,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "F. Geminiani: Concerto Grosso No. 7 in D minor, H. 138": {
+  "status": "ok",
+  "composer": null,
+  "query": "F. Geminiani: Concerto Grosso No. 7 , H. 138",
+  "video_id": "owdPCIxNf5w",
+  "video_title": "Geminiani: Concerto grosso No. 7 in D minor - Arr. from Corelli's Sonata Op. 5 No. 7 (rev....",
+  "channel": "Roberto Michelucci - Topic",
+  "duration_sec": 132,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Sigfrid Karg-Elert: Symphonische Kanzone, Op.114": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Sigfrid Karg-Elert: Symphonische Kanzone, Op.114"
+ },
+ "Eugène Bozza: Image, Op.38 for Flute Solo": {
+  "status": "ok",
+  "composer": null,
+  "query": "Eugène Bozza: Image, Op.38 for Flute Solo",
+  "video_id": "NWw9vC-rC0s",
+  "video_title": "Eugène Bozza, Image for Flute, Op. 38 (1939)",
+  "channel": "Flutist Yubeen Kim Official",
+  "duration_sec": 300,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Franz Schubert: Arpeggione Sonata, D.821 for Flute and Piano": {
+  "status": "ok",
+  "composer": "schubert",
+  "query": "Franz Schubert: Arpeggione Sonata, D.821 for Flute and Piano",
+  "video_id": "oPGlKb6UPpc",
+  "video_title": "Arpeggione Sonata, D. 821 - I. Allegro moderato (Schubert, Franz)",
+  "channel": "Icy Violin",
+  "duration_sec": 544,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Valerie Coleman: Fanmi Imèn, Poem": {
+  "status": "ok",
+  "composer": null,
+  "query": "Valerie Coleman: Fanmi Imèn, Poem",
+  "video_id": "kiV7il8RI0M",
+  "video_title": "Valerie Coleman plays Fanmi Imèn at 2018 Convention NFA Gala Concert",
+  "channel": "V Coleman",
+  "duration_sec": 500,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Nikolai Kapustin: Sonata for Flute and Piano, Op.125": {
+  "status": "ok",
+  "composer": null,
+  "query": "Nikolai Kapustin: Sonata for Flute and Piano, Op.125",
+  "video_id": "K0eJc762IW8",
+  "video_title": "Kapustin - Sonata for Flute & Piano Op.125 (録音風景)",
+  "channel": "narrecords",
+  "duration_sec": 1158,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Edwin York Bowen: Sonata for Flute and Piano, Op.120": {
+  "status": "ok",
+  "composer": null,
+  "query": "Edwin York Bowen: Sonata for Flute and Piano, Op.120",
+  "video_id": "JaLxVcefHX4",
+  "video_title": "Edwin York Bowen - Sonata for Flute and Piano, Op.120",
+  "channel": "오신정.Shinjung Oh.     ",
+  "duration_sec": 1053,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Edvard Grieg: Sechs Lieder, Op. 48": {
+  "status": "ok",
+  "composer": "grieg",
+  "query": "Edvard Grieg: Sechs Lieder, Op. 48",
+  "video_id": "5ZuHiyCgVfo",
+  "video_title": "Edvard Grieg - Sechs Lieder, Op. 48",
+  "channel": "Kevin Smith",
+  "duration_sec": 961,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Isang Yun: 고풍의상 (조지훈 詩)": {
+  "status": "ok",
+  "composer": null,
+  "query": "Isang Yun: 고풍의상",
+  "video_id": "_EAIz_YoB28",
+  "video_title": "Soprano Ye Eun Choi 소프라노 최예은 - \"고풍의상 Kopung uisang : Alte Trachten\" by 윤이상 Isang Yun",
+  "channel": "Ye Eun Choi",
+  "duration_sec": 181,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Ji-Chong Oh: 쑥대머리": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Ji-Chong Oh: 쑥대머리"
+ },
+ "Joowon Kim: 연꽃 만나고 가는 바람같이 (서정주 詩) / 춤-안무 | 김선영": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Joowon Kim: 연꽃 만나고 가는 바람같이 / 춤-안무 | 김선영"
+ },
+ "Benjamin Britten: Embroidery Aria (from the Opera Peter Grimes)": {
+  "status": "ok",
+  "composer": "britten",
+  "query": "Benjamin Britten: Embroidery Aria (from the Opera Peter Grimes)",
+  "video_id": "LvL-ssgUUMw",
+  "video_title": "Madison Fitzpatrick, \"Embroidery Aria\" from \"Peter Grimes\" by Benjamin Britten",
+  "channel": "Madison Fitzpatrick",
+  "duration_sec": 209,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Jules Massenet: Pleure! Pleurez, mes yeux! (from the Opera Le Cid)": {
+  "status": "ok",
+  "composer": null,
+  "query": "Jules Massenet: Pleure! Pleurez, mes yeux! (from the Opera Le Cid)",
+  "video_id": "0SWtzzs_GL0",
+  "video_title": "Maria Callas sings Massenet: Le Cid: \"De cet affreux combat\" - \"Pleurez, mes yeux\" (Hamburg, 1962)",
+  "channel": "Warner Classics",
+  "duration_sec": 400,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "베토벤의 작품을 본격적으로 탐구하는 사실상의 첫 공연에서 얍 판 츠베덴 음악감독은 신년 음악회의 기세를 이어가는 실로 당당한 프로그램을 준": {
+  "status": "no_video",
+  "composer": "beethoven",
+  "query": "베토벤의 작품을 본격적으로 탐구하는 사실상의 첫 공연에서 얍 판 츠베덴 음악감독은 신년 음악회의 기세를 이어가는 실로 당당한 프로그램을 준"
+ },
+ "비했다. 베토벤의 '영웅'을 큰 축으로 두고 라흐마니노프의 피아노 협주곡 3번을 파트너로 삼은 이번 공연의 동반자는 피아니스트 박재홍이다. 2025": {
+  "status": "no_video",
+  "composer": "beethoven",
+  "query": "비했다. 베토벤의 '영웅'을 큰 축으로 두고 라흐마니노프의 피아노 협주곡 3번을 파트너로 삼은 이번 공연의 동반자는 피아니스트 박재홍이다. 2025"
+ },
+ "디까지 갈 수 있는가. 그 물음에 압도적인 답변을 준비했던 베토벤. 처음부터 끝까지 당당함을 잃지 않는 거장의 영웅적인 면모를 얍 판 츠베덴이 지": {
+  "status": "no_video",
+  "composer": "beethoven",
+  "query": "디까지 갈 수 있는가. 그 물음에 압도적인 답변을 준비했던 베토벤. 처음부터 끝까지 당당함을 잃지 않는 거장의 영웅적인 면모를 얍 판 츠베덴이 지"
+ },
+ "볼프강 아마데우스 모차르트 Wolfgang Amadeus Mozart": {
+  "status": "ok",
+  "composer": "mozart",
+  "query": "볼프강 아마데우스 모차르트 Wolfgang Amadeus Mozart",
+  "video_id": "df-eLzao63I",
+  "video_title": "Wolfgang Amadeus Mozart - Piano Concerto No. 21 - Andante",
+  "channel": "poloshia",
+  "duration_sec": 352,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "루트비히 판 베토벤 Ludwig van Beethoven (1770–1827)": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "루트비히 판 베토벤 Ludwig van Beethoven (1770–1827)",
+  "video_id": "kiW-QnQzN9Y",
+  "video_title": "Ludwig van Beethoven (1770-1827): Emperor Concerto",
+  "channel": "Jiří Synáček",
+  "duration_sec": 2414,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "요하네스 브람스 Johannes Brahms (1833–1897)": {
+  "status": "ok",
+  "composer": "brahms",
+  "query": "요하네스 브람스 Johannes Brahms (1833–1897)",
+  "video_id": "o69YVL_XKJo",
+  "video_title": "Brahms: 4. Sinfonie ∙ hr-Sinfonieorchester ∙ Andrés Orozco-Estrada",
+  "channel": "hr-Sinfonieorchester – Frankfurt Radio Symphony",
+  "duration_sec": 2626,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven: Piano Sonata No. 26 in E-flat Major, Op. 81a “Les Adieux”": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: Piano Sonata No. 26 , Op. 81a Les Adieux",
+  "video_id": "hJlxWvw-Pnw",
+  "video_title": "Beethoven - Piano Sonata No. 26, Op 81a \"Les Adieux\" (1810)",
+  "channel": "Bartje Bartmans",
+  "duration_sec": 1054,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "E. Granados: Valses poeticos 《시적인 왈츠》": {
+  "status": "ok",
+  "composer": "granados",
+  "query": "E. Granados: Valses poeticos",
+  "video_id": "ATwNdWbjBFs",
+  "video_title": "Kyuhee Park / Valses Poeticos - E.Granados",
+  "channel": "KYUHEE PARK",
+  "duration_sec": 957,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "O. Messiaen: Theme and Variations": {
+  "status": "ok",
+  "composer": null,
+  "query": "O. Messiaen: Theme and Variations",
+  "video_id": "PY7d1B4Y80o",
+  "video_title": "David Oistrakh - Messiaen - Theme and Variations (1932)",
+  "channel": "Classical Vault 1",
+  "duration_sec": 418,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "G. Fauré: Sonata No. 1 in A Major, Op. 13": {
+  "status": "ok",
+  "composer": "faure",
+  "query": "G. Fauré: Sonata No. 1 , Op. 13",
+  "video_id": "xIQwc-RxK8I",
+  "video_title": "Gabriel Fauré - Violin Sonata No. 1, Op. 13",
+  "channel": "Precipotato",
+  "duration_sec": 1401,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "O. Messiaen: Fantasie": {
+  "status": "no_video",
+  "composer": null,
+  "query": "O. Messiaen: Fantasie"
+ },
+ "C. Franck: Sonata in A Major": {
+  "status": "ok",
+  "composer": "franck",
+  "query": "C. Franck: Sonata",
+  "video_id": "YCp5XC2rsEM",
+  "video_title": "César Franck - Violin Sonata",
+  "channel": "olla-vogala",
+  "duration_sec": 1742,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. v. Beethoven: L. v. Beethoven · W. A. Mozart": {
+  "status": "ok",
+  "composer": "beethoven",
+  "query": "L. v. Beethoven: L. v. Beethoven · W. A. Mozart",
+  "video_id": "rOjHhS5MtvA",
+  "video_title": "Muti Conducts Beethoven 9",
+  "channel": "Chicago Symphony",
+  "duration_sec": 4883,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "H. Wieniawski: H. Wieniawski · N. Paganini": {
+  "status": "ok",
+  "composer": "paganini",
+  "query": "H. Wieniawski: H. Wieniawski · N. Paganini",
+  "video_id": "JVYU02Y3Olk",
+  "video_title": "Vavrinecz András - J.S.Bach, H.Wieniawski, N.Paganini",
+  "channel": "Csaba Hontvári",
+  "duration_sec": 1202,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "C. Saint-Saëns: C. Saint-Saëns": {
+  "status": "ok",
+  "composer": "saint-saens",
+  "query": "C. Saint-Saëns: C. Saint-Saëns",
+  "video_id": "ZWCZq33BrOo",
+  "video_title": "Saint-Saëns - Symphony No 3 in C minor, Op 78 - Järvi",
+  "channel": "Classical Vault 1",
+  "duration_sec": 2191,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "S. Prokofiev: S. Prokofiev": {
+  "status": "ok",
+  "composer": "prokofiev",
+  "query": "S. Prokofiev: S. Prokofiev",
+  "video_id": "Z_hOR50u7ek",
+  "video_title": "Prokofiev: Romeo and Juliet, No 13 Dance of the Knights (Valery Gergiev, LSO)",
+  "channel": "London Symphony Orchestra",
+  "duration_sec": 329,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "É. Lalo: É. Lalo": {
+  "status": "ok",
+  "composer": "lalo",
+  "query": "É. Lalo: É. Lalo",
+  "video_id": "vBs0gKu6vFs",
+  "video_title": "E. Lalo, Symphonie Espagnole. María Dueñas, violin",
+  "channel": "María Dueñas Violin",
+  "duration_sec": 1392,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "A. Dvořák: A. Dvořák": {
+  "status": "ok",
+  "composer": "dvorak",
+  "query": "A. Dvořák: A. Dvořák",
+  "video_id": "jOofzffyDSA",
+  "video_title": "Dvořák: 9. Sinfonie (»Aus der Neuen Welt«) ∙ hr-Sinfonieorchester ∙ Andrés Orozco-Estrada",
+  "channel": "hr-Sinfonieorchester – Frankfurt Radio Symphony",
+  "duration_sec": 3053,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "E. Elgar: E. Elgar": {
+  "status": "ok",
+  "composer": "elgar",
+  "query": "E. Elgar: E. Elgar",
+  "video_id": "vLNLvcBmoqo",
+  "video_title": "Edward Elgar - Enigma Variations (Warsaw Philharmonic Orchestra, Jacek Kaspszyk)",
+  "channel": "Filharmonia Narodowa",
+  "duration_sec": 2324,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Johann Matthias Sperger: Sonata D-Dur T. 38": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Johann Matthias Sperger: Sonata D-Dur T. 38"
+ },
+ "Paul Hindemith: Sonata for Doublebass and Piano": {
+  "status": "ok",
+  "composer": null,
+  "query": "Paul Hindemith: Sonata for Doublebass and Piano",
+  "video_id": "tA04KtjWTIE",
+  "video_title": "Paul Hindemith – Sonata for Double Bass and Piano",
+  "channel": "ContrebasseClassique",
+  "duration_sec": 778,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Vojtech Kuchynka: Canzonetta for Doublebass and Piano": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Vojtech Kuchynka: Canzonetta for Doublebass and Piano"
+ },
+ "Giovanni Bottesini: Fantasia on ‘La Sonnambula’ di Bellini": {
+  "status": "ok",
+  "composer": null,
+  "query": "Giovanni Bottesini: Fantasia on ‘La Sonnambula’ di Bellini",
+  "video_id": "3TOlnloCCnk",
+  "video_title": "Giovanni Bottesini - Fantasia on themes from Bellini's \"Sonnambula\" for Double Bass and Strings",
+  "channel": "더브릿지컴퍼니 The Bridge Company",
+  "duration_sec": 553,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "드보르자크 / 현을 위한 세레나데 E장조, 작품 22": {
+  "status": "ok",
+  "composer": "dvorak",
+  "query": "드보르자크 / 현을 위한 세레나데 E장조, 작품 22",
+  "video_id": "7Q6WQVV1GxQ",
+  "video_title": "Antonín Dvořák: Serenade for strings, Op. 22, 2. Menuetto",
+  "channel": "Norwegian Chamber Orchestra",
+  "duration_sec": 396,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "피아졸라 / 부에노스아이레스의 사계": {
+  "status": "no_video",
+  "composer": "piazzolla",
+  "query": "피아졸라 / 부에노스아이레스의 사계"
+ },
+ "David Popper: Fantasy on Little Russian Songs, Op. 43": {
+  "status": "ok",
+  "composer": null,
+  "query": "David Popper: Fantasy on Little Russian Songs, Op. 43",
+  "video_id": "RR6GEV7nu9I",
+  "video_title": "David Popper Fantasy on a Little Russian Songs Op.43, Dominika Hošková",
+  "channel": "Ria Brezova",
+  "duration_sec": 614,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Sergei Prokofiev: Sonata in C Major for Cello and Piano, Op. 119 (I. Andante, II. Moderato, III. Allegro, ma non troppo)": {
+  "status": "ok",
+  "composer": "prokofiev",
+  "query": "Sergei Prokofiev: Sonata for Cello and Piano, Op. 119 (I. Andante, II. Moderato, III. Allegro, ma non troppo)",
+  "video_id": "lgZ6GcEcJig",
+  "video_title": "Sergei Prokofiev - Sonata in C major for Cello and Piano, Op. 119 - III. Allegro, ma non troppo",
+  "channel": "Kei Otake - Cello",
+  "duration_sec": 544,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Sergei Prokofiev: Waltz from The Tale of the Stone Flower, Op. 118": {
+  "status": "ok",
+  "composer": "prokofiev",
+  "query": "Sergei Prokofiev: Waltz from The Tale of the Stone Flower, Op. 118",
+  "video_id": "7RkUVAQ_jGY",
+  "video_title": "Prokofiev: The Tale of the Stone Flower, Op. 118: Waltz (Arr. Piatigorsky & Knushevitsky for...",
+  "channel": "Martha Argerich - Topic",
+  "duration_sec": 136,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Amy Beach: Romance, Op. 23 (Arranged for Cello and Piano by James Kim)": {
+  "status": "no_video",
+  "composer": null,
+  "query": "Amy Beach: Romance, Op. 23 (Arranged for Cello and Piano by James Kim)"
+ },
+ "Frédéric Chopin: Sonata in G Minor for Cello and Piano, Op. 65 (I. Allegro moderato, II. Scherzo, III. Largo, IV. Finale: Allegro)": {
+  "status": "ok",
+  "composer": "chopin",
+  "query": "Frédéric Chopin: Sonata for Cello and Piano, Op. 65 (I. Allegro moderato, II. Scherzo, III. Largo, IV. Finale:",
+  "video_id": "6WMx3WZLIG4",
+  "video_title": "Chopin Cello Sonata op 65 Yuja Wang piano, Gautier Capuçon cello",
+  "channel": "Mac McClure",
+  "duration_sec": 1775,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "Frédéric Chopin: Introduction and Polonaise brillante in C Major, Op. 3": {
+  "status": "ok",
+  "composer": "chopin",
+  "query": "Frédéric Chopin: Introduction and Polonaise brillante , Op. 3",
+  "video_id": "bgWR-R3i-rg",
+  "video_title": "Introduction and Polonaise Brillante, Op. 3 - Frédéric Chopin",
+  "channel": "Julian Schwarz",
+  "duration_sec": 491,
+  "start": 0,
+  "end": 30,
+  "source": "start"
  }
 }
