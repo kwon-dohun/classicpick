@@ -11827,6 +11827,126 @@
       "lines": [],
       "model": "gemini-3.1-flash-lite",
       "images": 1
+    },
+    "PF309434": {
+      "lines": [
+        "M. Bruch: 바이올린 협주곡 제1번 g단조, Op. 26 (Violin Concerto No.1 in g minor, Op. 26)",
+        "G. Mahler: 교향곡 제1번 D장조, “거인” (Symphony No.1 in D Major “Titan”)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309429": {
+      "lines": [
+        "G. Rossini: Opera (Il barbiere di Siviglia) Overture",
+        "J. Strauss II: Annen-Polka, Op. 117",
+        "G. Lim: Gang Geonneo Bomi Odeut",
+        "G. Puccini: Quando m'en vo' from Opera (La Bohème)",
+        "J. Strauss II: Tritsch-Tratsch Polka, Op. 214",
+        "J. Massenet: Méditation from Opera (Thais)",
+        "F. Kreisler: Liebesleid",
+        "J. Strauss II: Vergnügungszug Polka, Op. 281",
+        "P. Mascagni: Intermezzo from Opera (Cavalleria Rusticana)",
+        "G. Puccini: O mio babbino caro' from Opera (Gianni Schicchi)",
+        "C. Gounod: Je veux vivre' from Opera (Roméo et Juliette)",
+        "Jos. Strauss: Feuerfest! Polka, Op. 269",
+        "M. M. Ponce: Estrellita",
+        "V. Monti: Csárdás",
+        "A. Márquez: Danzón No. 2",
+        "J. Strauss I: Radetzky March, Op. 228"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309435": {
+      "lines": [
+        "지브리: 바람계곡의 나우시카 OST - 메이브와 코르벳 전투",
+        "지브리: 센과 치히로의 행방불명 OST - 어느 여름날",
+        "지브리: 기쿠지로의 여름 OST - Summer",
+        "지브리: 마녀배달부 키키 OST - 바다가 보이는 마을",
+        "지브리: 벼랑 위의 포뇨 OST - 벼랑 위의 포뇨",
+        "지브리: 원령공주 OST - 원령공주 (모노노케 히메)",
+        "지브리: 하울의 움직이는 성 - 인생의 회전목마",
+        "지브리: 이웃집 토토로 OST - 이웃집 토토로",
+        "디즈니: 픽사 Medley",
+        "디즈니: 신데렐라 Medley",
+        "디즈니: 인어공주 OST - Part of Your World",
+        "디즈니: 인어공주 OST - Under the Sea",
+        "디즈니: 알라딘 Medley",
+        "디즈니: 알라딘 OST - Speechless",
+        "디즈니: 캐리비안의 해적 OST - Pirates of the Caribbean"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309427": {
+      "lines": [
+        "스튜디오 지브리: 이웃집 토토로 - 이웃집 토토로",
+        "스튜디오 지브리: 붉은 돼지 - Madness",
+        "스튜디오 지브리: 천공의 성 라퓨타 - 너를 태우고 바이올린&첼로 솔로",
+        "스튜디오 지브리: 하울의 움직이는 성 - Merry-Go-Round of Life",
+        "스튜디오 지브리: 마녀배달부 키키 - 바다가 보이는 마을",
+        "스튜디오 지브리: 붉은 돼지 - Bygone Days 트럼펫 솔로",
+        "스튜디오 지브리: 기쿠지로의 여름 - Summer 피아노 솔로",
+        "스튜디오 지브리: 센과 치히로의 행방불명 - 또 다시",
+        "월트 디즈니: 라이온킹 - Circle Of Life",
+        "월트 디즈니: 인어공주 - Part Of Your World",
+        "월트 디즈니: 인크레더블 - The Incredits + The Incredibles",
+        "월트 디즈니: 주토피아 - Try Everything",
+        "월트 디즈니: 인어공주 - Under the Sea",
+        "월트 디즈니: 겨울왕국 - Do you want to build a snowman + Let it go"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309445": {
+      "lines": [
+        "<이웃집 토토로> Path of the Wind",
+        "<마녀배달부 키키> A Town with an Ocean View",
+        "<모노노케 히메> Legend of Ashitaka",
+        "<센과 치히로의 행방불명> Again",
+        "<벼랑 위의 포뇨> Main Theme",
+        "<붉은 돼지> The Bygone Days",
+        "<천공의 성 라퓨타> Carrying You",
+        "<하울의 움직이는 성> Merry-Go-Round of Life",
+        "<붉은 돼지> Madness",
+        "<K-POP 데몬헌터스> Soda POP",
+        "<K-POP 데몬헌터스> Golden",
+        "<시크릿 가든> OST",
+        "<포카혼타스> Colors of the wind",
+        "<인어공주> Part of your world",
+        "<알라딘> Speechless",
+        "<알라딘> A Whole New World",
+        "<코코> Remember Me",
+        "<뮬란> Reflection",
+        "<겨울왕국> Let it Go",
+        "<미녀와 야수> Beauty and the Beast"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309423": {
+      "lines": [
+        "이시이 마키 Maki Ishii: 타악기 독주를 위한 13개의 북, Op.66 (13 Drums for Solo Percussion, Op.66)",
+        "앤드루 토머스 Andrew Thomas: 마림바 독주를 위한 멀린 (Merlin for Solo Marimba: Beyond the Faint Edge of the World, Time's Way)",
+        "클라우디오 산탄젤로 Claudio Santangelo: 마림바 독주를 위한 기교 (Virtuosity for Solo Marimba)",
+        "요한 제바스티안 바흐 Johann Sebastian Bach: 류트를 위한 모음곡 e단조, BWV996 (Suite for Lute in e minor, BWV996 (performed on Marimba): Prelude, Allemande, Courante, Sarabande, Bourree, Gigu)",
+        "이안니스 크세나키스 Iannis Xenakis: 타악기 독주를 위한 사파 (Psappha for Solo Percussion)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309442": {
+      "lines": [
+        "Johann Sebastian Bach: Prelude and Fugue for Keyboard No. 16 in g minor, BWV 861",
+        "Wolfgang Amadeus Mozart: Fantasia for Piano in d minor, K.397",
+        "Ludwig van Beethoven: Piano Sonata No.8 in c minor, “Pathétique”, Op.13",
+        "Frédéric Chopin: Ballade for Piano No.3 in A-flat Major, Op.47, CT.4",
+        "Frédéric Chopin: Ballade for Piano No.4 in f minor, Op.52, CT.5",
+        "Franz Liszt: Valse de l'opéra “Faust”, arrangement for Piano after Gounod, S.407"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
     }
   }
 }
