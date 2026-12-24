@@ -11947,6 +11947,224 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 2
+    },
+    "PF309468": {
+      "lines": [
+        "기억은 겨울을 써 내려간다",
+        "꽃 피는 날",
+        "가고파",
+        "E. Curtis: Non ti scordar di me(잊지 말아요)",
+        "E. Lévi: Believe(나는 당신을 믿어요)",
+        "M. Leigh: 뮤지컬 <맨 오브 라만차> 중 '이룰 수 없는 꿈' \"The Impossible Dream\"",
+        "P. Mascagni: 카발레리아 루스티카나 간주곡 Intermezzo from the Opera <Cavalleria rusticana>",
+        "대니 보이 Danny Boy",
+        "G. Donizetti: 오페라 <사랑의 묘약> 중 '남몰래 흘리는 눈물' \"Una furtiva lagrima\" from the Opera <L'elisir d'amore>",
+        "시간에 기대어",
+        "F. Lehár: 오페레타 <유쾌한 미망인> 중 '입술은 침묵하고' \"Lippen schweigen\" from the Operetta <The Merry Widow>",
+        "고맙소",
+        "향수",
+        "F. Sinatra: My Way(마이웨이)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309485": {
+      "lines": [
+        "CLAUDE DEBUSSY: Violin Sonata in g minor, L 140",
+        "MAURICE RAVEL: Violin Sonata No. 2 in G Major",
+        "CÉSAR FRANCK: Violin Sonata in A Major"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309478": {
+      "lines": [
+        "M. Glinka: Overture to Ruslan and Lyudmila",
+        "C. M. Schönberg: ‘On My Own’ from Les Misérables",
+        "J. Strauss II: Thunder and Lightning Polka, Op. 324",
+        "R. Molinelli: Four Pictures from New York, II. ‘Tango Club’",
+        "The Beatles: Hey Jude",
+        "E. Elgar: Pomp and Circumstance March No. 1, Op. 39",
+        "G. Puccini: ‘O mio babbino caro’ from Gianni Schicchi",
+        "J. Strauss II: ‘Mein Herr Marquis’ from Die Fledermaus",
+        "N. Rota: Parla più piano’ from The Godfather",
+        "S. Cardillo: Core ’ngrato",
+        "J. Strauss II: Voices of Spring Waltz, Op. 410",
+        "F. Lehár: ‘Dein ist mein ganzes Herz’ from Das Land des Lächelns",
+        "J. Brahms: Hungarian Dance No. 5",
+        "F. Lehár: ‘Lippen schweigen’ from Die lustige Witwe",
+        "G. Verdi: ‘Libiamo, ne’ lieti calici’ from La Traviat"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309504": {
+      "lines": [
+        "바흐: 칸타타 BWV 208 중 \"양들은 한가로이 풀을 뜯고\"",
+        "모차르트: 오페라 \"피가로의 결혼\" 중 \"더 이상 날지 못하리\"",
+        "앤드류 로이드 웨버: 뮤지컬 <오페라의 유령> 중 \"내가 바라는 것은 그대뿐\"",
+        "바흐: 칸타타 BWV 106 & BWV 147",
+        "베토벤: 피아노 소나타 제8번 C단조, Op. 13 \"비창\" 중 제1악장",
+        "리스트: \"위로\" 제3번 D♭장조, S. 172",
+        "무소르그스키: 《전람회의 그림》 중 제9곡 \"닭발 위의 오두막(바바 야가)\"",
+        "멘델스존-리스트-호로비츠-볼로도스: 멘델스존 극 음악 <한 여름 밤의 꿈> 중 \"결혼 행진곡\"에 의한 변주곡",
+        "생상스: 죽음의 무도 - 1대의 피아노를 위한 포핸즈"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309471": {
+      "lines": [
+        "신년모음곡",
+        "Franz Schubert: 겨울 나그네 Der Wegweiser - Arr. Cytus Gottwald",
+        "Franz Schubert: Gute Nacht - Arr. Edward Berden",
+        "E.J. Moeran: Under the Greenwood Tree",
+        "Jake Runestad: Spring (Cello Songs)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309512": {
+      "lines": [
+        "Johann Sebastian Bach: Chromatic Fantasy and Fugue, BWV 903",
+        "Wolfgang Amadeus Mozart: Fantasia in d minor, K. 397",
+        "Frédéric Chopin: Fantasy, Op. 49",
+        "Ludwig van Beethoven: Fantasia, Op. 77",
+        "Franz Liszt: Après une lecture du Dante (Années de Pèlerinage Book II: Italy, No. 7)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309505": {
+      "lines": [
+        "Wolfgang Amadeus Mozart: Fantasia in d minor, K. 397",
+        "Felix Mendelssohn: Fantasie in f# minor, Op. 28",
+        "Frédéric Chopin: Polonaise-Fantaisie in Ab Major, Op. 61",
+        "Alexander Scriabin: 4 Preludes, Op. 48 (1905)",
+        "Robert Schumann: Fantasie in C Major, Op. 17"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309466": {
+      "lines": [
+        "P. de Sarasate: Zigeunerweisen, Op. 20",
+        "H. Villa-Lobos: Concerto for Guitar and Small Orchestra",
+        "H. Wieniawski: Violin Concerto No. 2 in D minor, Op. 22",
+        "J. Hubay: Carmen Fantasie Brillante, Op. 3",
+        "L. v. Beethoven: Cello Sonata No. 3 in A major, Op. 69",
+        "A. Pasculli: Le Api (The Bees)",
+        "H. Wieniawski: Violin Concerto No. 1 in F-sharp minor, Op. 14",
+        "D. Popper: Hungarian Rhapsody, Op. 68"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309489": {
+      "lines": [
+        "루트비히 판 베토벤: 교향곡 제9번 중 <환희의 송가> (편곡: 게랄트 비르트)",
+        "카를 오르프: <카르미나 부라나> 중 '오 포르투나'",
+        "토마스 루이스 데 빅토리아: <성주간 성무일도> 중 '어둠이 드리웠도다'",
+        "페르디난트 슈베르트: <레지나 첼리>, Op. 1 (편곡: 게랄트 비르트)",
+        "프랑수아 쿠프랭: 모테트 <성녀 수산나> 중 '환호하고 기뻐하라' (편곡: 게랄트 비르트)",
+        "세자르 프랑크: 생명의 양식, FWV 61",
+        "앤드루 로이드 웨버: <레퀴엠> 중 '피에 예수'",
+        "독창곡 (추후 안내)",
+        "주세페 베르디: 오페라 <나부코> 중 '히브리 노예들의 합창'",
+        "하인츠 크라토흐빌: 모테트 <하느님께 환호하라>, Op. 157a",
+        "요제프 슈라우스: 수병 폴카, Op. 52 (편곡: 게랄트 비르트)",
+        "요한 슈트라우스 2세: 황제 왈츠, Op. 437 (편곡: 게랄트 비르트)",
+        "레슬리 브리커스 / 앤서니 뉴리: 뮤지컬 <그리스페인트의 표효-군중의 냄새> 중 '멋진 하루' (편곡: 노먼 레이든)",
+        "앨런 멩컨: 디즈니 애니메이션 영화 <알라딘> 중 '새로운 세상' (편곡: 존 레빗)",
+        "엔니오 모리코네: 영화 <미션> 중 '넬라 판타지아' (편곡: 오드리 스나이더)",
+        "마리안 골드 / 베른하르트 로이드 / 프랑크 메르텐스: (포에버 영) (편곡: 베른트 슈탈만 & 페터 슈누어)",
+        "베니 안데르손 / 비에른 울바에우스 / 스티그 안데르손: 아바(ABBA) 히트곡 2곡 - <댄싱 퀸> & <맘마 미아>",
+        "도메니코 모두뇨: 볼라레: 넬 블루 디핀토 디 블루",
+        "아스토르 피아졸라: 리베르탱고 (편곡: 오스카르 에스칼라다)",
+        "요한 슈트라우스 2세: 트리치 트라치 폴카, Op. 214 (편곡: 게랄트 비르트)",
+        "요한 슈트라우스 2세: 아름답고 푸른 도나우, Op. 314 (편곡: 게랄트 비르트)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309516": {
+      "lines": [
+        "J. Strauss II: Operetta <Die Fledermaus> Overture",
+        "C. Gounod: Opera <Roméo et Juliette> Je veux vivre",
+        "C. Saint-Saëns: Opera <Samson et Dalila> Mon cœur s'ouvre à ta voix",
+        "F. Lehár: Operetta <Das Land des Lächelns> Dein ist mein ganzes Herz",
+        "G. Bizet: Opera <Carmen> Votre toast, je peux vous le rendre",
+        "P. I. Tchaikovsky: Opera <Eugene Onegin> Polonaise",
+        "김효근, 삶이 그대를 속일지라도",
+        "L. v. Beethoven: Symphony No. 9 in d minor, Op. 125 “Choral” - IV. Presto"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309487": {
+      "lines": [
+        "S. Rachmaninoff: Piano Concerto No.2 C minor, Op. 18",
+        "G. Mahler: Symphony No.2 in C minor, 'Resurrection'"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309501": {
+      "lines": [
+        "베토벤: 피아노 협주곡 제5번 「황제」",
+        "베토벤: 교향곡 제7번",
+        "드보르자크: 첼로 협주곡",
+        "멘델스존: 바이올린 협주곡",
+        "라흐마니노프: 피아노 협주곡 제2번",
+        "쇼스타코비치: 교향곡 제12번 「1917년」",
+        "쇼스타코비치: 바이올린 협주곡 제1번",
+        "베토벤: 바이올린 협주곡",
+        "무소르그스키: 전람회의 그림",
+        "차이콥스키: 피아노 협주곡 제1번",
+        "베토벤: 피아노 협주곡 제4번"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309498": {
+      "lines": [
+        "W. A. Mozart: Piano Sonata No.10 in C major, K.330",
+        "F. Chopin: 12 Études, Op.25",
+        "S. Prokofiev: Piano Sonata No.7 in B-flat major, Op.83",
+        "P. I. Tchaikovsky: The Sleeping Beauty, Op.66 - Concert Suite for Piano (arr. Mikhail Pletnev)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309500": {
+      "lines": [
+        "마녀배달부 키키",
+        "벼랑 위의 포뇨",
+        "하울의 움직이는 성",
+        "이웃집 토토로",
+        "센과 치히로의 행방불명"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309511": {
+      "lines": [
+        "센과 치히로의 행방불명 Spirited Away",
+        "기쿠지로의 여름 Kikujiro",
+        "원령공주 Princess Mononoke",
+        "벼랑 위의 포뇨 Ponyo on the Cliff by the Sea",
+        "천공의 성 라퓨타 Castle in The Sky",
+        "마녀배달부 키키 Kiki's Delivery Service",
+        "하울의 움직이는 성 Howl's Moving Castle",
+        "이웃집 토토로 My Neighbor Totoro"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309477": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
     }
   }
 }
