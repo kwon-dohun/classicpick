@@ -31607,5 +31607,53 @@
   "start": 0,
   "end": 30,
   "source": "start"
+ },
+ "C. Schumann: 3 Romances for violin and piano, Op. 22": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "C. Schumann: 3 Romances for violin and piano, Op. 22",
+  "video_id": "JH1miZzWZ2I",
+  "video_title": "Clara Schumann: 3 Romances For Violin And Piano, Op. 22: 1. Andante molto",
+  "channel": "Clara-Jumi Kang - Topic",
+  "duration_sec": 178,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "L. Boulanger: 2 Pieces for violin & piano": {
+  "status": "ok",
+  "composer": null,
+  "query": "L. Boulanger: 2 Pieces for violin & piano",
+  "video_id": "owkoBM7_QA0",
+  "video_title": "Lili Boulanger Nocturne pour violon et piano (1911), Savitri Grier (violin), Richard Uttley (piano)",
+  "channel": "Young Classical Artists Trust",
+  "duration_sec": 224,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Strauss: Violin Sonata in Eb Major, Op. 18": {
+  "status": "ok",
+  "composer": "r-strauss",
+  "query": "R. Strauss: Violin Sonata in Eb Major, Op. 18",
+  "video_id": "BUr3gnx3Rq0",
+  "video_title": "Strauss Violin Sonata in E-flat major, Op. 18 (Leonidas Kavakos, Yuja Wang, 2019)",
+  "channel": "Yuja Wang Unofficial",
+  "duration_sec": 1648,
+  "start": 0,
+  "end": 30,
+  "source": "start"
+ },
+ "R. Schumann: Fantasiestücke, Op. 73": {
+  "status": "ok",
+  "composer": "schumann",
+  "query": "R. Schumann: Fantasiestücke, Op. 73",
+  "video_id": "0d1eVNRmgNM",
+  "video_title": "Robert Schumann: Drei Fantasiestücke Op. 73 (1849), clarinet and piano",
+  "channel": "Paco M.",
+  "duration_sec": 645,
+  "start": 0,
+  "end": 30,
+  "source": "start"
  }
 }

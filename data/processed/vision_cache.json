@@ -12359,6 +12359,16 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 3
+    },
+    "PF309587": {
+      "lines": [
+        "C. Schumann: 3 Romances for violin and piano, Op. 22",
+        "L. Boulanger: 2 Pieces for violin & piano",
+        "R. Strauss: Violin Sonata in Eb Major, Op. 18",
+        "R. Schumann: Fantasiestücke, Op. 73"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
     }
   }
 }
