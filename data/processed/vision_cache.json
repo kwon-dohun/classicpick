@@ -12369,6 +12369,230 @@
       ],
       "model": "gemini-3.1-flash-lite",
       "images": 3
+    },
+    "PF309596": {
+      "lines": [
+        "F.A.Boïeldieu: Le calife de Bagdad Overture",
+        "A.Dvorak: Slavonic Dance Op.72 No.2",
+        "C.Debussy: Petite Suite",
+        "F.Liszt: Hungarian Rhapsody No.2",
+        "G.Puccini: O mio babbino caro (오페라 <잔니 스키키> 中)",
+        "김효근: 첫사랑",
+        "이수인: 내맘의 강물",
+        "G.Puccini: Nessun Dorma (오페라<투란도트> 中)",
+        "임긍수: 강건너 봄이오듯",
+        "G.Puccini: Sì, mi chiamano Mimì (오페라 라 보엠> 中)",
+        "G.Verdi: Libiamo ne' lieti calici (오페라 <라 트라비아타> 中)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309628": {
+      "lines": [
+        "김택수: Ongoing",
+        "왁스만: 카르멘 환상곡",
+        "차이콥스키: 피아노 협주곡 제1번 b단조 Op.23 중 제1악장",
+        "생상스: 오페라 <삼손과 데릴라> 중 ‘바카날’",
+        "윤학준: 마중",
+        "밀양아리랑 (편곡. 진규영)",
+        "이수인: 내 맘의 강물 (편곡. 한아름)",
+        "김효근: 꿈의 날개"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309662": {
+      "lines": [
+        "Robert Schumann: Dichterliebe, Op. 48",
+        "Pyotr Ilyich Tchaikovsky: Kuda, kuda, kuda, vy udalilis - from the Opera ‘Eugene Onegin’",
+        "Pablo Sorozábal: No puede ser - from the Opera ‘La tabernera del puerto’",
+        "김효근: 눈",
+        "Ruggero Leoncavallo: Mattinata"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309626": {
+      "lines": [
+        "요한 슈트라우스 2세: Tritsch Tratsch Polka, Op.214",
+        "베르디: 오페라 돈 카를로 중 '우리의 마음에 사랑을 내려주신 신이여' (Dio, che nell'alma infondere amor from Opera Don Carlo)",
+        "베르디: 오페라 돈 카를로 중 '오 카를로, 내 말을 들어보게… 나는 죽어가네' ('O Carlo, ascolta... io morro' from Opera Don Carlo)",
+        "푸치니: 오페라 라 보엠 중 '그대의 찬 손' ('Che gelida manina' from Opera La Boheme)",
+        "푸치니: 오페라 라 보엠 중 '오 미미, 넌 이제 돌아오지 않네' ('O Mimi, tu piu non torni' from Opera La Boheme)",
+        "김연준: 청산에 살리라",
+        "이수인: 내 마음의 강물",
+        "베토벤: Symphony No.7 in A major, Op.92"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309694": {
+      "lines": [
+        "Claude Debussy: Clair de lune from Suite bergamasque, L. 75, for Solo Piano",
+        "Philippe Gaubert: Médailles antiques for Flute, Violin and Piano (I. Nymphes à la fontaine, II. Danses)",
+        "Georg Philipp Telemann: Fantasia No. 7 in E-flat Major for Solo Violin, TWV 40:20 (Dolce - Allegro - Largo - Presto)",
+        "Benjamin Godard: Suite de trois morceaux for Flute and Piano, Op. 116 (I. Allegretto, III. Valse)",
+        "Franz Doppler: Duettino américain for Flute, Violin and Piano, Op. 37",
+        "Wilhelm Friedemann Bach: Duet No. 1 in E minor, F. 54 (arr. for Flute and Violin) (I. Allegro, II. Larghetto)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309630": {
+      "lines": [
+        "지혜정: 광야, 민족의 터전",
+        "제갈수영: 별 헤는 밤",
+        "지혜정: 서시",
+        "박나리: 오래된 가을",
+        "김준범: 첫눈 오는 날 만나자",
+        "지혜정: 담쟁이",
+        "정중식: 나는 반딧불",
+        "지혜정: 사랑가",
+        "제갈수영: 밀양아리랑",
+        "진규영: 아리랑",
+        "조혜영: 희망을 만드는 사람이 되라",
+        "조혜영: 봄 바람 난 년들",
+        "윤학준: 희망은 깨어 있네",
+        "윤학준: 별은 너에게로"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309606": {
+      "lines": [
+        "Franz Schubert: Piano Trio No. 2 in E-flat Major, D. 929",
+        "Sergei Rachmaninoff: Piano Trio élégiaque No. 1 in G minor",
+        "Bedřich Smetana: Piano Trio in G minor, Op. 15"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309689": {
+      "lines": [
+        "Sibelius: Finlandia, Op.26",
+        "Grieg: Piano Concerto in A minor, Op.16 1st Mov. Allegro",
+        "Beethoven: Romance for Violin and Orchestra No.2 in F major, Op.50",
+        "Piazzolla: Libertango",
+        "Bizet: Carmen Prelude",
+        "김규환: 님이 오시는지",
+        "Bizet: \"La fleur que tu m'avais jetée\" from Carmen",
+        "Bizet: \"Votre toast, je peux vous le rendre\" from Carmen",
+        "Dvorak: \"Song to the Moon\" from Rusalka, Op.114",
+        "윤학준: 마중",
+        "Puccini: \"Nessun dorma\" from Turandot",
+        "F. Lehár: \"Dein ist mein ganzes Herz\" from the Operetta Das Land des Lächelns"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
+    },
+    "PF309687": {
+      "lines": [
+        "요한 슈트라우스 2세: 박쥐 서곡",
+        "조지 프레드릭 헨델: 리날도 중 '울게 하소서'",
+        "리카르도 브로스키: 나는 폭풍우에 흔들리는 배",
+        "르로이 앤더슨: 왈츠를 추는 고양이",
+        "르로이 앤더슨: 타이프라이터",
+        "요제프 하이든: 트럼펫 협주곡 내림마장조, Hob. VIIe:1 중 제3악장",
+        "표트르 일리치 차이콥스키: 현을 위한 세레나데 다장조, Op. 48 중 제2악장 <왈츠>",
+        "요한 슈트라우스 2세: 왈츠 '아름답고 푸른 도나우' Op. 314",
+        "요한 슈트라우스 2세: 폴카 '천둥과 번개' Op. 324",
+        "존 윌리엄스: 제국 행진곡",
+        "존 윌리엄스: 스타워즈, 메인 테마"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309639": {
+      "lines": [
+        "베토벤: 교향곡 5번 c단조 Op.67 '운명' 1악장",
+        "무디: 톨레도-스페인 환상곡 (하모니카)",
+        "왁스만: 카르멘 판타지 (바이올린)",
+        "디앙: 탱고 앤 스카이 (기타)",
+        "라흐마니노프: 피아노 협주곡 2번 2악장 (피아노)",
+        "드보르작: 교향곡 제9번 마단조 작품번호 95, 「신세계로부터」 4악장"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309647": {
+      "lines": [
+        "W. A. Mozart: Piano Sonata No. 4 in E-flat Major, K. 282 (I. Adagio, II. Menuetto I - II, III. Allegro)",
+        "M. Ravel: Miroirs, M. 43 (excerpts) (II. Oiseaux tristes, III. Une barque sur l'océan, IV. Alborada del gracioso)",
+        "L. v. Beethoven: Piano Sonata No. 31 in A-flat Major, Op. 110 (I. Moderato cantabile molto espressivo, II. Allegro molto, III. Adagio ma non troppo - Fuga. Allegro ma non troppo)",
+        "A. Scriabin: Piano Sonata No. 3 in f-sharp minor, Op. 23 (I. Drammatico, II. Allegretto, III. Andante, IV. Presto con fuoco)"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309665": {
+      "lines": [
+        "F. Devienne: Sonata for Bassoon and Piano No. 2 in G Major, Op. 24",
+        "M. Bitsch: Concertino for Bassoon and Piano",
+        "R. Schumann: Adagio and Allegro, Op. 70",
+        "J. Francaix: Concerto for Bassoon and Piano"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309291": {
+      "lines": [
+        "A. Dvořák: Serenade for Strings in E Major, Op.22 (I. Moderato, II. Tempo di Valse, III. Scherzo: Vivace, IV. Larghetto, V. Finale: Allegro vivace)",
+        "A. Piazzolla: The Four Seasons of Buenos Aires (I. Verano porteño (Summer), II. Otono porteño (Autumn), III. Invierno porteño (Winter), IV. Primavera porteña (Spring))"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309627": {
+      "lines": [],
+      "model": "gemini-3.1-flash-lite",
+      "images": 3
+    },
+    "PF309619": {
+      "lines": [
+        "모차르트: 오페라 \"후궁으로부터의 도주\" 서곡",
+        "모차르트: 피아노 협주곡 제21번",
+        "멘델스존: 교향곡 제5번 \"종교개혁\""
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309632": {
+      "lines": [
+        "스튜디오 지브리: 이웃집 토토로 - 이웃집 토토로",
+        "스튜디오 지브리: 붉은 돼지 - Madness",
+        "스튜디오 지브리: 천공의 성 라퓨타 - 너를 태우고 바이올린&첼로 솔로",
+        "스튜디오 지브리: 하울의 움직이는 성 - Merry-Go-Round of Life",
+        "스튜디오 지브리: 마녀배달부 키키 - 바다가 보이는 마을",
+        "스튜디오 지브리: 붉은 돼지 - Bygone Days 트럼펫 솔로",
+        "스튜디오 지브리: 기쿠지로의 여름 - Summer 피아노 솔로",
+        "스튜디오 지브리: 센과 치히로의 행방불명 - 또 다시",
+        "월트 디즈니 스튜디오: 라이온킹 - Circle Of Life",
+        "월트 디즈니 스튜디오: 포카혼타스 - Colors of the Wind",
+        "월트 디즈니 스튜디오: 인크레더블 - The Incredits + The Incredibles",
+        "월트 디즈니 스튜디오: 주토피아2 - Zoo",
+        "월트 디즈니 스튜디오: 인어공주 - Under the Sea",
+        "월트 디즈니 스튜디오: 모아나 - How Far I'll Go"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 1
+    },
+    "PF309643": {
+      "lines": [
+        "마이클 Michael, 2026",
+        "라라랜드 La La Land, 2016",
+        "인셉션 Inception, 2010",
+        "트와일라잇 : 브레이킹 던 The Twilight Saga: Breaking Dawn, 2012",
+        "인터스텔라 Interstellar, 2014",
+        "캐리비안의 해적 Pirates of the Caribbean, 2003",
+        "시네마 천국 Cinema Paradiso, 1990",
+        "아비정전 Days of Being Wild, 1990",
+        "미션 임파서블 Mission: Impossible, 1996",
+        "E.T. The Extra-Terrestrial, 1984",
+        "지브리 OST 메들리 Music from Ghibli Movies",
+        "디즈니 OST 메들리 Music from Disney Movies"
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "images": 2
     }
   }
 }
